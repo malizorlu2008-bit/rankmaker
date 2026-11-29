@@ -418,41 +418,13 @@
     "Waterslide",
     "Fortnite Moments",
     "Dog Zoomies",
-    "Roblox Moments"
+    "Roblox Moments",
+    "Cow Moments",
+    "Fortnite Moments",
+    "Football Skills",
+    "GTA Moments"
   ],
   "uploads": [
-    {
-      "date": "2026-10-10",
-      "topic": "Parrot Talking",
-      "title": "Ranking Most Epic Parrot Moments",
-      "video_id": "watch?v=O2FbU136xIo",
-      "question": "Was #1 really the most epic parrot moment or did #3 steal the show? 🦜",
-      "commented": true
-    },
-    {
-      "date": "2026-10-10",
-      "topic": "Horror Game Reaction",
-      "title": "Ranking Most Unexpected Horror Game Moments",
-      "video_id": "watch?v=L-nNIQ_HrWs",
-      "question": "Which unexpected moment actually scared you the most? 😳",
-      "commented": true
-    },
-    {
-      "date": "2026-10-10",
-      "topic": "Unboxing",
-      "title": "Ranking Weirdest Unboxing Moments",
-      "video_id": "watch?v=jKgh0Ku0QB4",
-      "question": "Was the puppy unboxing really #1 or did Dyson get robbed? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-10",
-      "topic": "Rage Quit",
-      "title": "Ranking Weirdest Rage Quit Moments",
-      "video_id": "watch?v=RI4B-xVAFSs",
-      "question": "Be honest, was #4 the ultimate crashout or did #3 take it? 💀",
-      "commented": true
-    },
     {
       "date": "2026-10-11",
       "topic": "Horror Game Reaction",
@@ -2020,11 +1992,39 @@
       "video_id": "watch?v=6OhrP8_-r2Y",
       "question": "Be honest, did #5 deserve the top spot over #4? 🤔",
       "commented": true
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "Cow Moments",
+      "title": "Ranking Most Epic Cow Moments",
+      "video_id": "watch?v=AvlbX0_kHKU",
+      "question": "Which cow moment truly deserved the #1 spot?"
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "Fortnite Moments",
+      "title": "Ranking Most Epic Fortnite Moments",
+      "video_id": "watch?v=NOAVZhB0iL4",
+      "question": "Be honest, did #1 actually deserve top spot or was #5 more relatable? 🤔"
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "Football Skills",
+      "title": "Ranking Most Epic Football Skills",
+      "video_id": "watch?v=PoUFiss1D-w",
+      "question": "Did #3 deserve the top spot or was #5 cleaner? ⚽"
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "GTA Moments",
+      "title": "Ranking Wildest GTA Moments",
+      "video_id": "watch?v=yzFPpK3Efx0",
+      "question": "Was #3 really the GOAT moment, or did #2 deserve #1? 🤔"
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "slots": [
       "18:00",
       "19:00",
@@ -2032,6 +2032,6 @@
       "21:00"
     ]
   },
-  "hook_index": 25,
+  "hook_index": 1,
   "part_two_queue": []
 }

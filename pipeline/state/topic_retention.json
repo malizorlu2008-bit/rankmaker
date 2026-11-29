@@ -1,8 +1,8 @@
 {
   "tarih": "2026-11-29",
   "pencere_gun": 60,
-  "kanal_orani": 55.4,
-  "olculen_video": 159,
+  "kanal_orani": 55.7,
+  "olculen_video": 155,
   "konular": {
     "Rocket League Moments": 76.1,
     "Football Skills": 56.5,
@@ -15,7 +15,7 @@
     "Cat Jump Moments": 69.9,
     "Wedding": 51.8,
     "Valorant Moments": 53.3,
-    "Horror Game Reaction": 64.8,
+    "Horror Game Reaction": 67.4,
     "Horse Moments": 55.7,
     "CS2 Moments": 49.5,
     "Scared Cat": 59.1,
@@ -441,12 +441,6 @@
       "saniye": 22.0,
       "izlenme": 4529
     },
-    "jKgh0Ku0QB4": {
-      "konu": "Unboxing",
-      "oran": 52.4,
-      "saniye": 23.0,
-      "izlenme": 4497
-    },
     "WluLeJIssNs": {
       "konu": "Freestyle Football",
       "oran": 35.6,
@@ -861,12 +855,6 @@
       "saniye": 20.0,
       "izlenme": 1536
     },
-    "RI4B-xVAFSs": {
-      "konu": "Rage Quit",
-      "oran": 53.3,
-      "saniye": 22.0,
-      "izlenme": 1525
-    },
     "nhNXFBm1K2Q": {
       "konu": "Toddler And Dog",
       "oran": 29.9,
@@ -939,12 +927,6 @@
       "saniye": 17.0,
       "izlenme": 1386
     },
-    "L-nNIQ_HrWs": {
-      "konu": "Horror Game Reaction",
-      "oran": 50.3,
-      "saniye": 25.0,
-      "izlenme": 1311
-    },
     "YHl-CYwA1po": {
       "konu": "Football Skills",
       "oran": 54.3,
@@ -962,12 +944,6 @@
       "oran": 43.1,
       "saniye": 20.0,
       "izlenme": 1250
-    },
-    "O2FbU136xIo": {
-      "konu": "Parrot Talking",
-      "oran": 51.0,
-      "saniye": 24.0,
-      "izlenme": 1221
     },
     "-CI_5tUnZ20": {
       "konu": "Horse Moments",
