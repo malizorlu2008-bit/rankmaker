@@ -30,3 +30,12 @@ __pycache__/
 make_plastic_keyrings.py
 make_split_keyrings.py
 SETUP_GUIDE_YENI_KURULUM.md
+
+# futbolcu3 3D varliklari (varlik_kur.py ile yeniden kurulur; sembolik bag)
+output/reels_pilot/futbolcu3/iskelet
+output/reels_pilot/futbolcu3/fontlar
+output/reels_pilot/futbolcu3/skin.stl
+output/reels_pilot/futbolcu3/_*.vtp
+output/reels_pilot/futbolcu3/_*.npy
+output/reels_pilot/futbolcu3/_*.png
+output/reels_pilot/futbolcu3/_*.wav
