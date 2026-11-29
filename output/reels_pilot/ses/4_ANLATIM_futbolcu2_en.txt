@@ -1,0 +1,11 @@
+# Futbolcu hikâyesi v2 — yavaş anlatım (50 sn). Her satır: başlangıç saniyesi | metin
+0.6  | Minute fifty-one. He's sprinting for the ball.
+4.6  | Then a tackle comes in from behind.
+8.0  | In a split second, both bones in his shin snap.
+12.3 | Surgeons slide a titanium rod down the middle of the bone.
+16.6 | Then the body takes over. Blood fills the gap and clots.
+22.0 | Within days, soft cartilage bridges the break.
+27.6 | Blood vessels grow in, and the cartilage hardens into bone.
+33.2 | Over months, the bone slowly reshapes itself.
+38.3 | So when is he back on the pitch?
+40.9 | For athletes with a rod, about forty-one weeks on average. Most of them make it back.

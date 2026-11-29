@@ -1,0 +1,15 @@
+Seedance 2.5 — futbolcu hikâye sahneleri (Claude sohbet veya Cowork'te Higgsfield ile, sınırsız hak)
+Ayar: model seedance_2_5, mode t2v, 9:16, 720p, generate_audio false, use_unlim true
+Bilim kısmı (röntgen, kesit, çivi, iyileşme) 3D videodan aynen kalacak; ses ve müzik sonra ElevenLabs ile eklenecek.
+
+SAHNE 1 — gösteriş (8 sn)
+Cinematic vertical shot, professional football match at night, floodlit stadium, packed crowd blurred in background. A young anonymous footballer in a plain deep green jersey with no logos or numbers, white shorts, juggles the ball on his head with a cocky grin during a stoppage in play. Low angle, slow push-in, shallow depth of field, realistic physics, ball stays above the grass. Warm rim light from the floodlights. No text, no logos.
+
+SAHNE 2 — rakip çok uzaktan kaymaya başlıyor (6 sn)
+Same night stadium, wide vertical shot from behind the juggling player in a deep green jersey. Far in the background a defender in a plain dark red jersey starts a sliding tackle from absurdly far away, sliding on his hip across the wet grass, spraying water, getting closer and closer. Comedic timing, steady camera, realistic grass contact, body stays on the ground. No text, no logos.
+
+SAHNE 3 — temas, ağır çekim (6 sn)
+Extreme slow motion, low angle at grass level. The sliding defender in dark red clips the shin of the player in deep green just above the ankle. Water droplets and grass fly, the player's face shows shock, the ball drops. Camera on the shin at the moment of contact, no blood, no visible wound, tasteful sports-broadcast style. No text, no logos.
+
+SAHNE 4 — sahaya dönüş (6 sn)
+Months later, daytime training pitch, vertical shot. The same player in a deep green jersey jogs back onto the grass, a thin surgical scar below the knee, teammates clap, he smiles and taps the ball forward. Warm golden-hour side light, slow dolly, realistic motion. No text, no logos.

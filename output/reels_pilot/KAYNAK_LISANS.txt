@@ -1,0 +1,15 @@
+3D femur modeli: BodyParts3D, (c) The Database Center for Life Science (DBCLS),
+CC Attribution-Share Alike 2.1 Japan (guncel resmi surum CC BY 4.0).
+Dosya: FMA24474 (Right femur), github.com/Kevin-Mattheus-Moerman/BodyParts3D aynasindan.
+Yayinlarken aciklamaya yazilacak satir:
+"3D femur: BodyParts3D © DBCLS (CC BY-SA 2.1 JP)"
+Trabekuler ic yapi kodla uretildi (gercek tarama degil, temsili).
+Muzik ve sesler kodla sentezlendi, telif yok.
+
+makale_popup.mp4 kanitlari (ozetler PubMed'den dogrulandi, hepsi menopoz sonrasi kadinlar):
+- Cong B, Zhang H. BMC Musculoskelet Disord 2025;26:928. PMID 41063100 (11 RCT, 43.869;
+  omurga/femur boynu/toplam kalcada anlamli degisim yok, PELVISTE kucuk artis var)
+- Bai J ve ark. Nutrients 2025;17:3866. PMID 41470812 (13 RCT; egzersiz+Ca/D > tek basina Ca/D,
+  bel omurgasi ve femur boynu. En buyuk fayda titresim ve zihin-beden egzersizlerinde)
+- Zhao F ve ark. J Orthop Surg Res 2025;20:523. PMID 40420105 (17 RCT, 690; direnc antrenmani)
+Kemik kesitindeki sungerimsi doku temsilidir (gercek tarama degil).
