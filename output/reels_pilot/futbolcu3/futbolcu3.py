@@ -153,7 +153,7 @@ def kirp(m, ad):
 def katman_noktalari(ad, Pp, Np):
     k = KATMAN[ad]; return Pp[k["ids"]] + Np[k["ids"]] * k["off"][:, None] + k["delta"]
 RENK_K = {"forma": "#7C2A2C", "sort": "#20395C", "tozluk": "#7C2A2C", "krampon": "#232327"}
-RENK_R = {"forma": "#8C4526", "sort": "#2a2a2e", "tozluk": "#2a2a2e", "krampon": "#e8e8e4"}
+RENK_R = {"forma": "#ecebe6", "sort": "#254636", "tozluk": "#ecebe6", "krampon": "#232327"}
 
 # ---------------- oyuncular ----------------
 POZ = Poz(P0)

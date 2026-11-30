@@ -1,0 +1,250 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>futbolcu3 sahne</title>
+<style>html,body{margin:0;background:#05070c;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./three/build/three.module.js","three/addons/":"./three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+// futbolcu3 three.js sahnesi. Python (futbolcu3_three.py) her kare için durum gönderir: window.kare(durum)
+// Dünya: z yukarı, birim = BodyParts3D mm / olc (eski VTK sahnesiyle aynı koordinatlar).
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const prm = new URLSearchParams(location.search);
+const W = +(prm.get('w') || 1080), H = +(prm.get('h') || 1920);
+THREE.Object3D.DEFAULT_UP.set(0, 0, 1);
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
+renderer.setPixelRatio(1); renderer.setSize(W, H);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#05070c');
+scene.fog = new THREE.Fog('#070a12', 15000, 42000);
+const pm = new THREE.PMREMGenerator(renderer);
+scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.22;
+const camera = new THREE.PerspectiveCamera(36, W / H, 8, 60000); camera.up.set(0, 0, 1);
+
+const meta = await (await fetch('meta.json')).json();
+const loader = new GLTFLoader(), txl = new THREE.TextureLoader();
+async function geo(ad) { const g = await loader.loadAsync(ad + '.glb'); let m; g.scene.traverse(o => { if (o.isMesh) m = o; }); m.geometry.computeVertexNormals(); return m.geometry; }
+function doku(ad, srgb = true) { const t = txl.load(ad); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; }
+
+// ---------------- ışık: projektörler (arka-yan, gölgeli), yandan sıcak dolgu, kontur ----------------
+scene.add(new THREE.HemisphereLight('#9fb0d0', '#1d2a1c', 0.35));
+const anaIsik = new THREE.DirectionalLight('#f2f5ff', 2.6);
+anaIsik.position.set(-5200, 7000, 5200); anaIsik.castShadow = true;
+anaIsik.shadow.mapSize.set(4096, 4096); anaIsik.shadow.bias = -0.0004; anaIsik.shadow.normalBias = 1.2;
+const sc = anaIsik.shadow.camera; sc.left = -1400; sc.right = 1400; sc.top = 1400; sc.bottom = -1400; sc.near = 100; sc.far = 30000;
+scene.add(anaIsik, anaIsik.target);
+const kontur = new THREE.DirectionalLight('#dbe6ff', 2.0); kontur.position.set(5600, 6000, 2600); scene.add(kontur);   // arka-sağ kenar ışığı
+const yanIsik = new THREE.DirectionalLight('#ffd9b0', 1.5); yanIsik.position.set(-6000, -1800, 1600); scene.add(yanIsik); // yandan sıcak
+const onDolgu = new THREE.DirectionalLight('#ffffff', 0.35); onDolgu.position.set(900, -4000, 500); scene.add(onDolgu);
+
+// ---------------- stadyum ----------------
+{
+  const t = doku('cim.png'); t.wrapS = t.wrapT = THREE.ClampToEdgeWrapping;
+  const saha = new THREE.Mesh(new THREE.PlaneGeometry(16000, 16000), new THREE.MeshStandardMaterial({ map: t, roughness: 0.92, metalness: 0 }));
+  saha.position.set(0, 4000, 0); saha.receiveShadow = true; scene.add(saha);
+  const tt = doku('tribun.png');
+  for (const ang of [-40, 0, 40, 180, 140, -140]) {
+    const a = ang * Math.PI / 180, m = new THREE.Mesh(new THREE.PlaneGeometry(8000, 2800), new THREE.MeshStandardMaterial({ map: tt, roughness: 1, emissive: '#ffffff', emissiveMap: tt, emissiveIntensity: 0.18 }));
+    m.position.set(Math.sin(a) * 11000, 4000 + Math.cos(a) * 11000, 900);
+    m.lookAt(m.position.x - Math.sin(a), m.position.y - Math.cos(a), 900 + 0.25); m.rotateX(-0.25 * 0); scene.add(m);
+  }
+  for (const sx of [-5200, 5200]) {
+    const d = new THREE.Mesh(new THREE.BoxGeometry(80, 80, 3400), new THREE.MeshStandardMaterial({ color: '#1a1d26' })); d.position.set(sx, 11540, 1700); scene.add(d);
+    const p = new THREE.Mesh(new THREE.BoxGeometry(760, 60, 400), new THREE.MeshBasicMaterial({ color: '#fffbe8' })); p.position.set(sx, 11470, 3500); scene.add(p);
+  }
+}
+
+// ---------------- oyuncular: SkinnedMesh + kemik iskeleti ----------------
+const G = {};
+for (const ad of ['deri', 'forma', 'sort', 'tozluk', 'krampon', 'cam', 'iskelet', 'fib_u', 'fib_a', 'tibia_tam', 'tibia_au', 'tibia_aa', 'tibia_ou', 'tibia_oa']) G[ad] = await geo(ad);
+const kumasNorm = (() => {        // ince örgü normal dokusu (kumaşa PBR doku hissi)
+  const n = 256, c = document.createElement('canvas'); c.width = c.height = n; const x = c.getContext('2d'), im = x.createImageData(n, n);
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) {
+    const k = (j * n + i) * 4, a = Math.sin(i * Math.PI / 2) * 0.5, b = Math.sin(j * Math.PI / 3 + (i % 4 < 2 ? 0 : 1.5)) * 0.5;
+    im.data[k] = 128 + a * 40; im.data[k + 1] = 128 + b * 40; im.data[k + 2] = 255; im.data[k + 3] = 255;
+  }
+  x.putImageData(im, 0, 0); const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; return t;
+})();
+function kumasMat(renk, tip) {
+  const p = { color: renk, roughness: 0.82, metalness: 0, sheen: 0.7, sheenRoughness: 0.6, sheenColor: new THREE.Color(renk).lerp(new THREE.Color('#ffffff'), 0.12), side: THREE.DoubleSide };
+  if (tip === 'krampon') Object.assign(p, { roughness: 0.38, sheen: 0, clearcoat: 0.6, clearcoatRoughness: 0.35 });
+  if (tip === 'tozluk') Object.assign(p, { roughness: 0.9, sheen: 0.8 });
+  return new THREE.MeshPhysicalMaterial(p);
+}
+const TEN = () => new THREE.MeshPhysicalMaterial({ color: '#cdb39a', roughness: 0.52, metalness: 0, sheen: 0.35, sheenColor: new THREE.Color('#ffcfb0'), sheenRoughness: 0.4, clearcoat: 0.08, clearcoatRoughness: 0.6 });
+function oyuncu(renkler) {
+  const grup = new THREE.Group(); scene.add(grup);
+  const kemik = meta.kemikler.map(k => { const b = new THREE.Bone(); b.name = k.ad; return b; });
+  meta.kemikler.forEach((k, i) => {
+    const e = k.ebeveyn;
+    if (e < 0) { b0(kemik[i], k.eklem); grup.add(kemik[i]); }
+    else { kemik[e].add(kemik[i]); const pe = meta.kemikler[e].eklem; kemik[i].position.set(k.eklem[0] - pe[0], k.eklem[1] - pe[1], k.eklem[2] - pe[2]); }
+  });
+  function b0(b, p) { b.position.set(p[0], p[1], p[2]); }
+  grup.updateMatrixWorld(true);
+  const isk = new THREE.Skeleton(kemik);
+  const parcalar = {}, mats = [];
+  const ekle = (ad, mat) => {
+    const m = new THREE.SkinnedMesh(G[ad], mat); m.bind(isk, new THREE.Matrix4()); m.frustumCulled = false;
+    m.castShadow = true; m.receiveShadow = true; grup.add(m); parcalar[ad] = m; mats.push(mat);
+  };
+  ekle('deri', TEN());
+  for (const ad of ['forma', 'sort', 'tozluk', 'krampon']) ekle(ad, kumasMat(renkler[ad], ad));
+  return {
+    grup, kemik, parcalar,
+    poz(d) {
+      if (!d) return;
+      d.q.forEach((q, i) => kemik[i].quaternion.set(q[0], q[1], q[2], q[3]));
+      kemik[0].position.set(...d.kok);
+    },
+    gorunur(v, opak) {
+      grup.visible = v && opak > 0.01;
+      for (const m of mats) { const sd = opak < 0.999; m.transparent = sd; m.opacity = opak; m.depthWrite = !sd || opak > 0.6; }
+      for (const m of Object.values(parcalar)) m.castShadow = opak > 0.5;
+    }
+  };
+}
+const RENK_K = { forma: '#7C2A2C', sort: '#20395C', tozluk: '#7C2A2C', krampon: '#232327' };
+const RENK_R = { forma: '#ecebe6', sort: '#254636', tozluk: '#ecebe6', krampon: '#232327' };
+const KURBAN = oyuncu(RENK_K), RAKIP = oyuncu(RENK_R);
+
+// ---------------- top ----------------
+const TOP = (() => {
+  const g = new THREE.SphereGeometry(meta.top_r, 64, 48), p = g.attributes.position, c = new Float32Array(p.count * 3);
+  const ph = 1.618, ic = [[0, 1, ph], [0, -1, ph], [0, 1, -ph], [0, -1, -ph], [1, ph, 0], [-1, ph, 0], [1, -ph, 0], [-1, -ph, 0], [ph, 0, 1], [-ph, 0, 1], [ph, 0, -1], [-ph, 0, -1]].map(v => new THREE.Vector3(...v).normalize());
+  const v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i).normalize(); const koyu = ic.some(a => a.dot(v) > 0.93); const r = koyu ? [28, 30, 36] : [240, 240, 234]; c.set(r.map(x => Math.pow(x / 255, 2.2)), i * 3); }
+  g.setAttribute('color', new THREE.BufferAttribute(c, 3));
+  const m = new THREE.Mesh(g, new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.35, clearcoat: 0.7, clearcoatRoughness: 0.2 }));
+  m.castShadow = true; scene.add(m); return m;
+})();
+
+// ---------------- röntgen: cam beden, iskelet, fibula ----------------
+const CAM = new THREE.Mesh(G.cam, new THREE.MeshPhysicalMaterial({ color: '#a9c8e8', roughness: 0.15, metalness: 0, transparent: true, opacity: 0, depthWrite: false, clearcoat: 1, side: THREE.FrontSide }));
+CAM.renderOrder = 5; scene.add(CAM);
+const ISK = new THREE.Mesh(G.iskelet, new THREE.MeshPhysicalMaterial({ color: '#e7dcc6', roughness: 0.55, transparent: true })); scene.add(ISK);
+const kemikMat = c => new THREE.MeshPhysicalMaterial({ color: c, roughness: 0.5, clearcoat: 0.25, transparent: true });
+const FU = new THREE.Mesh(G.fib_u, kemikMat('#f3d9a6')), FA = new THREE.Mesh(G.fib_a, kemikMat('#f3d9a6')); scene.add(FU, FA);
+
+// ---------------- tibia (hizalı çerçeve; M matrisiyle dünyaya) ----------------
+const TIB = new THREE.Group(); TIB.matrixAutoUpdate = false; scene.add(TIB);
+const kemikP = () => new THREE.MeshPhysicalMaterial({ color: '#efe1c3', roughness: 0.45, clearcoat: 0.3, clearcoatRoughness: 0.4, side: THREE.FrontSide, transparent: true });
+const ARKA_IC = new THREE.MeshStandardMaterial({ color: '#a38c6c', roughness: 0.7, side: THREE.BackSide });
+const TAM = new THREE.Mesh(G.tibia_tam, kemikP()); TIB.add(TAM);
+const PAR = {};
+for (const ad of ['au', 'aa', 'ou', 'oa']) {
+  const g = new THREE.Group(); g.matrixAutoUpdate = false;
+  const on = new THREE.Mesh(G['tibia_' + ad], kemikP()), ic = new THREE.Mesh(G['tibia_' + ad], ARKA_IC.clone());
+  g.add(on, ic); g.userData = { on, ic }; TIB.add(g); PAR[ad] = g;
+}
+const T = meta.tibia;
+function quad(x0, x1, z0, z1, y, map) {
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute([x0, y, z0, x1, y, z0, x1, y, z1, x0, y, z1], 3));
+  g.setAttribute('uv', new THREE.Float32BufferAttribute([0, 0, 1, 0, 1, 1, 0, 1], 2)); g.setIndex([0, 1, 2, 0, 2, 3]); g.computeVertexNormals();
+  return new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map, transparent: true, alphaTest: 0.5, roughness: 0.75, side: THREE.DoubleSide, emissive: '#ffffff', emissiveMap: map, emissiveIntensity: 0.18 }));
+}
+const TABAN = quad(T.X0, T.X1, T.Z0, T.Z1, -0.25, doku('taban.png')); TIB.add(TABAN);
+const bolgeTex = new THREE.Texture(); bolgeTex.colorSpace = THREE.SRGBColorSpace;
+const BOLGE = quad(T.DX0, T.DX1, T.DZ0, T.DZ1, -0.4, bolgeTex); TIB.add(BOLGE);
+const DIN = {};   // pıhtı / kallus / çivi: her kare Python'dan gelen ağ
+function dinamik(ad, d) {
+  if (!d) { if (DIN[ad]) DIN[ad].visible = false; return; }
+  let m = DIN[ad];
+  if (!m) { m = new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshPhysicalMaterial({ transparent: true })); TIB.add(m); DIN[ad] = m; }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.BufferAttribute(b64f(d.p), 3)); g.setIndex(new THREE.BufferAttribute(b64u(d.f), 1)); g.computeVertexNormals();
+  m.geometry.dispose(); m.geometry = g; m.visible = true;
+  const mt = m.material; mt.color.set(d.renk); mt.opacity = d.opak; mt.roughness = d.puruz; mt.metalness = d.metal || 0;
+  mt.clearcoat = d.cila || 0; mt.emissive.set(d.renk); mt.emissiveIntensity = d.parla || 0; mt.depthWrite = d.opak > 0.6;
+}
+function b64(s) { const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u.buffer; }
+const b64f = s => new Float32Array(b64(s)), b64u = s => new Uint32Array(b64(s));
+
+// ---------------- derinlik (Python'daki odak bulanıklığı için) ----------------
+const derinMat = new THREE.ShaderMaterial({
+  uniforms: { uUzak: { value: 20000 } },
+  vertexShader: `#include <common>
+#include <skinning_pars_vertex>
+varying float vD;
+void main(){
+#include <skinbase_vertex>
+#include <begin_vertex>
+#include <skinning_vertex>
+#include <project_vertex>
+vD = -mvPosition.z; }`,
+  fragmentShader: `uniform float uUzak; varying float vD;
+void main(){ float d = clamp(vD / uUzak, 0.0, 1.0) * 255.0; gl_FragColor = vec4(floor(d) / 255.0, fract(d), 0.0, 1.0); }`
+});
+const _dh = new Map();
+function derinHarita(map) {
+  if (!_dh.has(map)) _dh.set(map, new THREE.ShaderMaterial({
+    uniforms: { uUzak: { value: 20000 }, map: { value: map } }, side: THREE.DoubleSide,
+    vertexShader: `varying float vD; varying vec2 vUv; void main(){ vUv = uv; vec4 mv = modelViewMatrix * vec4(position, 1.0); vD = -mv.z; gl_Position = projectionMatrix * mv; }`,
+    fragmentShader: `uniform float uUzak; uniform sampler2D map; varying float vD; varying vec2 vUv;
+void main(){ if (texture2D(map, vUv).a < 0.5) discard; float d = clamp(vD / uUzak, 0.0, 1.0) * 255.0; gl_FragColor = vec4(floor(d) / 255.0, fract(d), 0.0, 1.0); }` }));
+  return _dh.get(map);
+}
+const DW = W / 2, DH = H / 2;
+const derinRT = new THREE.WebGLRenderTarget(DW, DH);
+const derinBuf = new Uint8Array(DW * DH * 4);
+
+async function b64buf(u8) {
+  return await new Promise(r => { const f = new FileReader(); f.onload = () => r(f.result.split(',')[1]); f.readAsDataURL(new Blob([u8])); });
+}
+const renkBuf = new Uint8Array(W * H * 4);
+let bolgeAnahtar = null;
+
+window.kare = async (s) => {
+  KURBAN.poz(s.kurban.poz); KURBAN.gorunur(s.kurban.gorunur, s.kurban.opak);
+  RAKIP.poz(s.rakip.poz); RAKIP.gorunur(s.rakip.gorunur, 1);
+  TOP.visible = s.top.gorunur; TOP.position.set(...s.top.p); TOP.rotation.set(s.top.r[0], s.top.r[1], s.top.r[2], 'ZXY');
+  CAM.visible = s.cam > 0.004; CAM.material.opacity = s.cam;
+  ISK.visible = s.isk.opak > 0.01; ISK.material.opacity = s.isk.opak; ISK.material.depthWrite = s.isk.opak > 0.6;
+  ISK.material.color.setScalar(1).multiply(new THREE.Color('#e7dcc6')).multiplyScalar(s.isk.parlak);
+  for (const [m, dz] of [[FU, s.fib.dz], [FA, -s.fib.dz]]) { m.visible = s.fib.opak > 0.01; m.material.opacity = s.fib.opak; m.position.set(0, 0, dz); }
+  // tibia
+  const t = s.tibia; TIB.visible = t.gorunur; TIB.matrix.fromArray(t.M); TIB.matrixWorldNeedsUpdate = true;
+  TAM.visible = t.tam; TAM.material.opacity = t.opak; TAM.material.color.set(t.renk);
+  for (const ad of ['au', 'aa', 'ou', 'oa']) {
+    const g = PAR[ad], p = t.par[ad]; g.visible = p.gorunur; g.matrix.makeTranslation(p.o[0], p.o[1], p.o[2]);
+    for (const m of [g.userData.on, g.userData.ic]) { m.material.opacity = p.opak * t.opak; m.material.transparent = true; }
+    g.userData.on.material.color.set(t.renk);
+  }
+  TABAN.visible = t.taban; BOLGE.visible = t.taban;
+  if (s.bolge && s.bolge.anahtar !== bolgeAnahtar) {
+    const im = new Image(); im.src = 'data:image/png;base64,' + s.bolge.png; await im.decode();
+    bolgeTex.image = im; bolgeTex.needsUpdate = true; bolgeAnahtar = s.bolge.anahtar;
+  }
+  for (const ad of ['pihti', 'yumusak', 'sert', 'civi']) dinamik(ad, s.din[ad]);
+  // gölge kamerası ilgi alanını izler
+  const o = new THREE.Vector3(...s.kamera.o);
+  anaIsik.target.position.copy(o); anaIsik.position.copy(o).add(new THREE.Vector3(-5200, 7000, 5200));
+  const ks = s.golge_alan || 1400; sc.left = -ks; sc.right = ks; sc.top = ks; sc.bottom = -ks; sc.updateProjectionMatrix();
+  camera.position.set(...s.kamera.p); camera.up.set(0, 0, 1); camera.lookAt(o); camera.fov = 36; camera.updateProjectionMatrix();
+  const dist = camera.position.distanceTo(o);
+  camera.near = Math.max(4, dist * 0.02); camera.far = 60000; camera.updateProjectionMatrix();
+  // renk
+  renderer.setRenderTarget(null); renderer.render(scene, camera);
+  const gl = renderer.getContext(); gl.readPixels(0, 0, W, H, gl.RGBA, gl.UNSIGNED_BYTE, renkBuf);
+  // derinlik: saydam/yarısaydam katmanlar hariç
+  const gizle = []; scene.traverse(m => { if (m.isMesh && m.visible && m.material && m.material.transparent && m.material.opacity < 0.5) { gizle.push(m); } });
+  gizle.forEach(m => m.visible = false);
+  // her ağa derinlik malzemesi; dokulu kesit yüzeylerinde saydam pikseller atılır (yoksa dikdörtgen keskin kalır)
+  const bg = scene.background, fg = scene.fog; scene.background = new THREE.Color(1, 1, 1); scene.fog = null;
+  const eski = [];
+  scene.traverse(m => { if (m.isMesh && m.visible) { eski.push([m, m.material]); m.material = (m.material.map && m.material.alphaTest > 0) ? derinHarita(m.material.map) : derinMat; } });
+  renderer.setRenderTarget(derinRT); renderer.render(scene, camera);
+  renderer.readRenderTargetPixels(derinRT, 0, 0, DW, DH, derinBuf);
+  eski.forEach(([m, mt]) => m.material = mt);
+  scene.background = bg; scene.fog = fg; renderer.setRenderTarget(null); gizle.forEach(m => m.visible = true);
+  return { renk: await b64buf(renkBuf), derin: await b64buf(derinBuf), uzak: 20000 };
+};
+window.hazir = true;
+</script></body></html>

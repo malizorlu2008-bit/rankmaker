@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """ElevenLabs ile Mali'nin klon sesinden anlatım üretir ve videoya yerleştirir.
 
-Gizli anahtar ASLA ekrana yazılmaz, koda gömülmez: ~/.elevenlabs_key dosyasından okunur
-(dosyayı Mali kendisi oluşturur). Ses kimliği gizli değildir: ~/.elevenlabs_voice_id.
+Gizli anahtar ASLA ekrana yazılmaz, koda gömülmez. İki yol:
+  - Mac: ~/.elevenlabs_key dosyası (Mali oluşturur) -> xi-api-key başlığı eklenir.
+  - Bulut ortamı: dosya yoksa başlıksız istek atılır; ağ proxy'si api.elevenlabs.io için anahtarı kendisi ekler.
+Ses kimliği gizli değildir: ELEVENLABS_VOICE_ID ortam değişkeni, yoksa ~/.elevenlabs_voice_id.
+Kaynak (anadil) anlatıcı: ELEVENLABS_SOURCE_VOICE (varsayılan "Will").
 
 Kullanım:
   python3 anlatim_ekle.py <ffmpeg> <video.mp4> <anlatim.txt> <çıktı.mp4>
@@ -13,10 +16,14 @@ import json, os, subprocess, sys, urllib.request, urllib.error, uuid
 FF, VIDEO, METIN, CIKTI = sys.argv[1:5]
 ANAHTAR_DOSYA = os.path.expanduser("~/.elevenlabs_key")
 SES_DOSYA = os.path.expanduser("~/.elevenlabs_voice_id")
-if not os.path.exists(ANAHTAR_DOSYA) or not os.path.exists(SES_DOSYA):
-    sys.exit("Eksik: ~/.elevenlabs_key ve/veya ~/.elevenlabs_voice_id")
-ANAHTAR = open(ANAHTAR_DOSYA).read().strip()
-SES = open(SES_DOSYA).read().strip()
+ANAHTAR = open(ANAHTAR_DOSYA).read().strip() if os.path.exists(ANAHTAR_DOSYA) else None
+SES = os.environ.get("ELEVENLABS_VOICE_ID") or (open(SES_DOSYA).read().strip() if os.path.exists(SES_DOSYA) else None)
+if not SES:
+    sys.exit("Eksik: ELEVENLABS_VOICE_ID ortam değişkeni ya da ~/.elevenlabs_voice_id")
+def _baslik(ek=None):
+    h = dict(ek or {})
+    if ANAHTAR: h["xi-api-key"] = ANAHTAR          # yoksa proxy ekler
+    return h
 IS = os.path.join(os.path.dirname(os.path.abspath(CIKTI)), "_anlatim_parcalar")
 os.makedirs(IS, exist_ok=True)
 
@@ -29,15 +36,15 @@ for l in open(METIN, encoding="utf-8"):
 
 # YÖNTEM H (Mali seçti, 2026-11-28): anadil anlatıcı ("Will", Amerikan) okur, ses rengi Mali'nin klonuna
 # çevrilir (speech-to-speech). Telaffuz anadil gibi, ses Mali'nin.
-KAYNAK_ADI = "Will"
+KAYNAK_ADI = os.environ.get("ELEVENLABS_SOURCE_VOICE", "Will")
 def _istek(url, govde, tur="application/json"):
-    req = urllib.request.Request(url, data=govde, method="POST", headers={"xi-api-key": ANAHTAR, "Content-Type": tur})
+    req = urllib.request.Request(url, data=govde, method="POST", headers=_baslik({"Content-Type": tur}))
     try:
         with urllib.request.urlopen(req, timeout=180) as r: return r.read()
     except urllib.error.HTTPError as e:
         sys.exit("ElevenLabs hatası %d: %s" % (e.code, e.read().decode(errors="ignore")[:300]))
 def _kaynak_ses():
-    req = urllib.request.Request("https://api.elevenlabs.io/v1/voices", headers={"xi-api-key": ANAHTAR})
+    req = urllib.request.Request("https://api.elevenlabs.io/v1/voices", headers=_baslik())
     for x in json.load(urllib.request.urlopen(req))["voices"]:
         if x["name"].split()[0] == KAYNAK_ADI and x.get("category") == "premade": return x["voice_id"]
     sys.exit("kaynak ses bulunamadı")
