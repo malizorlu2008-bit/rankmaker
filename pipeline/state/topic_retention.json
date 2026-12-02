@@ -1,10 +1,10 @@
 {
   "tarih": "2026-12-02",
   "pencere_gun": 60,
-  "kanal_orani": 55.6,
-  "olculen_video": 158,
+  "kanal_orani": 55.4,
+  "olculen_video": 154,
   "konular": {
-    "Rocket League Moments": 76.1,
+    "Rocket League Moments": 74.9,
     "Football Skills": 58.3,
     "Slip And Slide": 64.6,
     "Minecraft Moments": 65.2,
@@ -17,7 +17,7 @@
     "Horror Game Reaction": 70.0,
     "Horse Moments": 55.7,
     "Fortnite Moments": 57.6,
-    "CS2 Moments": 50.4,
+    "CS2 Moments": 49.5,
     "Dog Zoomies": 58.6,
     "Scared Cat": 59.1,
     "GTA Moments": 43.6,
@@ -45,12 +45,6 @@
       "saniye": 36.0,
       "izlenme": 347561
     },
-    "nzCA2qv8oTg": {
-      "konu": "Treadmill Fail",
-      "oran": 79.1,
-      "saniye": 30.0,
-      "izlenme": 106366
-    },
     "UmZhitPkiXE": {
       "konu": "Football Skills",
       "oran": 97.0,
@@ -74,12 +68,6 @@
       "oran": 86.9,
       "saniye": 42.0,
       "izlenme": 25353
-    },
-    "BtyK6qBaJOQ": {
-      "konu": "Rocket League Moments",
-      "oran": 82.3,
-      "saniye": 34.0,
-      "izlenme": 24543
     },
     "Lh3M7ky6Fv4": {
       "konu": "Freestyle Football",
@@ -158,12 +146,6 @@
       "oran": 67.3,
       "saniye": 28.0,
       "izlenme": 12760
-    },
-    "gP09R2zM5Ks": {
-      "konu": "CS2 Moments",
-      "oran": 58.9,
-      "saniye": 24.0,
-      "izlenme": 12576
     },
     "7BSW0Dwz2qw": {
       "konu": "Puppy Moments",
@@ -500,12 +482,6 @@
       "oran": 44.5,
       "saniye": 20.0,
       "izlenme": 3637
-    },
-    "5vPgYdVFU_k": {
-      "konu": "Skate Fail",
-      "oran": 58.8,
-      "saniye": 19.0,
-      "izlenme": 3622
     },
     "XaG22mRCkOw": {
       "konu": "Jet Ski Fail",

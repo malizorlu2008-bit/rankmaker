@@ -430,41 +430,13 @@
     "Raccoon Stealing",
     "Snow Fail",
     "Capybara",
-    "Monkey Stealing"
+    "Monkey Stealing",
+    "Scared Cat",
+    "Raccoon Stealing",
+    "Snow Fail",
+    "Capybara"
   ],
   "uploads": [
-    {
-      "date": "2026-10-13",
-      "topic": "Treadmill Fail",
-      "title": "Ranking Worst Treadmill Fails",
-      "video_id": "watch?v=nzCA2qv8oTg",
-      "question": "Did the pinned squat deserve #1 or was the ego lift worse? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-10-13",
-      "topic": "Rocket League Moments",
-      "title": "Ranking Funniest Rocket League Moments",
-      "video_id": "watch?v=BtyK6qBaJOQ",
-      "question": "Be honest, did the fake at #1 deserve first place? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-13",
-      "topic": "Skate Fail",
-      "title": "Ranking Most Painful Skateboard Fails",
-      "video_id": "watch?v=5vPgYdVFU_k",
-      "question": "Did #1 actually hurt the most or should #5 have won? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-10-13",
-      "topic": "CS2 Moments",
-      "title": "Ranking Wildest CS2 Moments",
-      "video_id": "watch?v=gP09R2zM5Ks",
-      "question": "Did the hitreg fail deserve #1 or was the silver lobby worse? 🤔",
-      "commented": true
-    },
     {
       "date": "2026-10-14",
       "topic": "Golf Fail",
@@ -2032,11 +2004,39 @@
       "video_id": "watch?v=SusbmnvOlSg",
       "question": "Was #3 the most awkward clip or did #4 take the crown? 💀",
       "commented": true
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "Scared Cat",
+      "title": "Ranking Funniest Scared Cat Moments",
+      "video_id": "watch?v=vlPcG0E6jI8",
+      "question": "Be honest, was #5 really the funniest scared cat or did #3 get robbed? 🙀"
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "Raccoon Stealing",
+      "title": "Ranking Craziest Raccoon Moments",
+      "video_id": "watch?v=AtbpMsMvMRE",
+      "question": "Be honest, was #3 robbed?"
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "Snow Fail",
+      "title": "Ranking Most Epic Snow Fails",
+      "video_id": "watch?v=PBkUBJwxnMQ",
+      "question": "Was #3 actually the worst fail on this list?"
+    },
+    {
+      "date": "2026-12-02",
+      "topic": "Capybara",
+      "title": "Ranking Funniest Capybara Moments",
+      "video_id": "watch?v=rAWMh_sQVF0",
+      "question": "Did #5 get robbed or was #1 clearly the funniest? 😭"
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "slots": [
       "18:00",
       "19:00",
@@ -2044,6 +2044,6 @@
       "21:00"
     ]
   },
-  "hook_index": 9,
+  "hook_index": 13,
   "part_two_queue": []
 }
