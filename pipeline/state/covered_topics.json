@@ -434,41 +434,13 @@
     "Scared Cat",
     "Raccoon Stealing",
     "Snow Fail",
-    "Capybara"
+    "Capybara",
+    "Cow Moments",
+    "Wedding",
+    "Parrot Talking",
+    "Raccoon Stealing"
   ],
   "uploads": [
-    {
-      "date": "2026-10-14",
-      "topic": "Golf Fail",
-      "title": "Ranking Funniest Golf Fails",
-      "video_id": "watch?v=q8hLSf1DGwk",
-      "question": "Be honest, was #1 actually the funniest fail?",
-      "commented": true
-    },
-    {
-      "date": "2026-10-14",
-      "topic": "CS2 Moments",
-      "title": "Ranking Wildest CS2 Moments",
-      "video_id": "watch?v=e-vdCakCOnU",
-      "question": "Be honest, was #1 actually the wilder clip or Dust2 Long? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-10-14",
-      "topic": "Slip And Slide",
-      "title": "Ranking Best Slip And Slide Fails",
-      "video_id": "watch?v=pY1GvB_W9xk",
-      "question": "Be honest, was the last one robbed of #1?",
-      "commented": true
-    },
-    {
-      "date": "2026-10-14",
-      "topic": "Fortnite Moments",
-      "title": "Ranking Most Epic Fortnite Moments",
-      "video_id": "watch?v=kHN4uRsIqag",
-      "question": "Was #1 actually the best play or did #4 take it? 🤔",
-      "commented": true
-    },
     {
       "date": "2026-10-15",
       "topic": "Golf Fail",
@@ -2036,11 +2008,39 @@
       "video_id": "watch?v=rAWMh_sQVF0",
       "question": "Did #5 get robbed or was #1 clearly the funniest? 😭",
       "commented": true
+    },
+    {
+      "date": "2026-12-03",
+      "topic": "Cow Moments",
+      "title": "Ranking Most Unexpected Cow Moments",
+      "video_id": "watch?v=wWuve9or0yU",
+      "question": "Be honest, did #1 deserve the top spot?"
+    },
+    {
+      "date": "2026-12-03",
+      "topic": "Wedding",
+      "title": "Ranking Unluckiest Wedding Fails",
+      "video_id": "watch?v=rvryEYe8wds",
+      "question": "Be honest, was #1 actually the unluckiest fail?"
+    },
+    {
+      "date": "2026-12-03",
+      "topic": "Parrot Talking",
+      "title": "Ranking Funniest Parrot Moments",
+      "video_id": "watch?v=l7G0a5l9zP8",
+      "question": "Be honest, did #3 actually deserve to be higher?"
+    },
+    {
+      "date": "2026-12-03",
+      "topic": "Raccoon Stealing",
+      "title": "Ranking Craziest Raccoon Moments",
+      "video_id": "watch?v=WXAUBII-KIQ",
+      "question": "Was #3 actually the craziest moment on the list?"
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "slots": [
       "18:00",
       "19:00",
@@ -2048,6 +2048,6 @@
       "21:00"
     ]
   },
-  "hook_index": 13,
+  "hook_index": 17,
   "part_two_queue": []
 }
