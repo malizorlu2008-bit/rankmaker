@@ -438,41 +438,13 @@
     "Cow Moments",
     "Wedding",
     "Parrot Talking",
-    "Raccoon Stealing"
+    "Raccoon Stealing",
+    "Raccoon Stealing",
+    "Parrot Talking",
+    "Monkey Stealing",
+    "Freestyle Football"
   ],
   "uploads": [
-    {
-      "date": "2026-10-15",
-      "topic": "Golf Fail",
-      "title": "Ranking Most Awkward Golf Fails",
-      "video_id": "watch?v=fVGfTHfMGsI",
-      "question": "Was #4 really the most embarrassing fail on the list or did #2 take it? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-10-15",
-      "topic": "CS2 Moments",
-      "title": "Ranking Funniest CS2 Moments",
-      "video_id": "watch?v=MUCx8EJmf2s",
-      "question": "Which was funnier: the failed reload at #3 or the rage at #5? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-10-15",
-      "topic": "Puppy Moments",
-      "title": "Ranking Wildest Puppy Moments",
-      "video_id": "watch?v=KzHO0ioHTBQ",
-      "question": "Be honest, did the swinging lab or the spoiled yorkie deserve #1? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-15",
-      "topic": "Fortnite Moments",
-      "title": "Ranking Weirdest Fortnite Moments",
-      "video_id": "watch?v=wO_OCe5xQhs",
-      "question": "Did the blind aim clip deserve #1 or was Chica weirder? 🤔",
-      "commented": true
-    },
     {
       "date": "2026-10-16",
       "topic": "Bike Fail",
@@ -2040,11 +2012,39 @@
       "video_id": "watch?v=WXAUBII-KIQ",
       "question": "Was #3 actually the craziest moment on the list?",
       "commented": true
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "Raccoon Stealing",
+      "title": "Ranking Most Epic Raccoon Moments",
+      "video_id": "watch?v=TahaHqepM0Q",
+      "question": "Be honest, did the donut raccoon deserve #1 or was bath time robbed? 🦝"
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "Parrot Talking",
+      "title": "Ranking Most Awkward Parrot Moments",
+      "video_id": "watch?v=xEKvbmJwT-I",
+      "question": "Did #1 actually deserve top spot or was #2 more unhinged? 😳"
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "Monkey Stealing",
+      "title": "Ranking Wildest Monkey Moments",
+      "video_id": "watch?v=RRu-ZuLZhYs",
+      "question": "Be honest, did clip #1 deserve the top spot or was #5 wilder? 🐒"
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "Freestyle Football",
+      "title": "Ranking Weirdest Freestyle Football Moments",
+      "video_id": "watch?v=6fM7TDV8mI0",
+      "question": "Be honest, was clip #1 or clip #3 the most disrespectful?"
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "slots": [
       "18:00",
       "19:00",
@@ -2052,6 +2052,6 @@
       "21:00"
     ]
   },
-  "hook_index": 17,
+  "hook_index": 21,
   "part_two_queue": []
 }
