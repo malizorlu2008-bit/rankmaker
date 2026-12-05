@@ -442,41 +442,13 @@
     "Raccoon Stealing",
     "Parrot Talking",
     "Monkey Stealing",
-    "Freestyle Football"
+    "Freestyle Football",
+    "Raccoon Stealing",
+    "Capybara",
+    "Animals Being Derps",
+    "Cake Fail"
   ],
   "uploads": [
-    {
-      "date": "2026-10-16",
-      "topic": "Bike Fail",
-      "title": "Ranking Most Awkward Bike Fails",
-      "video_id": "watch?v=IMpRDACLg8w",
-      "question": "Which was worse: falling on indoor rollers or laying in the grass at #1? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-16",
-      "topic": "Rocket League Moments",
-      "title": "Ranking Most Savage Rocket League Moments",
-      "video_id": "watch?v=XrJKUsFCqYM",
-      "question": "Be honest, did #2 deserve the #1 spot or #5? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-16",
-      "topic": "Gender Reveal",
-      "title": "Ranking Worst Gender Reveal Fails",
-      "video_id": "watch?v=D87qZXhvaWo",
-      "question": "Did the cake puncher deserve #1 or was the truck fail worse? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-16",
-      "topic": "GTA Moments",
-      "title": "Ranking Wildest GTA Moments",
-      "video_id": "watch?v=OcqpRNCwaU0",
-      "question": "Be honest, did #1 deserve the top spot or was #4 wilder? 🤔",
-      "commented": true
-    },
     {
       "date": "2026-10-17",
       "topic": "Animals Being Derps",
@@ -2044,11 +2016,39 @@
       "video_id": "watch?v=6fM7TDV8mI0",
       "question": "Be honest, was clip #1 or clip #3 the most disrespectful?",
       "commented": true
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Raccoon Stealing",
+      "title": "Ranking Most Awkward Raccoon Moments",
+      "video_id": "watch?v=7sE6W7SUxDs",
+      "question": "Be honest, did #1 deserve the top spot or was #3 more awkward? 🤔"
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Capybara",
+      "title": "Ranking Most Epic Capybara Moments",
+      "video_id": "watch?v=7arG_A8Wtdo",
+      "question": "Be honest, which capybara moment actually deserved #1? 🦫"
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Animals Being Derps",
+      "title": "Ranking Most Savage Animal Moments",
+      "video_id": "watch?v=7ZL9xi368UM",
+      "question": "Which clip was lowkey the most savage? 💀"
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Cake Fail",
+      "title": "Ranking Wildest Cake Fails",
+      "video_id": "watch?v=fOwjHohEBpo",
+      "question": "Be honest, was #5 the worst cake fail or #1? 🎂"
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "slots": [
       "18:00",
       "19:00",
@@ -2056,6 +2056,6 @@
       "21:00"
     ]
   },
-  "hook_index": 21,
+  "hook_index": 25,
   "part_two_queue": []
 }
