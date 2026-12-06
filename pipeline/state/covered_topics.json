@@ -446,41 +446,13 @@
     "Raccoon Stealing",
     "Capybara",
     "Animals Being Derps",
-    "Cake Fail"
+    "Cake Fail",
+    "Capybara",
+    "GTA Moments",
+    "Cat Knocking Things",
+    "Roblox Moments"
   ],
   "uploads": [
-    {
-      "date": "2026-10-17",
-      "topic": "Animals Being Derps",
-      "title": "Ranking Most Unexpected Animal Moments",
-      "video_id": "watch?v=05j7rob4k_8",
-      "question": "Be honest, was #1 actually the most unexpected animal clip?",
-      "commented": true
-    },
-    {
-      "date": "2026-10-17",
-      "topic": "Lethal Company",
-      "title": "Ranking Craziest Lethal Company Moments",
-      "video_id": "watch?v=EI00iwoZ_jA",
-      "question": "Did #1 deserve top spot or was #4 the craziest clip? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-10-17",
-      "topic": "Golf Fail",
-      "title": "Ranking Best Golf Fails",
-      "video_id": "watch?v=dDTYMJZ-Hxs",
-      "question": "Be honest, which clip deserved the #1 spot? ⛳",
-      "commented": true
-    },
-    {
-      "date": "2026-10-17",
-      "topic": "Valorant Moments",
-      "title": "Ranking Funniest Valorant Moments",
-      "video_id": "watch?v=6Fn_LrZcYRk",
-      "question": "Be honest, was #1 really the funniest clip? 😂",
-      "commented": true
-    },
     {
       "date": "2026-10-18",
       "topic": "Sheep Moments",
@@ -2048,11 +2020,39 @@
       "video_id": "watch?v=fOwjHohEBpo",
       "question": "Be honest, was #5 the worst cake fail or #1? 🎂",
       "commented": true
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "Capybara",
+      "title": "Ranking Wildest Capybara Moments",
+      "video_id": "watch?v=vRQGoFRGYao",
+      "question": "Which capybara moment actually deserved #1?"
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "GTA Moments",
+      "title": "Ranking Most Epic GTA Moments",
+      "video_id": "watch?v=c21lUOMBfvY",
+      "question": "Was #2 actually the most epic moment on this list?"
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "Cat Knocking Things",
+      "title": "Ranking Funniest Cat Moments",
+      "video_id": "watch?v=jHnHpNZjnRg",
+      "question": "Was #1 actually the funniest or did clip #5 steal the show? 🐱"
+    },
+    {
+      "date": "2026-12-06",
+      "topic": "Roblox Moments",
+      "title": "Ranking Most Savage Roblox Moments",
+      "video_id": "watch?v=5_4JgbArmBU",
+      "question": "Be honest, was #4 robbed?"
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "slots": [
       "18:00",
       "19:00",
@@ -2060,6 +2060,6 @@
       "21:00"
     ]
   },
-  "hook_index": 25,
+  "hook_index": 1,
   "part_two_queue": []
 }
