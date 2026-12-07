@@ -450,41 +450,13 @@
     "Capybara",
     "GTA Moments",
     "Cat Knocking Things",
-    "Roblox Moments"
+    "Roblox Moments",
+    "Capybara",
+    "Lethal Company",
+    "Animals Being Derps",
+    "Toddler And Dog"
   ],
   "uploads": [
-    {
-      "date": "2026-10-18",
-      "topic": "Sheep Moments",
-      "title": "Ranking Wildest Sheep Moments",
-      "video_id": "watch?v=w3AbeF_fHG0",
-      "question": "Did the baby sheep at #5 deserve the top spot, or was #1 unbeatable?",
-      "commented": true
-    },
-    {
-      "date": "2026-10-18",
-      "topic": "Fortnite Moments",
-      "title": "Ranking Funniest Fortnite Moments",
-      "video_id": "watch?v=gyYW6mEDyhk",
-      "question": "Be honest, was #4 or #2 the funniest moment? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-18",
-      "topic": "Puppy Moments",
-      "title": "Ranking Funniest Puppy Moments",
-      "video_id": "watch?v=-p7hJJISqis",
-      "question": "Was #1 actually the funniest puppy or did #3 steal the show? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-18",
-      "topic": "GTA Moments",
-      "title": "Ranking Most Unexpected GTA Moments",
-      "video_id": "watch?v=6qGQTtrmaLk",
-      "question": "Was #1 really the most unexpected GTA moment? 🤔",
-      "commented": true
-    },
     {
       "date": "2026-10-19",
       "topic": "Puppy Moments",
@@ -2052,11 +2024,39 @@
       "video_id": "watch?v=5_4JgbArmBU",
       "question": "Be honest, was #4 robbed?",
       "commented": true
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "Capybara",
+      "title": "Ranking Most Awkward Capybara Moments",
+      "video_id": "watch?v=1KuZTcTslBU",
+      "question": "Did #1 actually deserve the top spot or was #4 more awkward? 🤔"
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "Lethal Company",
+      "title": "Ranking Most Unexpected Lethal Company Moments",
+      "video_id": "watch?v=Ohb5ZS6QAyc",
+      "question": "Which moment deserved #1: the boogie down or the scream? 🤔"
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "Animals Being Derps",
+      "title": "Ranking Craziest Animal Moments",
+      "video_id": "watch?v=_MgAB03IBbg",
+      "question": "Did the peacock or the chef axolotl deserve #1? 🤔"
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "Toddler And Dog",
+      "title": "Ranking Wildest Toddler And Dog Moments",
+      "video_id": "watch?v=aPCvoLy7asM",
+      "question": "Did #5 or #1 deserve the top spot for wildest moment? 🤔"
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "slots": [
       "18:00",
       "19:00",
@@ -2064,6 +2064,6 @@
       "21:00"
     ]
   },
-  "hook_index": 1,
+  "hook_index": 5,
   "part_two_queue": []
 }
