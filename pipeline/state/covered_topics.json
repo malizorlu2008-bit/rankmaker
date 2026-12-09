@@ -458,41 +458,13 @@
     "Puppy Moments",
     "Wedding",
     "Capybara",
-    "Animals Being Derps"
+    "Animals Being Derps",
+    "Toddler And Dog",
+    "Call Of Duty Moments",
+    "Capybara",
+    "Goat Screaming"
   ],
   "uploads": [
-    {
-      "date": "2026-10-20",
-      "topic": "Puppy Moments",
-      "title": "Ranking Most Awkward Puppy Moments",
-      "video_id": "watch?v=t8ccE0v1i8w",
-      "question": "Be honest, did #1 deserve the top spot or was #3 way more awkward? 🐶",
-      "commented": true
-    },
-    {
-      "date": "2026-10-20",
-      "topic": "Horror Game Reaction",
-      "title": "Ranking Weirdest Horror Game Moments",
-      "video_id": "watch?v=0X4WJ5A3xD4",
-      "question": "Did #1 actually deserve top spot or was #5 weirder?",
-      "commented": true
-    },
-    {
-      "date": "2026-10-20",
-      "topic": "Horse Moments",
-      "title": "Ranking Weirdest Horse Moments",
-      "video_id": "watch?v=MgS_GZ1bKQM",
-      "question": "Was #3 actually the weirdest moment or did #5 get robbed?",
-      "commented": true
-    },
-    {
-      "date": "2026-10-20",
-      "topic": "Fall Guys",
-      "title": "Ranking Most Awkward Fall Guys Moments",
-      "video_id": "watch?v=Bm4EEeNaIk4",
-      "question": "Did #1 really deserve top spot or was #3 stolen?",
-      "commented": true
-    },
     {
       "date": "2026-10-21",
       "topic": "Puppy Moments",
@@ -2060,11 +2032,39 @@
       "video_id": "watch?v=FCcKUYCHD5s",
       "question": "Be honest, did Gary the goose deserve the #1 spot? 🤔",
       "commented": true
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "Toddler And Dog",
+      "title": "Ranking Most Unexpected Toddler And Dog Moments",
+      "video_id": "watch?v=J1YZtEj_cVw",
+      "question": "Which clip deserved the #1 spot: #3 or #5? 👇"
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "Call Of Duty Moments",
+      "title": "Ranking Most Savage Call Of Duty Moments",
+      "video_id": "watch?v=HG4wOSBywQk",
+      "question": "Was #4's skin robbery worse than #2 missing every shot? 💀"
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "Capybara",
+      "title": "Ranking Most Awkward Capybara Moments",
+      "video_id": "watch?v=5l5yDPiaJUs",
+      "question": "Which awkward capybara moment deserved the #1 spot?"
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "Goat Screaming",
+      "title": "Ranking Wildest Goat Moments",
+      "video_id": "watch?v=SVuwx4jsiaU",
+      "question": "Which of these goat moments deserved the #1 spot? 🐐"
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "slots": [
       "18:00",
       "19:00",
@@ -2072,6 +2072,6 @@
       "21:00"
     ]
   },
-  "hook_index": 9,
+  "hook_index": 13,
   "part_two_queue": []
 }
