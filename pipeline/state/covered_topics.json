@@ -462,41 +462,13 @@
     "Toddler And Dog",
     "Call Of Duty Moments",
     "Capybara",
-    "Goat Screaming"
+    "Goat Screaming",
+    "Puppy Moments",
+    "Valorant Moments",
+    "Freestyle Football",
+    "Horror Game Reaction"
   ],
   "uploads": [
-    {
-      "date": "2026-10-21",
-      "topic": "Puppy Moments",
-      "title": "Ranking Most Savage Puppy Moments",
-      "video_id": "watch?v=2M75TYlMQaM",
-      "question": "Be honest, did #2 deserve the top spot?",
-      "commented": true
-    },
-    {
-      "date": "2026-10-21",
-      "topic": "Roblox Moments",
-      "title": "Ranking Wildest Roblox Moments",
-      "video_id": "watch?v=gUKk6dsIDRI",
-      "question": "Was #3 or #5 the wilder moment? Pick your fighter 👇",
-      "commented": true
-    },
-    {
-      "date": "2026-10-21",
-      "topic": "Horse Moments",
-      "title": "Ranking Most Savage Horse Moments",
-      "video_id": "watch?v=jH7YhV-Q4Ig",
-      "question": "Was #2 actually the most savage horse moment?",
-      "commented": true
-    },
-    {
-      "date": "2026-10-21",
-      "topic": "Fortnite Moments",
-      "title": "Ranking Most Unreal Fortnite Moments",
-      "video_id": "watch?v=KjdZQeY5quU",
-      "question": "Be honest, was #1 actually the most unreal or did #4 get robbed? 🤔",
-      "commented": true
-    },
     {
       "date": "2026-10-22",
       "topic": "Puppy Moments",
@@ -2064,11 +2036,39 @@
       "video_id": "watch?v=SVuwx4jsiaU",
       "question": "Which of these goat moments deserved the #1 spot? 🐐",
       "commented": true
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Puppy Moments",
+      "title": "Ranking Most Savage Puppy Moments",
+      "video_id": "watch?v=9LJqnow-yTc",
+      "question": "Did #1 actually deserve top spot, or was #3 stolen?"
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Valorant Moments",
+      "title": "Ranking Most Epic Valorant Moments",
+      "video_id": "watch?v=85qeBbHemFo",
+      "question": "Be honest, did #4 deserve the top spot? 💀"
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Freestyle Football",
+      "title": "Ranking Most Savage Freestyle Football Moments",
+      "video_id": "watch?v=NZweiFWHrWw",
+      "question": "Be honest, did the suit trick deserve #1?"
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Horror Game Reaction",
+      "title": "Ranking Funniest Horror Game Moments",
+      "video_id": "watch?v=tBoevJ8yRHI",
+      "question": "Did #1 really have the worst survival instincts, or was #5 worse? 😂"
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "slots": [
       "18:00",
       "19:00",
@@ -2076,6 +2076,6 @@
       "21:00"
     ]
   },
-  "hook_index": 13,
+  "hook_index": 17,
   "part_two_queue": []
 }
