@@ -466,41 +466,13 @@
     "Puppy Moments",
     "Valorant Moments",
     "Freestyle Football",
-    "Horror Game Reaction"
+    "Horror Game Reaction",
+    "Snowboard Fail",
+    "Rage Quit",
+    "Ice Rink",
+    "GTA Moments"
   ],
   "uploads": [
-    {
-      "date": "2026-10-22",
-      "topic": "Puppy Moments",
-      "title": "Ranking Weirdest Puppy Moments",
-      "video_id": "watch?v=mnOrdZWk5yk",
-      "question": "Did #3 or #5 have the worst fall? 😂",
-      "commented": true
-    },
-    {
-      "date": "2026-10-22",
-      "topic": "Minecraft Moments",
-      "title": "Ranking Weirdest Minecraft Moments",
-      "video_id": "watch?v=Cjjj2ipgdwk",
-      "question": "Be honest, was #5 actually the weirdest moment?",
-      "commented": true
-    },
-    {
-      "date": "2026-10-22",
-      "topic": "Horse Moments",
-      "title": "Ranking Most Awkward Horse Moments",
-      "video_id": "watch?v=cdGu1UBoUIE",
-      "question": "Did #1 deserve the top spot, or was #4 a worse fail? 🐴",
-      "commented": true
-    },
-    {
-      "date": "2026-10-22",
-      "topic": "Lethal Company",
-      "title": "Ranking Most Epic Lethal Company Moments",
-      "video_id": "watch?v=s9uwiwUD7-o",
-      "question": "Be honest, was #3 or #5 the most epic moment here? 🤔",
-      "commented": true
-    },
     {
       "date": "2026-10-23",
       "topic": "Horse Moments",
@@ -2068,11 +2040,39 @@
       "video_id": "watch?v=tBoevJ8yRHI",
       "question": "Did #1 really have the worst survival instincts, or was #5 worse? 😂",
       "commented": true
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Snowboard Fail",
+      "title": "Ranking Funniest Snowboard Fails",
+      "video_id": "watch?v=VfD7hq4fK8I",
+      "question": "Be honest, was #4 or #1 the worst fail? 💀"
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Rage Quit",
+      "title": "Ranking Craziest Rage Quit Moments",
+      "video_id": "watch?v=tb_mI6cmFKU",
+      "question": "Which clip had the most justified rage? #1 or #3?"
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "Ice Rink",
+      "title": "Ranking Weirdest Ice Skating Moments",
+      "video_id": "watch?v=HZ6dTu3_iIo",
+      "question": "Did the cameraman clip deserve #1 or was the backflip better?"
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "GTA Moments",
+      "title": "Ranking Most Epic GTA Moments",
+      "video_id": "watch?v=outd1kHcj78",
+      "question": "Which moment deserved #1: the low level trap or the store ambush? 💀"
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "slots": [
       "18:00",
       "19:00",
@@ -2080,6 +2080,6 @@
       "21:00"
     ]
   },
-  "hook_index": 17,
+  "hook_index": 21,
   "part_two_queue": []
 }
