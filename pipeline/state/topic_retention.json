@@ -1,54 +1,55 @@
 {
-  "tarih": "2026-12-11",
+  "tarih": "2026-12-12",
   "pencere_gun": 60,
   "kanal_orani": 56.0,
   "olculen_video": 156,
   "konular": {
     "Rocket League Moments": 76.7,
     "Football Skills": 61.8,
-    "Minecraft Moments": 66.6,
+    "Minecraft Moments": 74.1,
     "Freestyle Football": 53.0,
-    "Cow Moments": 60.7,
+    "Cow Moments": 57.4,
     "Cat Jump Moments": 69.9,
-    "Wedding": 53.3,
+    "Wedding": 54.6,
     "Valorant Moments": 57.9,
     "Horror Game Reaction": 70.0,
     "Horse Moments": 55.7,
     "Puppy Moments": 48.3,
-    "Fortnite Moments": 57.7,
+    "Fortnite Moments": 59.6,
     "Dog Zoomies": 65.2,
     "Scared Cat": 59.1,
     "GTA Moments": 43.2,
     "Roblox Moments": 52.1,
     "Snow Fail": 55.3,
     "Raccoon Stealing": 49.5,
-    "Capybara": 40.5,
-    "Jet Ski Fail": 42.4
+    "Capybara": 40.1,
+    "Jet Ski Fail": 42.4,
+    "Call Of Duty Moments": 46.1
   },
   "videolar": {
     "-yUNvPPSn_w": {
       "konu": "Rocket League Moments",
       "oran": 73.8,
       "saniye": 36.0,
-      "izlenme": 816830
+      "izlenme": 824667
     },
     "o-xqmg2UIzs": {
       "konu": "Rocket League Moments",
-      "oran": 77.2,
+      "oran": 77.3,
       "saniye": 34.0,
-      "izlenme": 446301
+      "izlenme": 453467
     },
     "6sA3DgsR8q0": {
       "konu": "Rocket League Moments",
       "oran": 79.4,
       "saniye": 33.0,
-      "izlenme": 414097
+      "izlenme": 414535
     },
     "fMdgD7_kYsY": {
       "konu": "Rocket League Moments",
       "oran": 77.2,
       "saniye": 37.0,
-      "izlenme": 355102
+      "izlenme": 355953
     },
     "UmZhitPkiXE": {
       "konu": "Football Skills",
@@ -108,7 +109,7 @@
       "konu": "Horror Game Reaction",
       "oran": 70.0,
       "saniye": 35.0,
-      "izlenme": 16273
+      "izlenme": 16274
     },
     "bGJ_e_pSrSg": {
       "konu": "Cow Moments",
@@ -162,7 +163,7 @@
       "konu": "Cow Moments",
       "oran": 54.1,
       "saniye": 23.0,
-      "izlenme": 10908
+      "izlenme": 10922
     },
     "sXh_5DORA_w": {
       "konu": "Rocket League Moments",
@@ -186,7 +187,7 @@
       "konu": "Freestyle Football",
       "oran": 68.1,
       "saniye": 33.0,
-      "izlenme": 9666
+      "izlenme": 9674
     },
     "MnL7aXao2lE": {
       "konu": "Wedding",
@@ -199,6 +200,12 @@
       "oran": 61.6,
       "saniye": 28.0,
       "izlenme": 9543
+    },
+    "jHnHpNZjnRg": {
+      "konu": "Cat Knocking Things",
+      "oran": 60.4,
+      "saniye": 27.0,
+      "izlenme": 9391
     },
     "vPfTwwyxp8o": {
       "konu": "Fortnite Moments",
@@ -217,12 +224,6 @@
       "oran": 47.9,
       "saniye": 22.0,
       "izlenme": 8841
-    },
-    "jHnHpNZjnRg": {
-      "konu": "Cat Knocking Things",
-      "oran": 60.4,
-      "saniye": 27.0,
-      "izlenme": 8701
     },
     "iZdakQf-nZQ": {
       "konu": "Minecraft Moments",
@@ -264,25 +265,25 @@
       "konu": "Fortnite Moments",
       "oran": 82.1,
       "saniye": 33.0,
-      "izlenme": 7416
+      "izlenme": 7417
     },
     "PoUFiss1D-w": {
       "konu": "Football Skills",
       "oran": 65.0,
       "saniye": 28.0,
-      "izlenme": 7393
+      "izlenme": 7394
     },
     "c21lUOMBfvY": {
       "konu": "GTA Moments",
-      "oran": 73.7,
+      "oran": 73.8,
       "saniye": 35.0,
       "izlenme": 7331
     },
     "PBkUBJwxnMQ": {
       "konu": "Snow Fail",
-      "oran": 61.9,
+      "oran": 61.7,
       "saniye": 25.0,
-      "izlenme": 7152
+      "izlenme": 7189
     },
     "Nvn5DtyBnWM": {
       "konu": "Horse Moments",
@@ -302,17 +303,17 @@
       "saniye": 39.0,
       "izlenme": 6412
     },
+    "7sE6W7SUxDs": {
+      "konu": "Raccoon Stealing",
+      "oran": 56.7,
+      "saniye": 25.0,
+      "izlenme": 6097
+    },
     "96eZU6q0_Hs": {
       "konu": "Wedding",
       "oran": 67.8,
       "saniye": 31.0,
       "izlenme": 6061
-    },
-    "7sE6W7SUxDs": {
-      "konu": "Raccoon Stealing",
-      "oran": 56.3,
-      "saniye": 25.0,
-      "izlenme": 6054
     },
     "-73Yj6q8wb0": {
       "konu": "Wedding",
@@ -328,9 +329,9 @@
     },
     "xEKvbmJwT-I": {
       "konu": "Parrot Talking",
-      "oran": 60.3,
+      "oran": 60.2,
       "saniye": 28.0,
-      "izlenme": 5897
+      "izlenme": 5922
     },
     "BbYceDVRFI8": {
       "konu": "Horror Game Reaction",
@@ -344,17 +345,17 @@
       "saniye": 24.0,
       "izlenme": 5805
     },
+    "Ohb5ZS6QAyc": {
+      "konu": "Lethal Company",
+      "oran": 60.0,
+      "saniye": 27.0,
+      "izlenme": 5713
+    },
     "Ak5n_bo8vvk": {
       "konu": "Puppy Moments",
       "oran": 63.3,
       "saniye": 27.0,
       "izlenme": 5698
-    },
-    "Ohb5ZS6QAyc": {
-      "konu": "Lethal Company",
-      "oran": 60.1,
-      "saniye": 27.0,
-      "izlenme": 5669
     },
     "ZHZ6qhEcwds": {
       "konu": "Horse Moments",
@@ -368,6 +369,12 @@
       "saniye": 21.0,
       "izlenme": 5584
     },
+    "1KuZTcTslBU": {
+      "konu": "Capybara",
+      "oran": 43.8,
+      "saniye": 18.0,
+      "izlenme": 5563
+    },
     "5oVl0mFXccw": {
       "konu": "Ring Camera",
       "oran": 72.0,
@@ -376,9 +383,9 @@
     },
     "0F0w--lVsj0": {
       "konu": "Capybara",
-      "oran": 47.9,
+      "oran": 47.8,
       "saniye": 22.0,
-      "izlenme": 5450
+      "izlenme": 5508
     },
     "7ZL9xi368UM": {
       "konu": "Animals Being Derps",
@@ -416,17 +423,11 @@
       "saniye": 29.0,
       "izlenme": 4859
     },
-    "1KuZTcTslBU": {
-      "konu": "Capybara",
-      "oran": 44.6,
-      "saniye": 18.0,
-      "izlenme": 4847
-    },
     "_BzN2v6D7xs": {
       "konu": "Snow Fail",
       "oran": 42.3,
       "saniye": 17.0,
-      "izlenme": 4789
+      "izlenme": 4791
     },
     "lrtsnFXEWRA": {
       "konu": "Freestyle Football",
@@ -476,17 +477,23 @@
       "saniye": 30.0,
       "izlenme": 4085
     },
+    "_MgAB03IBbg": {
+      "konu": "Animals Being Derps",
+      "oran": 37.9,
+      "saniye": 17.0,
+      "izlenme": 4077
+    },
     "u0Ab3HSocow": {
       "konu": "Valorant Moments",
       "oran": 48.7,
       "saniye": 22.0,
       "izlenme": 4029
     },
-    "_MgAB03IBbg": {
-      "konu": "Animals Being Derps",
-      "oran": 37.8,
-      "saniye": 17.0,
-      "izlenme": 4025
+    "aPCvoLy7asM": {
+      "konu": "Toddler And Dog",
+      "oran": 54.4,
+      "saniye": 23.0,
+      "izlenme": 3977
     },
     "AvlbX0_kHKU": {
       "konu": "Cow Moments",
@@ -494,17 +501,11 @@
       "saniye": 32.0,
       "izlenme": 3876
     },
-    "aPCvoLy7asM": {
-      "konu": "Toddler And Dog",
-      "oran": 54.8,
-      "saniye": 24.0,
-      "izlenme": 3846
-    },
     "l7G0a5l9zP8": {
       "konu": "Parrot Talking",
-      "oran": 40.6,
+      "oran": 40.7,
       "saniye": 20.0,
-      "izlenme": 3684
+      "izlenme": 3707
     },
     "WyKzj2OZ7fw": {
       "konu": "Cat Jump Moments",
@@ -534,7 +535,7 @@
       "konu": "Fortnite Moments",
       "oran": 49.0,
       "saniye": 19.0,
-      "izlenme": 3380
+      "izlenme": 3382
     },
     "AiSr090_udc": {
       "konu": "GTA Moments",
@@ -565,12 +566,6 @@
       "oran": 48.7,
       "saniye": 20.0,
       "izlenme": 3165
-    },
-    "104qnluIyX8": {
-      "konu": "Fortnite Moments",
-      "oran": 51.4,
-      "saniye": 23.0,
-      "izlenme": 3114
     },
     "jx_0vkSOOTQ": {
       "konu": "GTA Moments",
@@ -618,19 +613,19 @@
       "konu": "GTA Moments",
       "oran": 42.9,
       "saniye": 20.0,
-      "izlenme": 2938
+      "izlenme": 2943
     },
     "yYpGMfNzgwk": {
       "konu": "Puppy Moments",
-      "oran": 36.3,
+      "oran": 36.2,
       "saniye": 18.0,
-      "izlenme": 2859
+      "izlenme": 2895
     },
     "7arG_A8Wtdo": {
       "konu": "Capybara",
-      "oran": 36.4,
+      "oran": 36.5,
       "saniye": 16.0,
-      "izlenme": 2806
+      "izlenme": 2841
     },
     "5v_QxffscxM": {
       "konu": "Minecraft Moments",
@@ -722,11 +717,17 @@
       "saniye": 18.0,
       "izlenme": 2129
     },
+    "F-EKhvbQ-F4": {
+      "konu": "Wedding",
+      "oran": 54.8,
+      "saniye": 25.0,
+      "izlenme": 2119
+    },
     "NOAVZhB0iL4": {
       "konu": "Fortnite Moments",
       "oran": 44.0,
       "saniye": 21.0,
-      "izlenme": 2105
+      "izlenme": 2106
     },
     "Y50CQ7PHJz0": {
       "konu": "Puppy Moments",
@@ -744,7 +745,7 @@
       "konu": "Roblox Moments",
       "oran": 44.8,
       "saniye": 21.0,
-      "izlenme": 2051
+      "izlenme": 2052
     },
     "nQttX3a-Azo": {
       "konu": "Roblox Moments",
@@ -776,6 +777,12 @@
       "saniye": 19.0,
       "izlenme": 1894
     },
+    "ASbstuXDj0Y": {
+      "konu": "Capybara",
+      "oran": 33.7,
+      "saniye": 14.0,
+      "izlenme": 1838
+    },
     "lHghLZXl3YM": {
       "konu": "Jet Ski Fail",
       "oran": 46.1,
@@ -799,12 +806,6 @@
       "oran": 58.2,
       "saniye": 26.0,
       "izlenme": 1775
-    },
-    "ASbstuXDj0Y": {
-      "konu": "Capybara",
-      "oran": 33.3,
-      "saniye": 14.0,
-      "izlenme": 1774
     },
     "xRGYgLwiNf4": {
       "konu": "Wedding",
@@ -830,12 +831,6 @@
       "saniye": 19.0,
       "izlenme": 1655
     },
-    "F-EKhvbQ-F4": {
-      "konu": "Wedding",
-      "oran": 53.3,
-      "saniye": 25.0,
-      "izlenme": 1612
-    },
     "mQFLu5nMHkw": {
       "konu": "Football Skills",
       "oran": 57.1,
@@ -856,21 +851,21 @@
     },
     "5_4JgbArmBU": {
       "konu": "Roblox Moments",
-      "oran": 52.1,
-      "saniye": 21.0,
-      "izlenme": 1499
+      "oran": 52.4,
+      "saniye": 22.0,
+      "izlenme": 1573
     },
     "vRQGoFRGYao": {
       "konu": "Capybara",
-      "oran": 63.7,
+      "oran": 63.2,
       "saniye": 31.0,
-      "izlenme": 1490
+      "izlenme": 1529
     },
-    "FhwT36NBbFE": {
-      "konu": "Minecraft Moments",
-      "oran": 48.5,
-      "saniye": 24.0,
-      "izlenme": 1451
+    "HG4wOSBywQk": {
+      "konu": "Call Of Duty Moments",
+      "oran": 46.1,
+      "saniye": 23.0,
+      "izlenme": 1470
     },
     "9EPeS8N3te4": {
       "konu": "Scared Cat",
@@ -884,6 +879,12 @@
       "saniye": 21.0,
       "izlenme": 1423
     },
+    "AtbpMsMvMRE": {
+      "konu": "Raccoon Stealing",
+      "oran": 43.8,
+      "saniye": 16.0,
+      "izlenme": 1411
+    },
     "ULU07HSz8Ew": {
       "konu": "Roblox Moments",
       "oran": 48.0,
@@ -895,12 +896,6 @@
       "oran": 46.8,
       "saniye": 21.0,
       "izlenme": 1411
-    },
-    "AtbpMsMvMRE": {
-      "konu": "Raccoon Stealing",
-      "oran": 43.8,
-      "saniye": 16.0,
-      "izlenme": 1410
     },
     "z2BN3QOnNNg": {
       "konu": "Puppy Moments",
@@ -961,6 +956,12 @@
       "oran": 60.8,
       "saniye": 30.0,
       "izlenme": 1213
+    },
+    "8PDlQFqhMkI": {
+      "konu": "Cow Moments",
+      "oran": 47.2,
+      "saniye": 21.0,
+      "izlenme": 1212
     }
   }
 }

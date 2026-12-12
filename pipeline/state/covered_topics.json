@@ -470,41 +470,13 @@
     "Snowboard Fail",
     "Rage Quit",
     "Ice Rink",
-    "GTA Moments"
+    "GTA Moments",
+    "Puppy Moments",
+    "Call Of Duty Moments",
+    "Horse Moments",
+    "CS2 Moments"
   ],
   "uploads": [
-    {
-      "date": "2026-10-23",
-      "topic": "Horse Moments",
-      "title": "Ranking Craziest Horse Moments",
-      "video_id": "watch?v=t9ou91l-ItI",
-      "question": "Be honest, which clip actually deserved the #1 spot? 🐎",
-      "commented": true
-    },
-    {
-      "date": "2026-10-23",
-      "topic": "Fortnite Moments",
-      "title": "Ranking Most Epic Fortnite Moments",
-      "video_id": "watch?v=104qnluIyX8",
-      "question": "Be honest, was #5's nostalgia moment really the #1 epic moment? 😭",
-      "commented": true
-    },
-    {
-      "date": "2026-10-23",
-      "topic": "Ring Camera",
-      "title": "Ranking Most Savage Ring Camera Moments",
-      "video_id": "watch?v=d_emNCp3Da8",
-      "question": "Which clip was actually the most savage? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-23",
-      "topic": "Minecraft Moments",
-      "title": "Ranking Most Savage Minecraft Moments",
-      "video_id": "watch?v=FhwT36NBbFE",
-      "question": "Be honest, was #1 or #5 the most savage moment? 🤔",
-      "commented": true
-    },
     {
       "date": "2026-10-24",
       "topic": "Puppy Moments",
@@ -2072,11 +2044,39 @@
       "video_id": "watch?v=outd1kHcj78",
       "question": "Which moment deserved #1: the low level trap or the store ambush? 💀",
       "commented": true
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Puppy Moments",
+      "title": "Ranking Most Epic Puppy Moments",
+      "video_id": "watch?v=VMNJscMvEWQ",
+      "question": "Be honest, did the tiny Frenchie actually deserve #1? 🐶"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Call Of Duty Moments",
+      "title": "Ranking Craziest Call Of Duty Moments",
+      "video_id": "watch?v=-dYHVUCw-2s",
+      "question": "Was #3's lobby hunt or #5's revenge slap the true #1 clip? 🎮"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Horse Moments",
+      "title": "Ranking Most Unreal Horse Moments",
+      "video_id": "watch?v=k_vcHC8QLyA",
+      "question": "Which clip deserved #1 in this ranking? 🐴"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "CS2 Moments",
+      "title": "Ranking Funniest CS2 Moments",
+      "video_id": "watch?v=-nOc_ZsNYU0",
+      "question": "Which clip actually deserved the #1 spot? 💀"
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "slots": [
       "18:00",
       "19:00",
@@ -2084,6 +2084,6 @@
       "21:00"
     ]
   },
-  "hook_index": 21,
+  "hook_index": 25,
   "part_two_queue": []
 }
