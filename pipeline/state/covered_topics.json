@@ -474,41 +474,13 @@
     "Puppy Moments",
     "Call Of Duty Moments",
     "Horse Moments",
+    "CS2 Moments",
+    "Cow Moments",
+    "Wedding",
+    "Monkey Stealing",
     "CS2 Moments"
   ],
   "uploads": [
-    {
-      "date": "2026-10-24",
-      "topic": "Puppy Moments",
-      "title": "Ranking Most Unreal Puppy Moments",
-      "video_id": "watch?v=z2BN3QOnNNg",
-      "question": "Be honest, was #5 the cutest puppy moment or did #1 win? 🐶",
-      "commented": true
-    },
-    {
-      "date": "2026-10-24",
-      "topic": "Fortnite Moments",
-      "title": "Ranking Most Savage Fortnite Moments",
-      "video_id": "watch?v=TlVidqhnrss",
-      "question": "Which clip was the most savage fail, #3 or #4? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-10-24",
-      "topic": "Freestyle Football",
-      "title": "Ranking Most Epic Freestyle Football Moments",
-      "video_id": "watch?v=0nTBQ6_Kk50",
-      "question": "Be honest, was #1 actually the most epic trick here?",
-      "commented": true
-    },
-    {
-      "date": "2026-10-24",
-      "topic": "Horse Moments",
-      "title": "Ranking Funniest Horse Moments",
-      "video_id": "watch?v=ZHZ6qhEcwds",
-      "question": "Which horse fail made you laugh the hardest? 🐴",
-      "commented": true
-    },
     {
       "date": "2026-10-25",
       "topic": "Ring Camera",
@@ -2076,11 +2048,39 @@
       "video_id": "watch?v=-nOc_ZsNYU0",
       "question": "Which clip actually deserved the #1 spot? 💀",
       "commented": true
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "Cow Moments",
+      "title": "Ranking Most Epic Cow Moments",
+      "video_id": "watch?v=AP5-gU8ovGU",
+      "question": "Was #1 really the most epic moment, or was #4 robbed? 🐮"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "Wedding",
+      "title": "Ranking Best Wedding Fails",
+      "video_id": "watch?v=zbptr5Qa4Bg",
+      "question": "Which wedding fail was the worst, #1 or #5?"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "Monkey Stealing",
+      "title": "Ranking Most Savage Monkey Moments",
+      "video_id": "watch?v=CszkOuH0ccs",
+      "question": "Be honest, was #1 actually the most savage or did #3 get robbed? 💀"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "CS2 Moments",
+      "title": "Ranking Most Awkward CS2 Moments",
+      "video_id": "watch?v=RUkYLpU_n1w",
+      "question": "Be honest, was #5 or #1 the most awkward moment? 💀"
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "slots": [
       "18:00",
       "19:00",
@@ -2088,6 +2088,6 @@
       "21:00"
     ]
   },
-  "hook_index": 25,
+  "hook_index": 1,
   "part_two_queue": []
 }
