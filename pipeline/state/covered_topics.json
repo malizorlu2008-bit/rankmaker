@@ -482,41 +482,13 @@
     "Horse Moments",
     "Fortnite Moments",
     "Skate Fail",
-    "Call Of Duty Moments"
+    "Call Of Duty Moments",
+    "Ice Rink",
+    "Fortnite Moments",
+    "Horse Moments",
+    "Lethal Company"
   ],
   "uploads": [
-    {
-      "date": "2026-10-26",
-      "topic": "Puppy Moments",
-      "title": "Ranking Most Awkward Puppy Moments",
-      "video_id": "watch?v=PYJWyYnyOTc",
-      "question": "Which puppy had the most awkward moment, #2 or #5? 🐶",
-      "commented": true
-    },
-    {
-      "date": "2026-10-26",
-      "topic": "CS2 Moments",
-      "title": "Ranking Funniest CS2 Moments",
-      "video_id": "watch?v=pLOWJ1yZpFs",
-      "question": "Be honest, was #1 actually the funniest clip? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-10-26",
-      "topic": "Jet Ski Fail",
-      "title": "Ranking Most Painful Jet Ski Fails",
-      "video_id": "watch?v=9vriOpa18_o",
-      "question": "Which wipeout was actually the worst? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-26",
-      "topic": "Fortnite Moments",
-      "title": "Ranking Weirdest Fortnite Moments",
-      "video_id": "watch?v=49GIepAYfRw",
-      "question": "Which clip was actually the weirdest: #3 or #5? 🤔",
-      "commented": true
-    },
     {
       "date": "2026-10-27",
       "topic": "Cat Jump Moments",
@@ -2084,11 +2056,39 @@
       "video_id": "watch?v=cYyQ8voucOk",
       "question": "Was Halloween Warzone really peak Call of Duty, or is nostalgia talking? 🎃",
       "commented": true
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "Ice Rink",
+      "title": "Ranking Funniest Ice Skating Moments",
+      "video_id": "watch?v=sUsLXvqjpOE",
+      "question": "Was clip #4 the most relatable fail or should it be #1? ⛸️"
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "Fortnite Moments",
+      "title": "Ranking Funniest Fortnite Moments",
+      "video_id": "watch?v=SLE1lQwT40E",
+      "question": "Be honest, was #2 actually the funniest or was #5 robbed? 🤔"
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "Horse Moments",
+      "title": "Ranking Most Savage Horse Moments",
+      "video_id": "watch?v=AlBEbPrNw_U",
+      "question": "Was #2 really more savage than #5? Pick your winner! 🐴"
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "Lethal Company",
+      "title": "Ranking Most Epic Lethal Company Moments",
+      "video_id": "watch?v=HRmvbbcKzLk",
+      "question": "Did #1's scream deserve first or was #3 getting deleted robbed? 💀"
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "slots": [
       "18:00",
       "19:00",
@@ -2096,6 +2096,6 @@
       "21:00"
     ]
   },
-  "hook_index": 5,
+  "hook_index": 9,
   "part_two_queue": []
 }
