@@ -9,6 +9,7 @@ import math, os, subprocess, sys, wave
 import numpy as np
 import pyvista as pv
 from PIL import Image, ImageDraw, ImageFont
+IMZA = open(os.path.expanduser("~/.reels_imza")).read().strip() if os.path.exists(os.path.expanduser("~/.reels_imza")) else ""  # kanal imzasi depoda tutulmaz
 
 FF, OUT = sys.argv[1], sys.argv[2]
 BURASI = os.path.dirname(os.path.abspath(__file__))
@@ -172,7 +173,7 @@ def kare(fr):
         if t > 11.8:
             yazi(d, (W / 2, 1600), "So what DOES work?", 64, SARI)
             yazi(d, (W / 2, 1680), "Next trial  ▸", 46, BEYAZ, ag=800)
-    yazi(d, (W / 2, 1810), "@drmuhammetalizorlu", 34, (255, 255, 255, 170), ag=800)
+    yazi(d, (W / 2, 1810), IMZA, 34, (255, 255, 255, 170), ag=800)
     return Image.alpha_composite(img, k).convert("RGB")
 
 # ---------------- ses ----------------

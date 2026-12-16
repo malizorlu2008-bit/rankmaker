@@ -9,6 +9,7 @@ import math, os, random, subprocess, sys, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 import pikselfont as PF
+IMZA = open(os.path.expanduser("~/.reels_imza")).read().strip() if os.path.exists(os.path.expanduser("~/.reels_imza")) else ""  # kanal imzasi depoda tutulmaz
 
 FF = sys.argv[1]
 OUT = sys.argv[2]
@@ -305,7 +306,7 @@ def kare(fr):
         if bas <= t < bit:
             metin_blogu(d, ogeler, int((t - bas) * FPS))
 
-    PF.ciz(d, "@DRMUHAMMETALIZORLU", (CW - PF.genislik("@DRMUHAMMETALIZORLU", 1)) // 2, 270, 1, (120, 126, 170), golge=None)
+    PF.ciz(d, IMZA.upper(), (CW - PF.genislik(IMZA.upper(), 1)) // 2, 270, 1, (120, 126, 170), golge=None)
     return img
 
 # ---------- ses ----------

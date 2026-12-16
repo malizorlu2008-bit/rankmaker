@@ -347,6 +347,7 @@ def kare(fr):
     return yazilar(img.convert("RGBA"), t)
 
 from PIL import ImageFilter
+IMZA = open(os.path.expanduser("~/.reels_imza")).read().strip() if os.path.exists(os.path.expanduser("~/.reels_imza")) else ""  # kanal imzasi depoda tutulmaz
 def odak_bulanikligi(rgb, derinlik, odak_mesafe):
     """Derinlik haritasıyla alan derinliği: odak düzleminden uzaklaştıkça bulanıklaşır."""
     d = np.abs(np.nan_to_num(derinlik, nan=1e5))
@@ -430,7 +431,7 @@ def yazilar(img, t):
         ks("Makalelerle Gerçek Bilim", f_serif(78, 700), 900, BORDO)
         ks("science, made with papers", f_serif(52, 500, True), 990, SOLUK)
         kesikli_rozet(kd, W / 2 - 230, 1110, "{ 3 papers · sources in caption }", f_sans(32, 800), BORDO)
-        ks("@drmuhammetalizorlu", f_sans(46, 800), 1290, MUREKKEP)
+        ks(IMZA, f_sans(46, 800), 1290, MUREKKEP)
         k.alpha_composite(kart, (0, y0))
     return Image.alpha_composite(img, k).convert("RGB")
 

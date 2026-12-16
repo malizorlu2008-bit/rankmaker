@@ -8,6 +8,7 @@ import numpy as np
 import pyvista as pv
 from PIL import Image, ImageDraw, ImageFont
 from skimage import measure, filters
+IMZA = open(os.path.expanduser("~/.reels_imza")).read().strip() if os.path.exists(os.path.expanduser("~/.reels_imza")) else ""  # kanal imzasi depoda tutulmaz
 
 FF, OUT = sys.argv[1], sys.argv[2]
 BURASI = os.path.dirname(os.path.abspath(__file__))
@@ -223,7 +224,7 @@ def kare(fr):
     for a, b, ogeler in METIN:
         if a <= t < b: metin_ciz(katman, ogeler, int((t - a) * FPS))
     d = ImageDraw.Draw(katman)
-    d.text(((W - d.textlength("@drmuhammetalizorlu", font=font(38, 800))) / 2, 1640), "@drmuhammetalizorlu",
+    d.text(((W - d.textlength(IMZA, font=font(38, 800))) / 2, 1640), IMZA,
            font=font(38, 800), fill=(255, 255, 255, 170), stroke_width=3, stroke_fill=(0, 0, 0, 170))
     img = Image.alpha_composite(img, katman)
     return img.convert("RGB")

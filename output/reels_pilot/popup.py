@@ -19,6 +19,7 @@ import numpy as np
 import pyvista as pv
 from PIL import Image, ImageDraw, ImageFont
 from skimage import filters
+IMZA = open(os.path.expanduser("~/.reels_imza")).read().strip() if os.path.exists(os.path.expanduser("~/.reels_imza")) else ""  # kanal imzasi depoda tutulmaz
 
 FF, OUT = sys.argv[1], sys.argv[2]
 B = os.path.dirname(os.path.abspath(__file__))
@@ -328,7 +329,7 @@ def yazilar(img, t):
         ks("Makalelerle Gerçek Bilim", f_serif(78, 700), 900, BORDO)
         ks("science, made with papers", f_serif(52, 500, True), 990, SOLUK)
         kesikli_rozet(kd, W / 2 - 230, 1110, "{ 3 papers · sources in caption }", f_sans(32, 800), BORDO)
-        ks("@drmuhammetalizorlu", f_sans(46, 800), 1290, MUREKKEP)
+        ks(IMZA, f_sans(46, 800), 1290, MUREKKEP)
         k.alpha_composite(kart, (0, y0))
     return Image.alpha_composite(img, k).convert("RGB")
 

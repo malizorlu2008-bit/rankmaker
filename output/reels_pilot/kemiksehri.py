@@ -11,6 +11,7 @@ import math, os, subprocess, sys, wave
 import numpy as np
 import pyvista as pv
 from PIL import Image, ImageDraw, ImageFont
+IMZA = open(os.path.expanduser("~/.reels_imza")).read().strip() if os.path.exists(os.path.expanduser("~/.reels_imza")) else ""  # kanal imzasi depoda tutulmaz
 
 FF, OUT = sys.argv[1], sys.argv[2]
 BURASI = os.path.dirname(os.path.abspath(__file__))
@@ -313,7 +314,7 @@ METIN = [
     (14.2, 18.0, [("13 trials: + exercise", 64, BEYAZ), ("SIGNIFICANT GAIN", 104, hex2rgb(YESIL_A))]),
     (18.0, 22.0, [("Stop loading...", 84, BEYAZ), ("the city shrinks.", 84, hex2rgb(BORDO_A))]),
     (22.0, 24.2, [("Give your bones a reason:", 62, BEYAZ), ("LIFT.", 200, SARI)]),
-    (24.2, 26.1, [("Science, made with papers.", 58, hex2rgb(KREM_A)), ("@drmuhammetalizorlu", 64, BEYAZ)]),
+    (24.2, 26.1, [("Science, made with papers.", 58, hex2rgb(KREM_A)), (IMZA, 64, BEYAZ)]),
 ]
 
 def yazilar(img, t, uyku_yaz, unlem):

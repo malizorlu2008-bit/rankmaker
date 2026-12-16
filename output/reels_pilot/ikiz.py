@@ -9,6 +9,7 @@ import numpy as np
 import pyvista as pv
 from PIL import Image, ImageDraw, ImageFont
 from skimage import measure, filters
+IMZA = open(os.path.expanduser("~/.reels_imza")).read().strip() if os.path.exists(os.path.expanduser("~/.reels_imza")) else ""  # kanal imzasi depoda tutulmaz
 
 FF, OUT = sys.argv[1], sys.argv[2]
 BURASI = os.path.dirname(os.path.abspath(__file__))
@@ -100,7 +101,7 @@ def kare(fr):
         yazi(d, (W / 2, 250), "Calcium needs a reason", 70, BEYAZ); yazi(d, (W / 2, 335), "TO STAY: LOAD.", 96, SARI)
         if t > 12.0:
             yazi(d, (W / 2, yalt + 300), "meta-analyses in women: 11 trials (pills) · 13 trials (+exercise)", 30, GRI, 700)
-    yazi(d, (W / 2, 1810), "@drmuhammetalizorlu", 34, (255, 255, 255, 170), 800)
+    yazi(d, (W / 2, 1810), IMZA, 34, (255, 255, 255, 170), 800)
     return Image.alpha_composite(img, k).convert("RGB")
 
 SR = 44100

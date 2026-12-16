@@ -14,6 +14,7 @@ import numpy as np
 import pyvista as pv
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from skimage import filters
+IMZA = open(os.path.expanduser("~/.reels_imza")).read().strip() if os.path.exists(os.path.expanduser("~/.reels_imza")) else ""  # kanal imzasi depoda tutulmaz
 
 FF, OUT = sys.argv[1], sys.argv[2]
 B = os.path.dirname(os.path.abspath(__file__))
@@ -455,7 +456,7 @@ def yazi_katmani(img, t):
         ks("Makalelerle Gerçek Bilim", serif(64), 880, BORDO)
         ks("science, made with papers", serif(40, it=True), 966, SOLUK)
         ks("2 papers · sources in caption", sans(30, 500), 1080, SOLUK)
-        ks("@drmuhammetalizorlu", sans(40, 600), 1250, MUREKKEP)
+        ks(IMZA, sans(40, 600), 1250, MUREKKEP)
         k.alpha_composite(kart, (0, y0))
     return Image.alpha_composite(img, k).convert("RGB")
 
