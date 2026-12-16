@@ -30,3 +30,18 @@ __pycache__/
 make_plastic_keyrings.py
 make_split_keyrings.py
 SETUP_GUIDE_YENI_KURULUM.md
+
+# Ek emniyet (2026-12-17 guvenlik taramasi): gizli/kisisel olabilecek her sey
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mp3
+*.wav
+*cookie*
+*secret*.json
+*token*.json
+.credentials/*
+!.credentials/*.py
+Bolo-Pip/
