@@ -1,6 +1,6 @@
 """Kırık iyileşmesi v2 — kemiğin İÇİ: boyuna kesit üzerinde gerçekçi evreler, yan ışık, yakın kamera.
 
-Mali'nin geri bildirimi (2026-11-28): efektler saçma ve sesini bastırıyor; yazı/ses ani değişiyor;
+Kullanıcı geri bildirimi (2026-11-28): efektler saçma ve sesini bastırıyor; yazı/ses ani değişiyor;
 kırılma ve onarım gerçekçi değil -> kemiğe yaklaş, içini göster, kamera hareketli, yandan güzel ışık.
 Evreler (Marsell & Einhorn 2011, PMID 21489527): pıhtı + inflamasyon -> yumuşak (kıkırdak) kallus ->
 damarlanma + kireçlenme ile sert kallus -> yeniden şekillenme (korteks ve ilik kanalı geri gelir).

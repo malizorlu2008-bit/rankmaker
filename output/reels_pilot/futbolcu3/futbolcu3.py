@@ -1,6 +1,6 @@
 """Futbolcu hikâyesi v3 — komik açılış, gerçek yer düzlemi, ayrı kumaş kıyafetler, çivinin akıbeti (58 sn).
 
-Değişenler (Mali, 2026-11-28): eller şorttan geçiyor/uzuyor, rakip uçuyor, top çime giriyor, forma boyalı gibi,
+Değişenler (kullanıcı, 2026-11-28): eller şorttan geçiyor/uzuyor, rakip uçuyor, top çime giriyor, forma boyalı gibi,
 titanyuma ne oluyor, başı komik olsun, çok izlenen kanallardan (Zack D. Films) ders al.
 Dünya = orijinal BodyParts3D koordinatı / olc (z yukarı, ayak z=0). Tibia kendi hizalı çerçevesinde; vücuttayken
 4x4 matrisle dünyaya konur, dışarı çıkarken dönüş slerp ile çözülür.

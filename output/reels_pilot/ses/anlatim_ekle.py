@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""ElevenLabs ile Mali'nin klon sesinden anlatım üretir ve videoya yerleştirir.
+"""ElevenLabs ile kullanıcının klon sesinden anlatım üretir ve videoya yerleştirir.
 
 Gizli anahtar ASLA ekrana yazılmaz, koda gömülmez: ~/.elevenlabs_key dosyasından okunur
-(dosyayı Mali kendisi oluşturur). Ses kimliği gizli değildir: ~/.elevenlabs_voice_id.
+(dosyayı kullanıcı kendisi oluşturur). Ses kimliği gizli değildir: ~/.elevenlabs_voice_id.
 
 Kullanım:
   python3 anlatim_ekle.py <ffmpeg> <video.mp4> <anlatim.txt> <çıktı.mp4>
@@ -27,8 +27,8 @@ for l in open(METIN, encoding="utf-8"):
     bas, yazi = l.split("|", 1)
     satirlar.append((float(bas), yazi.strip()))
 
-# YÖNTEM H (Mali seçti, 2026-11-28): anadil anlatıcı ("Will", Amerikan) okur, ses rengi Mali'nin klonuna
-# çevrilir (speech-to-speech). Telaffuz anadil gibi, ses Mali'nin.
+# YÖNTEM H (kullanıcı seçti, 2026-11-28): anadil anlatıcı ("Will", Amerikan) okur, ses rengi kullanıcının klonuna
+# çevrilir (speech-to-speech). Telaffuz anadil gibi, ses kullanıcının.
 KAYNAK_ADI = "Will"
 def _istek(url, govde, tur="application/json"):
     req = urllib.request.Request(url, data=govde, method="POST", headers={"xi-api-key": ANAHTAR, "Content-Type": tur})
@@ -73,7 +73,7 @@ gecikmeli = ";".join("[%d:a]adelay=%d|%d,volume=1.0[a%d]" % (i + 1, int(b * 1000
 anlatim = "".join("[a%d]" % i for i in range(len(parcalar))) + "amix=inputs=%d:normalize=0[ses]" % len(parcalar)
 filtre = (gecikmeli + ";" + anlatim + ";[ses]asplit=2[ses1][ses2];"
           # müzik baştan alçak (-11 dB) ve konuşurken ayrıca kısılır (yavaş bırakma: ani ses değişimi olmasın);
-          # anlatım +2 dB öne alınır. Mali: "efektler sesimi kapatıyor, ses anlık değişiyor" (2026-11-28)
+          # anlatım +2 dB öne alınır. Kullanıcı: "efektler sesimi kapatıyor, ses anlık değişiyor" (2026-11-28)
           "[0:a]volume=0.28[m0];[m0][ses1]sidechaincompress=threshold=0.02:ratio=6:attack=60:release=900:makeup=1[muzik];"
           "[ses2]volume=1.25[ses3];[muzik][ses3]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[son]")
 cmd = [FF, "-y", "-loglevel", "error"] + girdi + ["-filter_complex", filtre, "-map", "0:v", "-map", "[son]",

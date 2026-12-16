@@ -1,6 +1,6 @@
 # Seedance 2.5 ile futbolcu videosu: kesintisiz plan
 
-Mali'nin istekleri: tüm video Seedance ile üretilecek, kesintisiz olacak, oyuncu/forma her sahnede aynı kalacak, prompt ve referans buna göre verilecek.
+Kullanıcının istekleri: tüm video Seedance ile üretilecek, kesintisiz olacak, oyuncu/forma her sahnede aynı kalacak, prompt ve referans buna göre verilecek.
 Üretim ücretsiz hakla, Chrome'daki claude.ai sohbetinden (Higgsfield) yapılır; Claude Code'da ücretsiz hak kapalı.
 
 ## Karakter sabitleri (her prompta aynen girer)
@@ -26,4 +26,4 @@ Mali'nin istekleri: tüm video Seedance ile üretilecek, kesintisiz olacak, oyun
 - Parça 2 görselleri yüklendi (ref2/p2_e*, yazısız kırpılmış iyileşme evreleri): pıhtı 83e9c094-e7f2-4625-b1b9-f9b20cc0b061, yumuşak kallus a882bb32-d7e0-49b0-a2fd-b15e8f241e70, sert kallus 7d93bf6b-4ec7-4856-a226-c638b0c87443, yeniden şekillenme d1646457-73c9-40b8-8e7a-3740ab2e391b, çivi kalır 0578b363-7417-482e-ae5a-0ea962438d30; oyuncu kimliği 8d8909ac-a0dc-4327-9185-d29712e781cd.
 - Parça 2: video referansı yok (delogo kemiği bozdu). start_image = Parça 1 son karesi (yüklenecek), süre 28.
 
-## 2026-11-29 21:20: Higgsfield yolu BIRAKILDI (Mali: "koddan devam"). Kuyrukta kalan 2a1ad844 ücretsiz, beklenmiyor.
+## 2026-11-29 21:20: Higgsfield yolu BIRAKILDI (kullanıcı: "koddan devam"). Kuyrukta kalan 2a1ad844 ücretsiz, beklenmiyor.

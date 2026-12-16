@@ -16,8 +16,8 @@ FF, OUT = sys.argv[1], sys.argv[2]
 BURASI = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS, SURE = 1080, 1920, 30, 26.0
 N = int(SURE * FPS)
-FONT = os.path.expanduser("~/Desktop/Mali kendi sitesi/.fontlar/Mulish.ttf")
-SERIF = os.path.expanduser("~/Desktop/Mali kendi sitesi/.fontlar/Cormorant.ttf")
+FONT = os.path.expanduser("~/.reels_fontlar/Mulish.ttf")
+SERIF = os.path.expanduser("~/.reels_fontlar/Cormorant.ttf")
 
 # ---- site paleti (build.py RENKLER) + okunurluk için açık tonları ----
 YESIL, YESIL_A = "#254636", "#4cb37f"

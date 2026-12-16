@@ -22,7 +22,7 @@ from skimage import filters
 
 FF, OUT = sys.argv[1], sys.argv[2]
 B = os.path.dirname(os.path.abspath(__file__))
-FD = os.path.expanduser("~/Desktop/Mali kendi sitesi/.fontlar/")
+FD = os.path.expanduser("~/.reels_fontlar/")
 W, H, FPS, SURE = 1080, 1920, 30, 25.0
 N = int(SURE * FPS)
 KAGIT, MUREKKEP, SOLUK, CIZGI = "#EBEBEB", "#181818", "#808080", "#C9C9C9"

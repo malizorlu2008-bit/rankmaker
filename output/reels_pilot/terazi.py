@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 FF, OUT = sys.argv[1], sys.argv[2]
 BURASI = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS, SURE = 1080, 1920, 30, 15.0
-FONT = os.path.expanduser("~/Desktop/Mali kendi sitesi/.fontlar/Mulish.ttf")
+FONT = os.path.expanduser("~/.reels_fontlar/Mulish.ttf")
 def ease(t): t = max(0.0, min(1.0, t)); return t * t * (3 - 2 * t)
 def lerp(a, b, t): return a + (b - a) * t
 def font(boy, ag=900):
