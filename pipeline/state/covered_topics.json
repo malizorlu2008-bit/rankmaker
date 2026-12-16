@@ -486,41 +486,13 @@
     "Ice Rink",
     "Fortnite Moments",
     "Horse Moments",
-    "Lethal Company"
+    "Lethal Company",
+    "Treadmill Fail",
+    "Valorant Moments",
+    "Snow Fail",
+    "Call Of Duty Moments"
   ],
   "uploads": [
-    {
-      "date": "2026-10-27",
-      "topic": "Cat Jump Moments",
-      "title": "Ranking Most Unreal Cat Jump Moments",
-      "video_id": "watch?v=Sw35zmyjxAI",
-      "question": "Did #4 deserve #1 or was #2 robbed?",
-      "commented": true
-    },
-    {
-      "date": "2026-10-27",
-      "topic": "Jet Ski Fail",
-      "title": "Ranking Most Epic Jet Ski Fails",
-      "video_id": "watch?v=XaG22mRCkOw",
-      "question": "Which clip deserved #1: the 30k spin out or the turbo fail? 😳",
-      "commented": true
-    },
-    {
-      "date": "2026-10-27",
-      "topic": "Puppy Moments",
-      "title": "Ranking Most Savage Puppy Moments",
-      "video_id": "watch?v=H7yNUZ_0J7U",
-      "question": "Was #5 getting humbled the most savage moment, or #2? 🐶",
-      "commented": true
-    },
-    {
-      "date": "2026-10-27",
-      "topic": "GTA Moments",
-      "title": "Ranking Most Epic GTA Moments",
-      "video_id": "watch?v=AiSr090_udc",
-      "question": "Did #4 deserve the top spot or was #2 way more iconic? 🎮",
-      "commented": true
-    },
     {
       "date": "2026-10-28",
       "topic": "Puppy Moments",
@@ -2088,11 +2060,39 @@
       "video_id": "watch?v=HRmvbbcKzLk",
       "question": "Did #1's scream deserve first or was #3 getting deleted robbed? 💀",
       "commented": true
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Treadmill Fail",
+      "title": "Ranking Most Embarrassing Treadmill Fails",
+      "video_id": "watch?v=2eDoWAhI4qc",
+      "question": "Be honest, was #4 really worse than #2? 💀"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Valorant Moments",
+      "title": "Ranking Funniest Valorant Moments",
+      "video_id": "watch?v=Fy__8Qyu4ig",
+      "question": "Be honest, did clip #3 or #5 deserve the #1 funniest spot? 🤔"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Snow Fail",
+      "title": "Ranking Funniest Snow Fails",
+      "video_id": "watch?v=f3Ew1751yNM",
+      "question": "Be honest, was #1 really worse than getting skis dropped on your face? 💀"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Call Of Duty Moments",
+      "title": "Ranking Weirdest Call Of Duty Moments",
+      "video_id": "watch?v=H7cH483EAMk",
+      "question": "Be honest, did #3 deserve to be ranked that high?"
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "slots": [
       "18:00",
       "19:00",
@@ -2100,6 +2100,6 @@
       "21:00"
     ]
   },
-  "hook_index": 9,
+  "hook_index": 13,
   "part_two_queue": []
 }
