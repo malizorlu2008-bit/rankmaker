@@ -120,6 +120,7 @@ def build_body(summary, job_status, run_url):
             lines.append("Hic video uretilemedi.")
     _havuz_notu(summary, lines)
     _grup_notu(summary, lines)
+    _telif_notu(summary, lines)
     _gun_ozeti(lines)
     for v in videos:
         kind = v.get("kind")
@@ -173,6 +174,15 @@ def _havuz_notu(summary, lines):
                  "formatli re-upload yayinlamak yerine slot bos kaliyor.")
     lines.append("Bu tekrar ederse konu havuzunu genislet "
                  "(python3 -m pipeline.topic_scan --adaylar).")
+
+
+def _telif_notu(summary, lines):
+    """Yayin oncesi telif kontrolu bir videoyu degistirdiyse haber ver."""
+    for k in (summary or {}).get("telif") or []:
+        lines.append("")
+        lines.append(f"TELIF: {k.get('saat')} videosu ({k.get('konu')}) yayindan once "
+                     f"engellendi ({', '.join(k.get('ulkeler') or [])}). "
+                     f"Gizli video silindi; sonuc: {k.get('sonuc')}.")
 
 
 def _grup_notu(summary, lines):

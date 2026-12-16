@@ -20,8 +20,12 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, REPO_ROOT)
 
 from pipeline import (analytics, bank, comment, discovery, labeler,  # noqa: E402
-                      motion, performance, quality, render, reserve, tiktok,
-                      visibility)
+                      motion, performance, quality, render, reserve, telif,
+                      tiktok, visibility)
+
+# Calismanin basladigi an: telif kontrolu beklemesi workflow zaman asimina
+# (330 dk) carpmasin diye gecen sure buradan olculur.
+CALISMA_BASLANGIC = time.time()
 
 STATE_PATH = os.path.join(REPO_ROOT, "pipeline", "state", "covered_topics.json")
 USED_CLIPS_PATH = os.path.join(REPO_ROOT, "pipeline", "state", "used_clips.json")
@@ -1169,6 +1173,8 @@ def yorumlari_gonder(state, save=True):
     for kayit in state.get("uploads") or []:
         if kayit.get("commented") or not kayit.get("question"):
             continue
+        if kayit.get("telif_silindi"):
+            continue  # video telif engeli yuzunden yayindan once silindi
         if kayit.get("date") >= bugun_str:
             continue  # video henuz yayinlanmadi
         if kayit.get("comment_tries", 0) >= MAX_YORUM_DENEMESI:
@@ -1877,7 +1883,8 @@ def render_and_upload(items, title_cfg, out_name, publish_at, description, tags,
     # araligiyla; record_upload state'e yazar.
     klip_muzik = sorted((dict(it["muzik"], link=it.get("link")) for it in items if it.get("muzik")),
                         key=lambda k: k["ofset"])
-    return {"title": full_title, "status": "uploaded", "url": url, "klip_muzik": klip_muzik}
+    return {"title": full_title, "status": "uploaded", "url": url, "klip_muzik": klip_muzik,
+            "yuklendi_ts": time.time()}
 
 
 def summarize_clips(items, metas):
@@ -1971,6 +1978,8 @@ def ranking_videosu_uret(state, used_links, summary, slot, upload, save,
             )
             summary["videos"].append({
                 "kind": etiket, "clip_source": ranking_source,
+                # telif_kontrolu ayni slotu ayni konuyla yeniden uretebilsin diye
+                "topic": topic, "slot": slot, "grup": grup,
                 "publish_at": publish_at_1900,
                 "publish_local": publish_label_1,
                 "clips": summarize_clips(ranking_items, ranking_meta),
@@ -1996,6 +2005,76 @@ def ranking_videosu_uret(state, used_links, summary, slot, upload, save,
             return True
 
     return False
+
+# --- Yayin oncesi telif engeli kontrolu (kullanici karari 2026-12-17) ---
+# Akis: sabah yuklenen gizli videolar ~1 saat sonra kontrol edilir. ONEMLI bir
+# ulkede engel varsa (RU/BY sayilmaz, bkz. telif.py) gizli video silinir ve
+# AYNI saate AYNI konuyla, baska kliplerle yenisi yuklenir (klipler used_links'te
+# oldugu icin tekrar secilmez). Yeni video tekrar kontrol EDILMEZ: kullanici
+# karari 3a "bir kez dene, o da engellenirse elde kalani yayinla" oldugu icin
+# ikinci kontrolun sonucu hicbir seyi degistirmezdi, sadece calismayi uzatirdi.
+# Yayinlanmis videolara asla dokunulmaz (telif.sil bunu ayrica dogrular).
+TELIF_BEKLEME_DK = 60          # Content ID talebi genelde ilk saatte geliyor
+TELIF_SON_YUKLEMEDEN_DK = 30   # en son yuklenen video da en az bu kadar beklesin
+WORKFLOW_ZAMAN_ASIMI_DK = 330  # .github/workflows/daily_rankmaker.yml
+YENIDEN_URETIM_PAYI_DK = 45    # bir videoyu yeniden uretmek icin ayrilan sure
+
+
+def telif_kontrolu(state, used_links, summary, upload, save):
+    yuklenenler = [v for v in summary["videos"]
+                   if v.get("status") == "uploaded" and v.get("url")
+                   and v.get("slot") is not None and v.get("yuklendi_ts")]
+    if not yuklenenler:
+        return
+    hedef = max(min(v["yuklendi_ts"] for v in yuklenenler) + TELIF_BEKLEME_DK * 60,
+                max(v["yuklendi_ts"] for v in yuklenenler) + TELIF_SON_YUKLEMEDEN_DK * 60)
+    tavan = (CALISMA_BASLANGIC
+             + (WORKFLOW_ZAMAN_ASIMI_DK - YENIDEN_URETIM_PAYI_DK - 15) * 60)
+    bekle = max(0, min(hedef, tavan) - time.time())
+    print(f"=== Telif kontrolu: {len(yuklenenler)} gizli video, "
+          f"{bekle / 60:.0f} dk bekleniyor ===")
+    time.sleep(bekle)
+
+    idler = {v["url"].rsplit("/", 1)[-1]: v for v in yuklenenler}
+    sonuc = telif.durumlar(list(idler))
+    kayitlar = []
+    for vid, v in idler.items():
+        d = sonuc.get(vid)
+        if d is None:
+            continue
+        if d["tum_engel"]:
+            print(f"  {v.get('publish_local')} {vid}: engel {d['tum_engel']}"
+                  + ("" if d["engel"] else " (onemsiz ulkeler — dokunulmuyor)"))
+        if not d["engel"]:
+            continue
+        kayit = {"saat": v.get("publish_local"), "eski_video": vid,
+                 "ulkeler": d["tum_engel"], "konu": v.get("topic")}
+        if not telif.sil(vid):
+            kayit["sonuc"] = "silinemedi — video oldugu gibi yayinlanacak"
+            kayitlar.append(kayit)
+            continue
+        v["status"] = "telif_silindi"
+        for u in state.get("uploads") or []:
+            if u.get("video_id") == vid:
+                u["telif_silindi"] = True
+        if save:
+            save_state(state)
+        etiket = f"Telif yerine {v.get('publish_local')}"
+        yapildi = ranking_videosu_uret(
+            state, used_links, summary, v["slot"], upload, save,
+            topic_override=v.get("topic"), etiket=etiket, grup=v.get("grup"))
+        if not yapildi:
+            # Ayni konuda yeterli taze klip kalmadiysa grubun siradaki konusu.
+            yapildi = ranking_videosu_uret(
+                state, used_links, summary, v["slot"], upload, save,
+                etiket=etiket, grup=v.get("grup"))
+        kayit["sonuc"] = ("yerine yeni video yuklendi" if yapildi
+                          else "yerine video uretilemedi — saat BOS")
+        kayitlar.append(kayit)
+    if kayitlar:
+        summary["telif"] = kayitlar
+        write_summary(summary)
+
 
 def main(upload=True, save=True, only=None, topic_override=None):
     # --only: tek bir slotu tamamlamak icin. Eskiden "ranking"/"satisfying"
@@ -2091,6 +2170,12 @@ def main(upload=True, save=True, only=None, topic_override=None):
             state, used_links, summary, slot, upload, save,
             topic_override=topic_override if slot == uretilecek[0] else None,
             etiket=etiket, grup=grup)
+
+    if upload:
+        try:
+            telif_kontrolu(state, used_links, summary, upload, save)
+        except Exception as e:
+            print(f"telif kontrolu yapilamadi: {e}", file=sys.stderr)
 
     # Gunun EKSIK KALAN her videosu icin yedek kutuphanesinden bir video
     # yayinla. Kullanici karari 2026-08-13/14: "bir gun video yuklenemezse eski
