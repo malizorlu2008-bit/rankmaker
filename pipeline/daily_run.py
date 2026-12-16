@@ -140,9 +140,9 @@ RANKING_TOPICS = [
     # adaylarin %82-96'si orijinal sesli (GTA 27/33, Fortnite 32/39,
     # Minecraft 26/29), yani MUTED_PENALTY bu konularda isirmiyor.
     #
-    # DIKKAT: bu konular "gaming" grubunda. Gunun 2. ve 4. slotu SADECE bu
-    # gruptan uretiliyor (bkz. SLOT_GRUPLARI), digerleri bu gruba hic
-    # bakmiyor — yani gunluk 2 gaming + 2 gaming-disi dagilimi garanti.
+    # DIKKAT: bu konular "gaming" grubunda. 2026-12-17'den beri gunun 1., 3. ve
+    # 4. slotu SADECE bu gruptan uretiliyor (bkz. SLOT_GRUPLARI), 2. slot bu
+    # gruba hic bakmiyor — yani gunluk 3 gaming + 1 gaming-disi dagilimi.
     {"topic": "Fortnite Moments", "title_topic": "Fortnite", "suffix": "Moments",  # (39)
      "group": "gaming",
      "required": ('fortnite', 'royale', 'victory', 'zero build'),
@@ -1134,6 +1134,9 @@ def record_upload(state, topic, title, result, question=""):
         # Soru burada bekletiliyor, bir sonraki calisma videoyu herkese acikken
         # bulup yorumu atiyor (bkz. yorumlari_gonder).
         "question": question or "",
+        # Klip basina muzik skoru + videodaki aralik (OLCUM, bkz. pipeline/muzik.py).
+        # Studio'daki hak talebi araliklariyla eslestirilip esik buradan secilecek.
+        "klip_muzik": (result or {}).get("klip_muzik") or [],
     })
     state["uploads"] = log[-UPLOAD_LOG_CAP:]
 
@@ -1206,7 +1209,13 @@ DEFAULT_PUBLISH_TIMES = ["18:00", "19:00", "20:00", "21:00"]
 #
 # Gaming ve gaming-disi ARDISIK degil ALMASIK diziliyor: ayni izleyici akisina
 # ust uste iki ayni tur video dusmesin.
-SLOT_GRUPLARI = [None, "gaming", None, "gaming"]
+# 2026-12-17 KULLANICI KARARI: gaming payi 2/4'ten 3/4'e cikti. Gerekce
+# (Analytics, 17 Aralik): kanalin son iki haftasinin en cok izlenen videosu
+# yine Rocket League (453K), 865K/485K'lik Kasim patlamalari da gaming; Aralik
+# baslarindaki dusus gaming disi slotlarin bir sey uretmemesiyle geldi. Tek
+# gaming disi slot 19:00'da (olculmus saat). Gaming havuzu tam kadro veremezse
+# mevcut GRUP GECISI (gaming -> gaming disi) slotu yine bos birakmiyor.
+SLOT_GRUPLARI = ["gaming", None, "gaming", "gaming"]
 
 # Bir gunde en fazla kac slot YEDEKTEN doldurulabilir (bkz. kullanildigi yer).
 MAX_YEDEK_PER_GUN = 2
@@ -1705,7 +1714,7 @@ def gather_items(queries, count=5, used_links=None, must_include=None, hashtags=
         if mute:
             print(f"  klip sesi susturulacak (bilinen/lisansli ses): {link}")
         items.append({"path": path, "label": "", "emoji": "", "mute": mute,
-                      "from_start": bastan_kes})
+                      "from_start": bastan_kes, "link": link})
         accepted.append(v)
         used_this_run.append(link)
         print(f"  secildi ({v.get('digg_count')} begeni, {v.get('duration')}sn): {link}")
@@ -1864,7 +1873,11 @@ def render_and_upload(items, title_cfg, out_name, publish_at, description, tags,
                 url = json.loads(line).get("url")
             except Exception:
                 pass
-    return {"title": full_title, "status": "uploaded", "url": url}
+    # Muzik olcumu (render.muzik_olc) — oynatma sirasina gore, videodaki saniye
+    # araligiyla; record_upload state'e yazar.
+    klip_muzik = sorted((dict(it["muzik"], link=it.get("link")) for it in items if it.get("muzik")),
+                        key=lambda k: k["ofset"])
+    return {"title": full_title, "status": "uploaded", "url": url, "klip_muzik": klip_muzik}
 
 
 def summarize_clips(items, metas):
@@ -2053,8 +2066,8 @@ def main(upload=True, save=True, only=None, topic_override=None):
     }
     write_summary(summary)
 
-    # GUNDE DORT VIDEO (kullanici karari 2026-08-20): 2 mevcut konsept +
-    # 2 gaming, dagilim SLOT_GRUPLARI ile sabit. Eskiden iki sabit cagri
+    # GUNDE DORT VIDEO (kullanici karari 2026-08-20; 2026-12-17'den beri
+    # 1 mevcut konsept + 3 gaming), dagilim SLOT_GRUPLARI ile sabit. Eskiden iki sabit cagri
     # vardi (ranking + "ikinci ranking"); slot sayisi degistiginde koda
     # dokunmak gerekmesin diye donguye cevrildi.
     #

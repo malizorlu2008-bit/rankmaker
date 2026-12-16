@@ -9,7 +9,7 @@ import tempfile
 import cv2
 from PIL import Image
 
-from . import motion
+from . import motion, muzik
 from .compose import CANVAS_H, CANVAS_W, compose_frame
 from .ffmpeg_utils import get_ffmpeg_path
 
@@ -185,11 +185,32 @@ def mux(video_path, audio_path, out_path):
         raise RuntimeError(f"ffmpeg mux başarısız:\n{proc.stderr.decode(errors='ignore')[-2000:]}")
 
 
+def muzik_olc(items, segments):
+    """OLCUM MODU (2026-12-17): her klibin VIDEODA OYNAYAN penceresindeki muzik
+    skorunu ve videodaki saniye araligini item'a yazar. Hicbir klibi susturmaz,
+    hicbir seyi degistirmez; hata olursa sessizce gecer. Amac: Studio'daki hak
+    talebi araliklariyla karsilastirip pipeline/muzik.py esigini OLCULMUS veriyle
+    belirlemek (bkz. muzik.py basi)."""
+    t = 0.0
+    for seg in segments:
+        item = items[seg["index"]]
+        kayit = {"ofset": round(t, 2), "sure": round(seg["play_duration"], 2), "mute": bool(seg.get("mute"))}
+        if not seg.get("mute"):
+            try:
+                kayit.update(muzik.klip_skoru(seg["path"], seg["start"], seg["play_duration"]))
+            except Exception as e:
+                kayit["hata"] = type(e).__name__
+        item["muzik"] = kayit
+        t += seg["play_duration"]
+        print(f"  muzik olcumu [{kayit['ofset']:.0f}-{t:.0f}sn]: {kayit}")
+
+
 def render(items, title_cfg, out_path, max_clip_seconds=15, fps=30, workdir=None):
     prepare_items(items, max_clip_seconds)
     segments = _build_segments(items, max_clip_seconds)
     if not segments:
         raise RuntimeError("Render edilecek klip yok")
+    muzik_olc(items, segments)
 
     tmp_dir = workdir or tempfile.mkdtemp(prefix="rankmaker_render_")
     tmp_video = os.path.join(tmp_dir, "video_only.mp4")
