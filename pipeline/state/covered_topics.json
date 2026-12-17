@@ -490,41 +490,13 @@
     "Treadmill Fail",
     "Valorant Moments",
     "Snow Fail",
-    "Call Of Duty Moments"
+    "Call Of Duty Moments",
+    "Fall Guys",
+    "Jet Ski Fail",
+    "Cake Fail",
+    "CS2 Moments"
   ],
   "uploads": [
-    {
-      "date": "2026-10-28",
-      "topic": "Puppy Moments",
-      "title": "Ranking Weirdest Puppy Moments",
-      "video_id": "watch?v=3I1xSL1wbRg",
-      "question": "Be honest, was #3 or #1 the weirdest puppy moment? 👇",
-      "commented": true
-    },
-    {
-      "date": "2026-10-28",
-      "topic": "Valorant Moments",
-      "title": "Ranking Most Unexpected Valorant Moments",
-      "video_id": "watch?v=khtLeTgbQRI",
-      "question": "Which of these Valorant clips deserved the #1 spot? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-10-28",
-      "topic": "Freestyle Football",
-      "title": "Ranking Most Savage Freestyle Football Moments",
-      "video_id": "watch?v=BVRuw9_12mM",
-      "question": "Be honest, was #1 actually the most savage clip? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-28",
-      "topic": "Horse Moments",
-      "title": "Ranking Funniest Horse Moments",
-      "video_id": "watch?v=UFzMBtjs-I4",
-      "question": "Did #1 actually belong in a funny ranking or was it just wholesome? 🤔",
-      "commented": true
-    },
     {
       "date": "2026-10-29",
       "topic": "Scared Cat",
@@ -2092,11 +2064,262 @@
       "video_id": "watch?v=H7cH483EAMk",
       "question": "Be honest, did #3 deserve to be ranked that high?",
       "commented": true
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "Fall Guys",
+      "title": "Ranking Most Unreal Fall Guys Moments",
+      "video_id": "watch?v=QwSwD8f0iTY",
+      "question": "Be honest, did #1 actually deserve top spot? 🤔",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.411,
+          "ritim": 0.319,
+          "skor": 0.303,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@mrkeroro10/video/7116884971901504774"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.674,
+          "ritim": 0.746,
+          "skor": 0.486,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@jackplaysfg/video/7682817426546887968"
+        },
+        {
+          "ofset": 20.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.531,
+          "ritim": 0.389,
+          "skor": 0.38,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@everyfootballmoment21/video/7118709185205816581"
+        },
+        {
+          "ofset": 30.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.474,
+          "surek": 0.822,
+          "ritim": 0.473,
+          "skor": 0.714,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@ragzzz561/video/7122322786890173738"
+        },
+        {
+          "ofset": 40.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.136,
+          "surek": 0.659,
+          "ritim": 0.198,
+          "skor": 0.384,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@yuh.benfr/video/7117575734578711814"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "Jet Ski Fail",
+      "title": "Ranking Weirdest Jet Ski Fails",
+      "video_id": "watch?v=As6s0z1T1gs",
+      "question": "Be honest, was #4 or #5 the absolute worst fail here? 💀",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.014,
+          "surek": 0.661,
+          "ritim": 0.511,
+          "skor": 0.487,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@declan_m23/video/7567594401522896146"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 8.87,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.861,
+          "ritim": 0.284,
+          "skor": 0.443,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@acquatech.jetski/video/7400573492913196293"
+        },
+        {
+          "ofset": 18.87,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.656,
+          "ritim": 0.201,
+          "skor": 0.33,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@xvii_mxdness/video/7656133499996671252"
+        },
+        {
+          "ofset": 28.87,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.669,
+          "ritim": 0.563,
+          "skor": 0.484,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@jetskicanovn/video/7673156611187297543"
+        },
+        {
+          "ofset": 38.87,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.718,
+          "ritim": 0.266,
+          "skor": 0.385,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@username7342836/video/7617448532525518088"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "Cake Fail",
+      "title": "Ranking Unluckiest Cake Fails",
+      "video_id": "watch?v=DMu5gODPc3g",
+      "question": "Be honest, was the exploded oven the clear #1 or did #3 deserve it? 🤔",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 6.63,
+          "mute": false,
+          "tonal": 0.073,
+          "surek": 0.777,
+          "ritim": 0.24,
+          "skor": 0.421,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@alex_lisaa/video/7696841263957527814"
+        },
+        {
+          "ofset": 6.63,
+          "sure": 6.9,
+          "mute": false,
+          "tonal": 0.222,
+          "surek": 0.572,
+          "ritim": 0.151,
+          "skor": 0.365,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@ladbible/video/7504214802546380054"
+        },
+        {
+          "ofset": 13.53,
+          "sure": 7.8,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.763,
+          "ritim": 0.286,
+          "skor": 0.41,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@fluffcups/video/6978518047879482629"
+        },
+        {
+          "ofset": 21.33,
+          "sure": 7.37,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.725,
+          "ritim": 0.047,
+          "skor": 0.277,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@homebaked_batch/video/7707876674406321422"
+        },
+        {
+          "ofset": 28.7,
+          "sure": 9.57,
+          "mute": true,
+          "link": "https://www.tiktok.com/@fuqulookinat/video/7592405440877694221"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "CS2 Moments",
+      "title": "Ranking Most Savage CS2 Moments",
+      "video_id": "watch?v=qcOxiTptNj0",
+      "question": "Did #4 hit the hardest or was #1 the worst fail? 💀",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.617,
+          "surek": 0.846,
+          "ritim": 0.171,
+          "skor": 0.628,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@rainggcs2clips/video/7536322388716227862"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 8.6,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.669,
+          "ritim": 0.464,
+          "skor": 0.466,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@rainggcs2clips/video/7706799574584708374"
+        },
+        {
+          "ofset": 18.6,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.757,
+          "ritim": 0.274,
+          "skor": 0.402,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@skinvault.gg/video/7558105504677891350"
+        },
+        {
+          "ofset": 28.57,
+          "sure": 6.2,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.502,
+          "ritim": 0.459,
+          "skor": 0.405,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@lilbiscuits09/video/7706050426554109206"
+        },
+        {
+          "ofset": 34.77,
+          "sure": 8.4,
+          "mute": false,
+          "tonal": 0.014,
+          "surek": 0.553,
+          "ritim": 0.304,
+          "skor": 0.351,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@itssupemz_/video/7695517616399600910"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "slots": [
       "18:00",
       "19:00",
@@ -2104,6 +2327,6 @@
       "21:00"
     ]
   },
-  "hook_index": 13,
+  "hook_index": 17,
   "part_two_queue": []
 }
