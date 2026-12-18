@@ -494,41 +494,13 @@
     "Fall Guys",
     "Jet Ski Fail",
     "Cake Fail",
-    "CS2 Moments"
+    "CS2 Moments",
+    "Minecraft Moments",
+    "Cow Moments",
+    "Call Of Duty Moments",
+    "Lethal Company"
   ],
   "uploads": [
-    {
-      "date": "2026-10-29",
-      "topic": "Scared Cat",
-      "title": "Ranking Most Savage Scared Cat Moments",
-      "video_id": "watch?v=iG9tHPtix7c",
-      "question": "Which scared cat clip deserved #1 on this list? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-29",
-      "topic": "Puppy Moments",
-      "title": "Ranking Weirdest Puppy Moments",
-      "video_id": "watch?v=Yx-Qwyfm5D8",
-      "question": "Be honest, was #1 really the weirdest puppy moment? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-29",
-      "topic": "Horse Moments",
-      "title": "Ranking Most Awkward Horse Moments",
-      "video_id": "watch?v=bZrTKaOGC2U",
-      "question": "Which clip was actually the most awkward? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-29",
-      "topic": "Cow Moments",
-      "title": "Ranking Funniest Cow Moments",
-      "video_id": "watch?v=gORwVgEgi5E",
-      "question": "Which cow moment definitely deserved #1? 🐮",
-      "commented": true
-    },
     {
       "date": "2026-10-30",
       "topic": "Cake Fail",
@@ -2319,11 +2291,247 @@
         }
       ],
       "commented": true
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Minecraft Moments",
+      "title": "Ranking Most Awkward Minecraft Moments",
+      "video_id": "watch?v=G7wy2chYheQ",
+      "question": "Be honest, which clip had the most awkward moment, #1 or #5?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.578,
+          "ritim": 0.095,
+          "skor": 0.25,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@fawnnivalen/video/7450628235374759210"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.718,
+          "ritim": 0.124,
+          "skor": 0.314,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@dadgummithuff/video/7714496790170438925"
+        },
+        {
+          "ofset": 20.0,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.81,
+          "ritim": 0.403,
+          "skor": 0.485,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@drixxyy21/video/7388525936729197845"
+        },
+        {
+          "ofset": 29.97,
+          "sure": 10,
+          "mute": true,
+          "link": "https://www.tiktok.com/@legadogael/video/7511459728086568248"
+        },
+        {
+          "ofset": 39.97,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.005,
+          "surek": 0.836,
+          "ritim": 0.27,
+          "skor": 0.43,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@zkartt._/video/7719691706559450390"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Cow Moments",
+      "title": "Ranking Most Awkward Cow Moments",
+      "video_id": "watch?v=eUkZPWHYy4Q",
+      "question": "Was #2 or #4 the most awkward cow moment? 🐮",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": true,
+          "link": "https://www.tiktok.com/@homeofthehappycows/video/7185878771956845826"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 4.6,
+          "mute": false,
+          "tonal": 0.094,
+          "surek": 0.679,
+          "ritim": 0.0,
+          "skor": 0.275,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@abu_saye_ed/video/7550978667971661064"
+        },
+        {
+          "ofset": 14.6,
+          "sure": 10,
+          "mute": true,
+          "link": "https://www.tiktok.com/@mitchellcattleco_/video/7708561154359954702"
+        },
+        {
+          "ofset": 24.6,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.779,
+          "ritim": 0.375,
+          "skor": 0.46,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@abu_saye_ed/video/7530190572082957575"
+        },
+        {
+          "ofset": 34.57,
+          "sure": 8.98,
+          "mute": true,
+          "link": "https://www.tiktok.com/@cretewood.farm4/video/7698000890837372173"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Call Of Duty Moments",
+      "title": "Ranking Weirdest Call Of Duty Moments",
+      "video_id": "watch?v=sYuTC0T_0t4",
+      "question": "Be honest, did #4 deserve #1 for being the weirdest? 💀",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.606,
+          "ritim": 0.496,
+          "skor": 0.46,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@yurikocod/video/7684781615922416917"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 8.03,
+          "mute": false,
+          "tonal": 0.003,
+          "surek": 0.622,
+          "ritim": 0.387,
+          "skor": 0.412,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@konig1fx/video/7489121303291596074"
+        },
+        {
+          "ofset": 18.03,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.005,
+          "surek": 0.775,
+          "ritim": 0.369,
+          "skor": 0.458,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@major.saif/video/7636683964094123286"
+        },
+        {
+          "ofset": 28.03,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.706,
+          "ritim": 0.135,
+          "skor": 0.315,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@unlimitedkeengameplay1/video/7681386553343495437"
+        },
+        {
+          "ofset": 38.03,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.621,
+          "ritim": 0.696,
+          "skor": 0.467,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@pvt.lyle/video/7707268523738893586"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Lethal Company",
+      "title": "Ranking Weirdest Lethal Company Moments",
+      "video_id": "watch?v=PQIu0rJrnBY",
+      "question": "Be honest, was the spider dance or the mimic at #1?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.695,
+          "ritim": 0.56,
+          "skor": 0.493,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@nateunfunny/video/7324431416970710278"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.627,
+          "ritim": 0.161,
+          "skor": 0.3,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@nirami1/video/7407447806329376032"
+        },
+        {
+          "ofset": 20.0,
+          "sure": 9.98,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.749,
+          "ritim": 0.188,
+          "skor": 0.356,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@undec1ded5/video/7479928713589607686"
+        },
+        {
+          "ofset": 29.98,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.632,
+          "ritim": 0.309,
+          "skor": 0.376,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@mrjamesbmx/video/7308542420784925995"
+        },
+        {
+          "ofset": 39.94,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.689,
+          "ritim": 0.313,
+          "skor": 0.398,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@jcfin131/video/7310562887339298094"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "slots": [
       "18:00",
       "19:00",
@@ -2331,6 +2539,6 @@
       "21:00"
     ]
   },
-  "hook_index": 17,
+  "hook_index": 21,
   "part_two_queue": []
 }
