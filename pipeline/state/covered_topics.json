@@ -498,41 +498,13 @@
     "Minecraft Moments",
     "Cow Moments",
     "Call Of Duty Moments",
-    "Lethal Company"
+    "Lethal Company",
+    "Call Of Duty Moments",
+    "Puppy Moments",
+    "Fortnite Moments",
+    "Football Skills"
   ],
   "uploads": [
-    {
-      "date": "2026-10-30",
-      "topic": "Cake Fail",
-      "title": "Ranking Craziest Cake Fails",
-      "video_id": "watch?v=wfnvRhrpHkM",
-      "question": "Which baking fail hurt your soul the most? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-10-30",
-      "topic": "Minecraft Moments",
-      "title": "Ranking Most Savage Minecraft Moments",
-      "video_id": "watch?v=gYt9hgE556c",
-      "question": "Be honest, was #3 more savage than #1? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-10-30",
-      "topic": "Puppy Moments",
-      "title": "Ranking Craziest Puppy Moments",
-      "video_id": "watch?v=7BSW0Dwz2qw",
-      "question": "Did #3 deserve the top spot or was #1 crazier? 🐶",
-      "commented": true
-    },
-    {
-      "date": "2026-10-30",
-      "topic": "Cow Moments",
-      "title": "Ranking Most Unexpected Cow Moments",
-      "video_id": "watch?v=1HzpP_gZNmg",
-      "question": "Did #1 really deserve the top spot or was #4 crazier? 🤔",
-      "commented": true
-    },
     {
       "date": "2026-10-31",
       "topic": "Cow Moments",
@@ -2531,11 +2503,267 @@
         }
       ],
       "commented": true
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "Call Of Duty Moments",
+      "title": "Ranking Funniest Call Of Duty Moments",
+      "video_id": "watch?v=VThi4uTU3WQ",
+      "question": "Be honest, was #2 actually the funniest moment?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.618,
+          "ritim": 0.495,
+          "skor": 0.464,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@witchghast/video/7355936733449571626"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 5.7,
+          "mute": false,
+          "tonal": 0.062,
+          "surek": 0.759,
+          "ritim": 0.444,
+          "skor": 0.513,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@661ave/video/7620539270335352096"
+        },
+        {
+          "ofset": 15.7,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.591,
+          "ritim": 0.531,
+          "skor": 0.457,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@pablooisonline/video/7697013450458877206"
+        },
+        {
+          "ofset": 25.7,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.77,
+          "ritim": 0.248,
+          "skor": 0.393,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@44_mamba_/video/7388205937753869600"
+        },
+        {
+          "ofset": 35.7,
+          "sure": 7.77,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.773,
+          "ritim": 0.292,
+          "skor": 0.417,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@screamsinwh4r3/video/7713672279808429326"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "Puppy Moments",
+      "title": "Ranking Most Awkward Puppy Moments",
+      "video_id": "watch?v=koXAo97-SpQ",
+      "question": "Was #3 really that empty-headed or did #1 deserve the top spot?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.58,
+          "ritim": 0.139,
+          "skor": 0.272,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@keepingupwithforest/video/7416646258443423008"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 6.67,
+          "mute": false,
+          "tonal": 0.004,
+          "surek": 0.473,
+          "ritim": 0.247,
+          "skor": 0.29,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@cherrytheredgolden/video/7720084889546001695"
+        },
+        {
+          "ofset": 16.67,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.823,
+          "surek": 0.3,
+          "ritim": 0.493,
+          "skor": 0.681,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@mr.ryderandbri/video/7710037416542784799"
+        },
+        {
+          "ofset": 26.67,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.88,
+          "ritim": 0.817,
+          "skor": 0.558,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@chihuahua.puppies462/video/7719826455626140942"
+        },
+        {
+          "ofset": 36.67,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.07,
+          "surek": 0.905,
+          "ritim": 0.436,
+          "skor": 0.563,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@bronco.thegolden/video/7470909498882903326"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "Fortnite Moments",
+      "title": "Ranking Most Unreal Fortnite Moments",
+      "video_id": "watch?v=hImY0fhhHQI",
+      "question": "Was the cross-map snipe really more unreal than the rocket ride? 🤔",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.79,
+          "ritim": 0.241,
+          "skor": 0.397,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@officialbenfn/video/7269032530857217313"
+        },
+        {
+          "ofset": 9.97,
+          "sure": 6.44,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.6,
+          "ritim": 0.076,
+          "skor": 0.248,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@jordy2d_live/video/7444405243061849399"
+        },
+        {
+          "ofset": 16.41,
+          "sure": 10.0,
+          "mute": false,
+          "tonal": 0.019,
+          "surek": 0.849,
+          "ritim": 0.47,
+          "skor": 0.539,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@metamapsfn/video/7297680359313984811"
+        },
+        {
+          "ofset": 26.41,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.537,
+          "ritim": 0.206,
+          "skor": 0.291,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@codeaid/video/6993224013514296582"
+        },
+        {
+          "ofset": 36.41,
+          "sure": 6.17,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.868,
+          "ritim": 0.279,
+          "skor": 0.444,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@jordy2d/video/7298548642309295366"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "Football Skills",
+      "title": "Ranking Most Savage Football Skills",
+      "video_id": "watch?v=Asorvp1wBww",
+      "question": "Be honest, did #5 actually look easy or was #1 the real winner? ⚽",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.667,
+          "ritim": 0.317,
+          "skor": 0.392,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@leonstreetskills/video/7488792795327646998"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.736,
+          "ritim": 0.297,
+          "skor": 0.406,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@calrecs/video/7694390447262698766"
+        },
+        {
+          "ofset": 20.0,
+          "sure": 8.1,
+          "mute": false,
+          "tonal": 0.006,
+          "surek": 0.5,
+          "ritim": 0.303,
+          "skor": 0.329,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@imanalam._/video/7705468704577867040"
+        },
+        {
+          "ofset": 28.1,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.688,
+          "ritim": 0.335,
+          "skor": 0.409,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@wizzywoow/video/7563260591536639254"
+        },
+        {
+          "ofset": 38.07,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.765,
+          "ritim": 0.401,
+          "skor": 0.468,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@tamakou0908/video/7149488145870982402"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "slots": [
       "18:00",
       "19:00",
@@ -2543,6 +2771,6 @@
       "21:00"
     ]
   },
-  "hook_index": 21,
+  "hook_index": 25,
   "part_two_queue": []
 }
