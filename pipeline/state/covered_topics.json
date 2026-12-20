@@ -502,41 +502,13 @@
     "Call Of Duty Moments",
     "Puppy Moments",
     "Fortnite Moments",
-    "Football Skills"
+    "Football Skills",
+    "Fortnite Moments",
+    "Jet Ski Fail",
+    "Gender Reveal",
+    "Roblox Moments"
   ],
   "uploads": [
-    {
-      "date": "2026-10-31",
-      "topic": "Cow Moments",
-      "title": "Ranking Weirdest Cow Moments",
-      "video_id": "watch?v=wn2PPEPlrAs",
-      "question": "Which cow was truly the most unhinged, #2 or #5? 🐄",
-      "commented": true
-    },
-    {
-      "date": "2026-10-31",
-      "topic": "Horror Game Reaction",
-      "title": "Ranking Most Epic Horror Game Moments",
-      "video_id": "watch?v=BbYceDVRFI8",
-      "question": "Which of these Roblox horror game clips was actually the scariest? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-10-31",
-      "topic": "Wedding",
-      "title": "Ranking Worst Wedding Fails",
-      "video_id": "watch?v=3lLie0bouIw",
-      "question": "Which of these moments was actually the worst fail? 😅",
-      "commented": true
-    },
-    {
-      "date": "2026-10-31",
-      "topic": "GTA Moments",
-      "title": "Ranking Most Unreal GTA Moments",
-      "video_id": "watch?v=pJ1juoe0NWI",
-      "question": "Did #3 deserve top spot for the nostalgia alone? 👀",
-      "commented": true
-    },
     {
       "date": "2026-11-01",
       "topic": "Cow Moments",
@@ -2763,11 +2735,252 @@
         }
       ],
       "commented": true
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "Fortnite Moments",
+      "title": "Ranking Most Unreal Fortnite Moments",
+      "video_id": "watch?v=hBpmfUEaaMw",
+      "question": "Be honest, did clip #1 deserve the top spot? 💀",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.733,
+          "ritim": 0.658,
+          "skor": 0.506,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@the_w_was_taken/video/7718794959943421215"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 6.73,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.646,
+          "ritim": 0.292,
+          "skor": 0.372,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@one.of_dem.quills/video/7716004559734263061"
+        },
+        {
+          "ofset": 16.73,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.777,
+          "ritim": 0.663,
+          "skor": 0.522,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@kman_2pt0/video/7718945851002948894"
+        },
+        {
+          "ofset": 26.7,
+          "sure": 6.8,
+          "mute": false,
+          "tonal": 0.066,
+          "surek": 0.584,
+          "ritim": 0.053,
+          "skor": 0.257,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@tojicheeks/video/7718119095949905165"
+        },
+        {
+          "ofset": 33.5,
+          "sure": 9.13,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.699,
+          "ritim": 0.146,
+          "skor": 0.317,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@mysticuefn/video/7719690055282855190"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "Jet Ski Fail",
+      "title": "Ranking Most Awkward Jet Ski Fails",
+      "video_id": "watch?v=Si2_a_AAFB0",
+      "question": "Did #4 deserve the top spot or was #1 more insane? 🤔",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.783,
+          "ritim": 0.392,
+          "skor": 0.47,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@username7342836/video/7663073072135621896"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.718,
+          "ritim": 0.383,
+          "skor": 0.443,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@stefanaustin_/video/7710354463659248926"
+        },
+        {
+          "ofset": 20.0,
+          "sure": 7.17,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.765,
+          "ritim": 0.487,
+          "skor": 0.511,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@gz.mattt/video/7679496883429018913"
+        },
+        {
+          "ofset": 27.17,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.755,
+          "ritim": 0.443,
+          "skor": 0.485,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@325.trae/video/7687349781978451214"
+        },
+        {
+          "ofset": 37.17,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.651,
+          "ritim": 0.695,
+          "skor": 0.478,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@declan_m23/video/7608027541558938887"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "Gender Reveal",
+      "title": "Ranking Worst Gender Reveal Fails",
+      "video_id": "watch?v=i55rMzdPKOY",
+      "question": "Did the mother-in-law deserve #1, or was the pool dive worse? 💀",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.97,
+          "mute": true,
+          "link": "https://www.tiktok.com/@shantlawil/video/7386435895613754630"
+        },
+        {
+          "ofset": 9.97,
+          "sure": 10,
+          "mute": true,
+          "link": "https://www.tiktok.com/@alexabreeves/video/7027939470133464326"
+        },
+        {
+          "ofset": 19.97,
+          "sure": 5.64,
+          "mute": false,
+          "tonal": 0.004,
+          "surek": 0.725,
+          "ritim": 0.409,
+          "skor": 0.46,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@andrea.platt/video/7028925621266812165"
+        },
+        {
+          "ofset": 25.61,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.726,
+          "ritim": 0.021,
+          "skor": 0.265,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@shantlawil/video/7386687559444811013"
+        },
+        {
+          "ofset": 35.61,
+          "sure": 8.68,
+          "mute": true,
+          "link": "https://www.tiktok.com/@gabriellempa/video/7132666208272321834"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "Roblox Moments",
+      "title": "Ranking Most Awkward Roblox Moments",
+      "video_id": "watch?v=ZBMCuFDiHzo",
+      "question": "Be honest, was #3 or #5 the most cringe moment? 😳",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 7.5,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.806,
+          "ritim": 0.411,
+          "skor": 0.488,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@perf3ctiin/video/7685008065145408798"
+        },
+        {
+          "ofset": 7.5,
+          "sure": 9.23,
+          "mute": false,
+          "tonal": 0.022,
+          "surek": 0.621,
+          "ritim": 0.448,
+          "skor": 0.45,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@dogchannelguy/video/7719626116540927262"
+        },
+        {
+          "ofset": 16.73,
+          "sure": 5.77,
+          "mute": false,
+          "tonal": 0.004,
+          "surek": 0.602,
+          "ritim": 0.292,
+          "skor": 0.358,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@susanvicky12/video/7717002015255088406"
+        },
+        {
+          "ofset": 22.5,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.823,
+          "ritim": 0.407,
+          "skor": 0.491,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@something_something_cool/video/7697079097452776735"
+        },
+        {
+          "ofset": 32.5,
+          "sure": 7.57,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.772,
+          "ritim": 0.217,
+          "skor": 0.379,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@vickyjx/video/7660652243963661598"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "slots": [
       "18:00",
       "19:00",
@@ -2775,6 +2988,6 @@
       "21:00"
     ]
   },
-  "hook_index": 25,
+  "hook_index": 1,
   "part_two_queue": []
 }
