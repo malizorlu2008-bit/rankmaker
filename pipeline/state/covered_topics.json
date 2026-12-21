@@ -506,41 +506,13 @@
     "Fortnite Moments",
     "Jet Ski Fail",
     "Gender Reveal",
-    "Roblox Moments"
+    "Roblox Moments",
+    "Rocket League Moments",
+    "Water Prank",
+    "Horror Game Reaction",
+    "Scared Cat"
   ],
   "uploads": [
-    {
-      "date": "2026-11-01",
-      "topic": "Cow Moments",
-      "title": "Ranking Craziest Cow Moments",
-      "video_id": "watch?v=pFIrAuH_PiI",
-      "question": "Which cow deserved #1, the fluffy calf or the zoomies? 🐮",
-      "commented": true
-    },
-    {
-      "date": "2026-11-01",
-      "topic": "GTA Moments",
-      "title": "Ranking Most Epic GTA Moments",
-      "video_id": "watch?v=VAu8Ks1YIME",
-      "question": "Which moment deserved #1: the $1B grind or English Dave calling? 🏆",
-      "commented": true
-    },
-    {
-      "date": "2026-11-01",
-      "topic": "Wedding",
-      "title": "Ranking Most Awkward Wedding Fails",
-      "video_id": "watch?v=96eZU6q0_Hs",
-      "question": "Be honest, was #2 or #3 the worst fail? 😳",
-      "commented": true
-    },
-    {
-      "date": "2026-11-01",
-      "topic": "Valorant Moments",
-      "title": "Ranking Most Unexpected Valorant Moments",
-      "video_id": "watch?v=sEwYzfhKI4o",
-      "question": "Which moment actually deserved the #1 spot?",
-      "commented": true
-    },
     {
       "date": "2026-11-02",
       "topic": "Horse Moments",
@@ -2980,11 +2952,267 @@
         }
       ],
       "commented": true
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "Rocket League Moments",
+      "title": "Ranking Most Unexpected Rocket League Moments",
+      "video_id": "watch?v=FdvCFHT4zCA",
+      "question": "Was #3 really worse than #1?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.07,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.706,
+          "ritim": 0.353,
+          "skor": 0.424,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@tyluhty/video/6896583079578668294"
+        },
+        {
+          "ofset": 9.07,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.602,
+          "ritim": 0.425,
+          "skor": 0.423,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@just.cause.clips/video/7196716530632166702"
+        },
+        {
+          "ofset": 19.03,
+          "sure": 9.53,
+          "mute": false,
+          "tonal": 0.002,
+          "surek": 0.842,
+          "ritim": 0.352,
+          "skor": 0.472,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@lepzef1/video/6884914298481659138"
+        },
+        {
+          "ofset": 28.57,
+          "sure": 9.41,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.535,
+          "ritim": 0.101,
+          "skor": 0.238,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@rocketleaguegamelancer/video/7253877525162511622"
+        },
+        {
+          "ofset": 37.98,
+          "sure": 6.6,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.839,
+          "ritim": 0.17,
+          "skor": 0.379,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@froyo76/video/7598984931326414102"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "Water Prank",
+      "title": "Ranking Weirdest Water Prank Moments",
+      "video_id": "watch?v=bg5Fg394wyQ",
+      "question": "Which prank actually deserved to be #1?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 6.33,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.766,
+          "ritim": 0.206,
+          "skor": 0.371,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@iagoca/video/6816826891794713861"
+        },
+        {
+          "ofset": 6.33,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.482,
+          "ritim": 0.182,
+          "skor": 0.26,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@kayleekingg/video/6809383504825076998"
+        },
+        {
+          "ofset": 16.3,
+          "sure": 9.98,
+          "mute": false,
+          "tonal": 0.003,
+          "surek": 0.593,
+          "ritim": 0.353,
+          "skor": 0.385,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@ladbibleireland/video/7081595509911178502"
+        },
+        {
+          "ofset": 26.28,
+          "sure": 8.27,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.686,
+          "ritim": 0.323,
+          "skor": 0.402,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@shopwaterfight/video/7675556604577582367"
+        },
+        {
+          "ofset": 34.55,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.519,
+          "ritim": 0.388,
+          "skor": 0.376,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@markprank/video/7607903896433921300"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "Horror Game Reaction",
+      "title": "Ranking Most Unreal Horror Game Moments",
+      "video_id": "watch?v=NaDOy4wJi8A",
+      "question": "Be honest, was #3 actually the scariest moment or was that overhyped?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 7.5,
+          "mute": false,
+          "tonal": 0.003,
+          "surek": 0.46,
+          "ritim": 0.189,
+          "skor": 0.257,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@iarise/video/7720425372352892173"
+        },
+        {
+          "ofset": 7.5,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.448,
+          "ritim": 0.198,
+          "skor": 0.256,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@iarise/video/7720798224205876493"
+        },
+        {
+          "ofset": 17.47,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.619,
+          "ritim": 0.27,
+          "skor": 0.352,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@yoru_tadashi/video/7720177342777232660"
+        },
+        {
+          "ofset": 27.47,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.649,
+          "ritim": 0.593,
+          "skor": 0.477,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@alonn_xdd/video/7721392915649531188"
+        },
+        {
+          "ofset": 37.43,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.531,
+          "ritim": 0.394,
+          "skor": 0.383,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@jqrmm/video/7278059047553600801"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "Scared Cat",
+      "title": "Ranking Most Epic Scared Cat Moments",
+      "video_id": "watch?v=u-oECCwCOs8",
+      "question": "Be honest, was #2 or #5 the scariest moment?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 6.1,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.783,
+          "ritim": 0.043,
+          "skor": 0.295,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@remyeasterling/video/7355863290578275627"
+        },
+        {
+          "ofset": 6.1,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.557,
+          "ritim": 0.062,
+          "skor": 0.226,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@nikkinyoka/video/7320439369033125163"
+        },
+        {
+          "ofset": 16.1,
+          "sure": 9.53,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.41,
+          "ritim": 0.367,
+          "skor": 0.327,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@branthua/video/7251006417295904042"
+        },
+        {
+          "ofset": 25.63,
+          "sure": 8.8,
+          "mute": false,
+          "tonal": 0.082,
+          "surek": 0.861,
+          "ritim": 0.156,
+          "skor": 0.412,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@julyfaro/video/7638664852424215822"
+        },
+        {
+          "ofset": 34.43,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.012,
+          "surek": 0.54,
+          "ritim": 0.103,
+          "skor": 0.245,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@jennyjean0214/video/6804617479554354438"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "slots": [
       "18:00",
       "19:00",
@@ -2992,6 +3220,6 @@
       "21:00"
     ]
   },
-  "hook_index": 1,
+  "hook_index": 5,
   "part_two_queue": []
 }
