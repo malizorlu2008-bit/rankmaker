@@ -510,41 +510,13 @@
     "Rocket League Moments",
     "Water Prank",
     "Horror Game Reaction",
-    "Scared Cat"
+    "Scared Cat",
+    "Valorant Moments",
+    "Scared Cat",
+    "Freestyle Football",
+    "Football Skills"
   ],
   "uploads": [
-    {
-      "date": "2026-11-02",
-      "topic": "Horse Moments",
-      "title": "Ranking Funniest Horse Moments",
-      "video_id": "watch?v=mBoUBJ-F3sg",
-      "question": "Be honest, was #1 the funniest or did the fence clip get robbed? 🐴",
-      "commented": true
-    },
-    {
-      "date": "2026-11-02",
-      "topic": "Horror Game Reaction",
-      "title": "Ranking Most Savage Horror Game Moments",
-      "video_id": "watch?v=ZWCba4wMXbQ",
-      "question": "Was #2 the most savage moment or did #3 get robbed? 😱",
-      "commented": true
-    },
-    {
-      "date": "2026-11-02",
-      "topic": "Wedding",
-      "title": "Ranking Most Awkward Wedding Fails",
-      "video_id": "watch?v=dLI18PUmUCU",
-      "question": "Be honest, was the dog clip or the bad photographer worse for #1?",
-      "commented": true
-    },
-    {
-      "date": "2026-11-02",
-      "topic": "Call Of Duty Moments",
-      "title": "Ranking Most Unreal Call Of Duty Moments",
-      "video_id": "watch?v=otr35uyWp6w",
-      "question": "Be honest, did clip #1 actually deserve the top spot? 💀",
-      "commented": true
-    },
     {
       "date": "2026-11-03",
       "topic": "Puppy Moments",
@@ -3212,11 +3184,262 @@
         }
       ],
       "commented": true
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Valorant Moments",
+      "title": "Ranking Craziest Valorant Moments",
+      "video_id": "watch?v=NWVfJ3erPcQ",
+      "question": "Be honest, was #1 actually the craziest play?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.622,
+          "ritim": 0.29,
+          "skor": 0.363,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@vanvosahh/video/7713370662605180174"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.01,
+          "surek": 0.523,
+          "ritim": 0.037,
+          "skor": 0.206,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@ximrgaming/video/7700891888949169414"
+        },
+        {
+          "ofset": 20.0,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.797,
+          "surek": 0.831,
+          "ritim": 0.145,
+          "skor": 0.682,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@vanvosahh/video/7720808427924000014"
+        },
+        {
+          "ofset": 29.97,
+          "sure": 6.33,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.406,
+          "ritim": 0.328,
+          "skor": 0.306,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@lilspoonie/video/7549158463784488214"
+        },
+        {
+          "ofset": 36.3,
+          "sure": 9.83,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.861,
+          "ritim": 0.35,
+          "skor": 0.476,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@sl0th.tm/video/7656743801955962132"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Scared Cat",
+      "title": "Ranking Most Savage Scared Cat Moments",
+      "video_id": "watch?v=WUg-cOCKRf8",
+      "question": "Which cat had the most dramatic reaction, #1 or #4? 😼",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.573,
+          "ritim": 0.64,
+          "skor": 0.45,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@ilovechicagosomuch/video/7679623257238080799"
+        },
+        {
+          "ofset": 9.97,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.649,
+          "ritim": 0.368,
+          "skor": 0.411,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@albert_dachshington/video/6917592867598847234"
+        },
+        {
+          "ofset": 19.93,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.071,
+          "surek": 0.612,
+          "ritim": 0.087,
+          "skor": 0.286,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@frecklesandsnowball/video/7153314585322245382"
+        },
+        {
+          "ofset": 29.93,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.639,
+          "ritim": 0.247,
+          "skor": 0.347,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@nowanwillknow/video/7721600511270571294"
+        },
+        {
+          "ofset": 39.9,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.599,
+          "ritim": 0.216,
+          "skor": 0.318,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@screamingcatcannoli/video/7658882837579451661"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Freestyle Football",
+      "title": "Ranking Craziest Freestyle Football Moments",
+      "video_id": "watch?v=i_5OFgQjdnI",
+      "question": "Be honest, was #1 actually better than that R9 goal? 🤔",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 5.69,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.818,
+          "ritim": 0.526,
+          "skor": 0.536,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@davzskill/video/7239746293617151258"
+        },
+        {
+          "ofset": 5.69,
+          "sure": 5.7,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.758,
+          "ritim": 0.521,
+          "skor": 0.515,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@davzskill/video/7281683084217535776"
+        },
+        {
+          "ofset": 11.39,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.622,
+          "ritim": 0.126,
+          "skor": 0.281,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@ozilla_fc/video/7225259983158430978"
+        },
+        {
+          "ofset": 21.39,
+          "sure": 6.97,
+          "mute": true,
+          "link": "https://www.tiktok.com/@ldnmovements/video/7196762126311083270"
+        },
+        {
+          "ofset": 28.36,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.805,
+          "ritim": 0.224,
+          "skor": 0.394,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@ldnmovements/video/7134398019763457286"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "Football Skills",
+      "title": "Ranking Most Awkward Football Skills",
+      "video_id": "watch?v=2ofW32RDyqs",
+      "question": "Which of these awkward skills deserves to be ranked dead last?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 6.57,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.751,
+          "ritim": 0.371,
+          "skor": 0.449,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@jjfooty0612/video/7719968361593228575"
+        },
+        {
+          "ofset": 6.57,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.901,
+          "ritim": 0.137,
+          "skor": 0.384,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@regate_riku/video/7714614825376156935"
+        },
+        {
+          "ofset": 16.57,
+          "sure": 9.23,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.727,
+          "ritim": 0.353,
+          "skor": 0.431,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@the.footyboy/video/7690553050427084065"
+        },
+        {
+          "ofset": 25.81,
+          "sure": 6.83,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.628,
+          "ritim": 0.303,
+          "skor": 0.372,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@the.footyboy/video/7693528380653735200"
+        },
+        {
+          "ofset": 32.64,
+          "sure": 8.73,
+          "mute": false,
+          "tonal": 0.003,
+          "surek": 0.551,
+          "ritim": 0.602,
+          "skor": 0.444,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@mr.akifuma/video/7658534537466514719"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "slots": [
       "18:00",
       "19:00",
@@ -3224,6 +3447,6 @@
       "21:00"
     ]
   },
-  "hook_index": 5,
+  "hook_index": 9,
   "part_two_queue": []
 }
