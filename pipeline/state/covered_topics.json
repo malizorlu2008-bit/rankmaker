@@ -514,41 +514,13 @@
     "Valorant Moments",
     "Scared Cat",
     "Freestyle Football",
-    "Football Skills"
+    "Football Skills",
+    "Rage Quit",
+    "Cat Jump Moments",
+    "Fortnite Moments",
+    "Lethal Company"
   ],
   "uploads": [
-    {
-      "date": "2026-11-03",
-      "topic": "Puppy Moments",
-      "title": "Ranking Weirdest Puppy Moments",
-      "video_id": "watch?v=Y50CQ7PHJz0",
-      "question": "Was #1 actually the weirdest or just too cute? Be honest! 👇",
-      "commented": true
-    },
-    {
-      "date": "2026-11-03",
-      "topic": "Rocket League Moments",
-      "title": "Ranking Weirdest Rocket League Moments",
-      "video_id": "watch?v=FlKwIglqKOk",
-      "question": "Which clip deserved #1: the 1st person camera or the 6 pop shot? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-11-03",
-      "topic": "Trampoline Moments",
-      "title": "Ranking Most Awkward Trampoline Moments",
-      "video_id": "watch?v=69Maa7orAas",
-      "question": "Which awkward trampoline fail deserved the #1 spot? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-11-03",
-      "topic": "Minecraft Moments",
-      "title": "Ranking Most Unexpected Minecraft Moments",
-      "video_id": "watch?v=5gwG-5MVGvY",
-      "question": "Which clip was the most cursed, #1 or #3? 💀",
-      "commented": true
-    },
     {
       "date": "2026-11-04",
       "topic": "Horse Moments",
@@ -3439,11 +3411,252 @@
         }
       ],
       "commented": true
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "Rage Quit",
+      "title": "Ranking Most Unexpected Rage Quit Moments",
+      "video_id": "watch?v=ZoT9uJFuOIQ",
+      "question": "Was #5 the most insane rage quit or did #2 take the crown? 🤔",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 7.5,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.395,
+          "ritim": 0.109,
+          "skor": 0.193,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@tyvroo/video/7322985750977449259"
+        },
+        {
+          "ofset": 7.5,
+          "sure": 7.17,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.596,
+          "ritim": 0.317,
+          "skor": 0.367,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@jay11x__/video/7311527341941902635"
+        },
+        {
+          "ofset": 14.67,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.5,
+          "ritim": 0.103,
+          "skor": 0.227,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@ashconsy/video/6984584032893881605"
+        },
+        {
+          "ofset": 24.67,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.024,
+          "surek": 0.564,
+          "ritim": 0.089,
+          "skor": 0.252,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@fut4nun/video/7429466415792442630"
+        },
+        {
+          "ofset": 34.67,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.803,
+          "surek": 0.933,
+          "ritim": 0.459,
+          "skor": 0.877,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@pacecalmswagrelax/video/7706462083063270686"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "Cat Jump Moments",
+      "title": "Ranking Wildest Cat Jump Moments",
+      "video_id": "watch?v=vgjqApNS0KQ",
+      "question": "Did #5 flying off the wheel deserve #1, or the boat jump cat?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.6,
+          "mute": false,
+          "tonal": 0.002,
+          "surek": 0.557,
+          "ritim": 0.258,
+          "skor": 0.325,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@furrycrewpicks/video/7680581874594401550"
+        },
+        {
+          "ofset": 9.6,
+          "sure": 7.0,
+          "mute": true,
+          "link": "https://www.tiktok.com/@onetruedaydreamer/video/7414599655457033477"
+        },
+        {
+          "ofset": 16.6,
+          "sure": 6.41,
+          "mute": true,
+          "link": "https://www.tiktok.com/@sophialore_art/video/7284231678309207301"
+        },
+        {
+          "ofset": 23.01,
+          "sure": 9.98,
+          "mute": true,
+          "link": "https://www.tiktok.com/@countrypaw/video/6915162353629728006"
+        },
+        {
+          "ofset": 32.99,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.527,
+          "ritim": 0.124,
+          "skor": 0.246,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@ob_makes/video/7249538499165146410"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "Fortnite Moments",
+      "title": "Ranking Most Epic Fortnite Moments",
+      "video_id": "watch?v=E8CLeDi2stU",
+      "question": "Was #3 actually the most insane moment or did #5 deserve higher?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.643,
+          "ritim": 0.311,
+          "skor": 0.381,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@mysticuefn/video/7718856302067289366"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 6.5,
+          "mute": false,
+          "tonal": 0.064,
+          "surek": 0.415,
+          "ritim": 0.117,
+          "skor": 0.229,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@oskyfnt/video/7721542007193144577"
+        },
+        {
+          "ofset": 16.5,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.642,
+          "ritim": 0.162,
+          "skor": 0.306,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@saiyfn/video/7698246723172437261"
+        },
+        {
+          "ofset": 26.5,
+          "sure": 7.1,
+          "mute": false,
+          "tonal": 0.021,
+          "surek": 0.916,
+          "ritim": 0.394,
+          "skor": 0.526,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@its.iris.ofc/video/7712216578053426463"
+        },
+        {
+          "ofset": 33.6,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.036,
+          "surek": 0.496,
+          "ritim": 0.212,
+          "skor": 0.294,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@fortcumnut/video/7215860573345516842"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "Lethal Company",
+      "title": "Ranking Weirdest Lethal Company Moments",
+      "video_id": "watch?v=08tWC4yzlZQ",
+      "question": "Was #2 with the AI mimic actually scarier than #4? Pick your fighter 💀",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.005,
+          "surek": 0.829,
+          "ritim": 0.225,
+          "skor": 0.405,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@_jordan.rudolph_/video/7472141506300710175"
+        },
+        {
+          "ofset": 9.97,
+          "sure": 8.0,
+          "mute": false,
+          "tonal": 0.5,
+          "surek": 0.395,
+          "ritim": 0.101,
+          "skor": 0.389,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@nottri/video/7312090108285439263"
+        },
+        {
+          "ofset": 17.97,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.71,
+          "ritim": 0.568,
+          "skor": 0.499,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@zi.wii/video/7325490527669947655"
+        },
+        {
+          "ofset": 27.93,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.755,
+          "ritim": 0.423,
+          "skor": 0.476,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@articmushroom/video/7318271782950145285"
+        },
+        {
+          "ofset": 37.93,
+          "sure": 9.99,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.755,
+          "ritim": 0.07,
+          "skor": 0.299,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@mikejsoler/video/7310687439218134302"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "slots": [
       "18:00",
       "19:00",
@@ -3451,6 +3664,6 @@
       "21:00"
     ]
   },
-  "hook_index": 9,
+  "hook_index": 13,
   "part_two_queue": []
 }
