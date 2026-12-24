@@ -518,41 +518,13 @@
     "Rage Quit",
     "Cat Jump Moments",
     "Fortnite Moments",
-    "Lethal Company"
+    "Lethal Company",
+    "Puppy Moments",
+    "Football Skills",
+    "Jet Ski Fail",
+    "Dog Zoomies"
   ],
   "uploads": [
-    {
-      "date": "2026-11-04",
-      "topic": "Horse Moments",
-      "title": "Ranking Most Savage Horse Moments",
-      "video_id": "watch?v=HuywT13uK48",
-      "question": "Was #5 the most savage moment or did #3 deserve the #1 spot? 🐴",
-      "commented": true
-    },
-    {
-      "date": "2026-11-04",
-      "topic": "Jet Ski Fail",
-      "title": "Ranking Most Painful Jet Ski Fails",
-      "video_id": "watch?v=lHghLZXl3YM",
-      "question": "Which jet ski fail made you wince the most? 🫣",
-      "commented": true
-    },
-    {
-      "date": "2026-11-04",
-      "topic": "Snow Fail",
-      "title": "Ranking Most Awkward Snow Fails",
-      "video_id": "watch?v=FJVYqGmkREU",
-      "question": "Which clip deserved #1: the ski lift chaos or the avalanche risker? 😳",
-      "commented": true
-    },
-    {
-      "date": "2026-11-04",
-      "topic": "Dog Zoomies",
-      "title": "Ranking Most Awkward Zoomies Moments",
-      "video_id": "watch?v=nNVZSBXzGms",
-      "question": "Was the drifting pug really #1, or did the pro dog get robbed? 🤔",
-      "commented": true
-    },
     {
       "date": "2026-11-05",
       "topic": "Cow Moments",
@@ -3656,11 +3628,252 @@
         }
       ],
       "commented": true
+    },
+    {
+      "date": "2026-12-24",
+      "topic": "Puppy Moments",
+      "title": "Ranking Most Unreal Puppy Moments",
+      "video_id": "watch?v=UJohNHo8c6M",
+      "question": "Was #5 actually cute or pure chaos? Which pup deserved #1?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.226,
+          "surek": 0.53,
+          "ritim": 0.112,
+          "skor": 0.332,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@kingcheddar712/video/7722220011187752222"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 9.0,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.958,
+          "ritim": 0.514,
+          "skor": 0.585,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@mrwinston.thegolden/video/7721065349520690463"
+        },
+        {
+          "ofset": 19.0,
+          "sure": 6.4,
+          "mute": true,
+          "link": "https://www.tiktok.com/@pinkiandbarbi/video/7705848288439717151"
+        },
+        {
+          "ofset": 25.4,
+          "sure": 6.87,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.477,
+          "ritim": 0.068,
+          "skor": 0.201,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@wintheminigoldendoodle/video/7721544127900536094"
+        },
+        {
+          "ofset": 32.27,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.799,
+          "ritim": 0.388,
+          "skor": 0.474,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@artitheweenie/video/7721086900387253535"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "topic": "Football Skills",
+      "title": "Ranking Wildest Football Skills",
+      "video_id": "watch?v=5rsKLFIp3V0",
+      "question": "Which skill was #1: the solo run or the tennis ball trick? ⚽",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": true,
+          "link": "https://www.tiktok.com/@dmoktv/video/7325131760704998688"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.774,
+          "ritim": 0.668,
+          "skor": 0.521,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@tamakou0908/video/7446930882394344711"
+        },
+        {
+          "ofset": 20.0,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.173,
+          "surek": 0.563,
+          "ritim": 0.134,
+          "skor": 0.333,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@beston11tricks/video/7423097307928874246"
+        },
+        {
+          "ofset": 29.97,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.555,
+          "ritim": 0.191,
+          "skor": 0.29,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@imanalam._/video/7504773247586635030"
+        },
+        {
+          "ofset": 39.97,
+          "sure": 6.2,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.496,
+          "ritim": 0.122,
+          "skor": 0.235,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@pianoballer_97/video/7667220483749776647"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "topic": "Jet Ski Fail",
+      "title": "Ranking Most Awkward Jet Ski Fails",
+      "video_id": "watch?v=1edO_1128tI",
+      "question": "Be honest, was #3 or #1 the most awkward jet ski moment? 🤔",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.835,
+          "ritim": 0.426,
+          "skor": 0.505,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@westtownsend/video/7454899910786272520"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 9.96,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.747,
+          "ritim": 0.477,
+          "skor": 0.5,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@haamorrr/video/7611566651539983623"
+        },
+        {
+          "ofset": 19.96,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.717,
+          "ritim": 0.341,
+          "skor": 0.422,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@arch.erk44/video/7660509952531926292"
+        },
+        {
+          "ofset": 29.92,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.683,
+          "ritim": 0.246,
+          "skor": 0.362,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@username7342836/video/7707231892030033170"
+        },
+        {
+          "ofset": 39.92,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.727,
+          "ritim": 0.465,
+          "skor": 0.487,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@sofiaperona/video/7670508479123180822"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "topic": "Dog Zoomies",
+      "title": "Ranking Most Unreal Zoomies Moments",
+      "video_id": "watch?v=oH2ZVeHuXbE",
+      "question": "Be honest, did the bunny or the frenchie deserve #1? 🏆",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 7.5,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.594,
+          "ritim": 0.18,
+          "skor": 0.298,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@beccaamylouise/video/7209721900107304198"
+        },
+        {
+          "ofset": 7.5,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.544,
+          "ritim": 0.228,
+          "skor": 0.304,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@french.vanilla.ella/video/7114379305244773674"
+        },
+        {
+          "ofset": 17.5,
+          "sure": 9.96,
+          "mute": true,
+          "link": "https://www.tiktok.com/@cuddle.with.coop/video/7714516594629545246"
+        },
+        {
+          "ofset": 27.46,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.708,
+          "ritim": 0.615,
+          "skor": 0.498,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@willys360world/video/7715144711765347597"
+        },
+        {
+          "ofset": 37.46,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.016,
+          "surek": 0.566,
+          "ritim": 0.268,
+          "skor": 0.339,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@theitsybitsybonnie/video/7717483416341744910"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "slots": [
       "18:00",
       "19:00",
@@ -3668,6 +3881,6 @@
       "21:00"
     ]
   },
-  "hook_index": 13,
+  "hook_index": 17,
   "part_two_queue": []
 }
