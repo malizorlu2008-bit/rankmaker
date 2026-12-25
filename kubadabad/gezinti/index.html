@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr" data-isik="gunduz">
+<head>
+<meta charset="utf-8">
+<title>Kubadabad gezintisi</title>
+<meta name="claude:search" content="Kubadabad Sarayı içinde yürünebilen üç boyutlu gezinti. 13. yüzyıl Selçuklu sarayının salonları, haremi, hamamı, Küçük Sarayı ve kayıkhanesi kazı yayınlarına göre kuruldu. Bilgi kartları neyin kazıda bulunduğunu, neyin tahmin olduğunu kaynak sayfasıyla gösterir.">
+<meta name="description" content="Beyşehir Gölü kıyısındaki Kubadabad Sarayı’nda üç boyutlu gezinti.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a7c83">
+<link rel="icon" href="css/yildiz.svg" type="image/svg+xml">
+<link rel="preload" href="font/alegreya-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/arayuz.css">
+</head>
+<body>
+<canvas id="tuval" tabindex="0" inert aria-label="Sarayın içi. W A S D ya da ok tuşlarıyla yürüyün, M menüyü açar."></canvas>
+
+<div id="hud" hidden>
+  <p id="oda" role="status" aria-live="polite"></p>
+  <button id="menuAc" type="button" aria-haspopup="dialog" aria-controls="menu" aria-label="Menü ve kat planı">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><path class="y" d="M50 0 64.6 14.6H85.4V35.4L100 50 85.4 64.6V85.4H64.6L50 100 35.4 85.4H14.6V64.6L0 50 14.6 35.4V14.6H35.4Z"/><path class="c" d="M34 38H66M34 50H66M34 62H66"/></svg>
+  </button>
+  <div id="joy" aria-hidden="true">
+    <svg viewBox="-50 -50 100 100"><path d="M0-48 14-34H34V-14L48 0 34 14V34H14L0 48-14 34H-34V14L-48 0-34-14V-34H-14Z"/></svg>
+    <i id="topuz"></i>
+  </div>
+  <p id="ipucu"></p>
+</div>
+
+<article id="kart" class="yuzey" hidden tabindex="-1" aria-labelledby="kartBaslik">
+  <header id="kartUst">
+    <h2 id="kartBaslik"></h2>
+    <button type="button" class="kapat" id="kartKapat" aria-label="Kartı kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 18 18M18 6 6 18"/></svg></button>
+  </header>
+  <div class="kay" tabindex="0" role="region" aria-labelledby="kartBaslik">
+    <p id="kartDuzey" class="duzey"></p>
+    <p id="kartMetin"></p>
+    <dl>
+      <div id="kartMuzeSatir"><dt>Bugün nerede</dt><dd id="kartMuze"></dd></div>
+      <div><dt>Kaynak</dt><dd id="kartKaynak"></dd></div>
+    </dl>
+  </div>
+</article>
+
+<section id="menu" class="yuzey" role="dialog" aria-modal="true" aria-label="Menü" hidden>
+  <header>
+    <div role="tablist" aria-label="Menü bölümleri" id="sekmeler">
+      <button type="button" role="tab" id="s-gez" aria-controls="p-gez" aria-selected="true">Kat planı</button>
+      <button type="button" role="tab" id="s-ayar" aria-controls="p-ayar" aria-selected="false" tabindex="-1">Ayarlar</button>
+      <button type="button" role="tab" id="s-kaynak" aria-controls="p-kaynak" aria-selected="false" tabindex="-1">Neye dayanıyor?</button>
+    </div>
+    <button type="button" class="kapat" id="menuKapat" aria-label="Menüyü kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 18 18M18 6 6 18"/></svg></button>
+  </header>
+
+  <div class="kay" id="p-gez" role="tabpanel" aria-labelledby="s-gez" tabindex="0">
+    <div class="secim" id="planSec" role="radiogroup" aria-label="Gösterilen plan"></div>
+    <div id="planKutu"></div>
+    <div id="planAlt"><p id="planYazi" role="status"></p><button type="button" id="planGit" class="dugme" hidden>Buraya git</button></div>
+    <div id="yerler"></div>
+  </div>
+
+  <div class="kay" id="p-ayar" role="tabpanel" aria-labelledby="s-ayar" tabindex="0" hidden>
+    <fieldset><legend>Günün saati</legend>
+      <div class="secim" id="ayarIsik">
+        <label><input type="radio" name="isik2" value="gunduz"><span>Gündüz</span></label>
+        <label><input type="radio" name="isik2" value="aksam"><span>Akşam</span></label>
+      </div>
+      <p class="not" id="isikNot">Akşam seçilince saray kandil ışığıyla aydınlanır.</p>
+    </fieldset>
+    <fieldset><legend>Görüntü kalitesi</legend>
+      <div class="secim" id="ayarKalite">
+        <label><input type="radio" name="kalite" value="oto"><span>Otomatik</span></label>
+        <label><input type="radio" name="kalite" value="dusuk"><span>Düşük</span></label>
+        <label><input type="radio" name="kalite" value="orta"><span>Orta</span></label>
+        <label><input type="radio" name="kalite" value="yuksek"><span>Yüksek</span></label>
+      </div>
+      <p class="not">Takılma olursa ya da telefon ısınırsa düşüğü seçin.</p>
+    </fieldset>
+    <label class="anahtar"><span>Bilgi işaretlerini göster</span><input type="checkbox" id="ayarBilgi" checked></label>
+    <h3>Telefonda ve tablette</h3>
+    <ul class="tarif" id="tarifTel">
+      <li>Yürümek için sol alttaki yıldızı sürükleyin. Kenara kadar iterseniz koşarsınız.</li>
+      <li>Bakmak için ekranın geri kalanında parmağınızı kaydırın.</li>
+      <li>Parlayan işaretlere dokunun, o parçanın bilgisi açılır.</li>
+    </ul>
+    <h3>Bilgisayarda</h3>
+    <ul class="tarif" id="tarifBil">
+      <li>W, A, S, D tuşlarıyla yürüyün. Ok tuşları da olur, sağ ve sol ok sizi döndürür. Koşmak için Shift’i basılı tutun.</li>
+      <li>Bakmak için fareyle sürükleyin.</li>
+      <li>Parlayan işaretlere tıklayın. M menüyü açar, Esc kapatır.</li>
+    </ul>
+  </div>
+
+  <div class="kay metin" id="p-kaynak" role="tabpanel" aria-labelledby="s-kaynak" tabindex="0" hidden>
+    <p>Kubadabad bugün bir harabe. Duvarların çoğunda yalnız alt kısımlar, bazı odalarda yalnız temel kaldı. Bu gezintide gördüğünüz her şeyin dayanağı aynı ölçüde sağlam değil. Kartlardaki yıldız bunu gösterir.</p>
+    <ul id="duzeyler"></ul>
+    <h3>Kazıdan bilinenler</h3>
+    <ul>
+      <li>Büyük Saray’ın, Küçük Saray’ın alt katının, hamamın ve kayıkhanenin planı.</li>
+      <li>Taş ve tuğla zeminler, tuğla tonozlar, ahşap hatıllar, kiremit dam.</li>
+      <li>Çinilerin teknikleri, renkleri, biçimleri ve hangi odalarda duvarda bulundukları.</li>
+      <li>Alçı dolabın yeri ve ölçüsü. Cam, seramik ve metal eşyanın biçimi.</li>
+    </ul>
+    <h3>Tahmin olanlar</h3>
+    <ul>
+      <li>Duvarların, tonozların ve kubbelerin tam yüksekliği.</li>
+      <li>Küçük Saray’ın üst katındaki odalar, pencerelerin çoğu, balkonların biçimi.</li>
+      <li>Perdeler, halılar ve avizenin metal halkası. Bunlar aynı dönemin başka yerlerdeki örneklerine bakılarak yapıldı.</li>
+      <li>Eşyanın hangi odada durduğu. Buluntuların çoğu odasında değil, dolgu toprağında çıktı.</li>
+      <li>Bitkiler ve kayıklar.</li>
+    </ul>
+    <p>Çinilerdeki resimler fotoğraf değil. Özgün parçalara bakılarak bu gezinti için yeniden çizildi.</p>
+    <h3>Kaynaklar</h3>
+    <p>Asıl kaynak, kazıyı yürüten ekibin 2018 tarihli kitabı: R. Arık ve diğerleri, <cite>Kubad Abad</cite>, Konya Büyükşehir Belediyesi. Kartlardaki sayfa numaraları bu kitabın basılı sayfalarıdır.</p>
+    <ul class="kaynaklar">
+      <li><a href="https://www.beysehir.bel.tr/yayinlar/164026827796630941561.pdf">M. Çeken ve A. Yavaş, 2021. Keykubad’ın Saray Şehri: Kubadabad</a></li>
+      <li><a href="https://dergipark.org.tr/tr/download/article-file/4102866">S. Bedel Özek, 2024. Anadolu Selçuklu Döneminde Cam Üretimi</a></li>
+      <li><a href="https://acikbilim.yok.gov.tr/handle/20.500.12812/323055">Palace Architecture and Its Rhetoric in Seljuk Anatolia (tez). Küçük Saray’ın 1965-67 ölçümleri</a></li>
+      <li><a href="https://dergipark.org.tr/tr/download/article-file/285704">M. Önder. Selçuklu Kubad-Abad Sarayı Çinileri</a></li>
+      <li><a href="https://dergipark.org.tr/tr/download/article-file/2158383">M. Akok, 1968. Konya’da Alâiddin Köşkü, Selçuk Saray ve Köşkleri</a></li>
+      <li><a href="https://belleten.gov.tr/tam-metin-pdf/1132/tur">M. Z. Oral, 1953. Kayseri’de Kubadiye Sarayları, Belleten</a></li>
+      <li><a href="https://dergipark.org.tr/tr/download/article-file/152419">Y. Acıoğlu, 2014. Kubad Abad Sarayı Alçı Buluntuları</a></li>
+      <li><a href="https://dergipark.org.tr/en/download/article-file/2604245">R. Bozer, 2022. Kubadâbâd Sarayı’nın Dört Kollu Yıldız Çinileri</a></li>
+      <li><a href="https://www.academia.edu/37110504/%C3%96m%C3%BCr_Bak%C4%B1rer_and_Scott_Redford_The_Kubadabad_Plate_Islamic_Gilded_and_Enameled_Glass_in_Context_">Ö. Bakırer, S. Redford. The Kubadabad Plate</a></li>
+      <li><a href="https://anadoluselcuklumimarisi.com/tr-tr/selcuklu-el-sanatlari/cam-sanati">Anadolu Selçuklu Mimarisi. Cam sanatı</a></li>
+      <li><a href="https://anadoluselcuklumimarisi.com/tr-tr/kazilar/kubad-abad-sarayi-kazilari">Anadolu Selçuklu Mimarisi. Kubad Abad Sarayı kazıları</a></li>
+      <li><a href="https://acikerisim.ege.edu.tr/xmlui/handle/11454/3308?locale-attribute=en">Ege Üniversitesi tez arşivi. Kubad-Abad Sarayı cam buluntuları</a></li>
+      <li><a href="https://islamansiklopedisi.org.tr/kubadabad-sarayi">TDV İslâm Ansiklopedisi. Kubâdâbâd Sarayı</a></li>
+      <li><a href="https://islamansiklopedisi.org.tr/taht">TDV İslâm Ansiklopedisi. Taht</a></li>
+      <li><a href="https://islamansiklopedisi.org.tr/asma-kandil">TDV İslâm Ansiklopedisi. Asma kandil</a></li>
+      <li><a href="https://www.konyapedia.com/makale/1760/karatay-medresesi-ve-karatay-cini-eserler-muzesi">Konyapedia. Karatay Çini Eserler Müzesi</a></li>
+      <li><a href="https://ankara.ktb.gov.tr/TR-260403/etnografya-muzesi.html">Ankara Etnografya Müzesi</a></li>
+    </ul>
+    <h3>Yapımında kullanılanlar</h3>
+    <p>Üç boyutlu görüntü three.js ile çiziliyor (MIT lisansı). Yazı karakterleri Alegreya ve Alegreya Sans (SIL Open Font License). Taş, tuğla ve ahşap dokuları Poly Haven’dan (CC0).</p>
+    <p>Bu gezinti yayımlanmış kaynaklara dayanır, kazı ekibinin onayını taşımaz.</p>
+  </div>
+</section>
+
+<main id="acilis">
+  <div id="duvar"><canvas id="duvarTuval" aria-hidden="true"></canvas></div>
+  <div id="acilisYazi">
+    <h1>Kubadabad Sarayı</h1>
+    <p class="giris">Alâeddin Keykubad’ın 13. yüzyılda Beyşehir Gölü kıyısında yaptırdığı saray. Duvarları kazı planına, çinileri ve eşyası buluntulara göre kuruldu. İçinde istediğiniz gibi yürüyebilirsiniz.</p>
+    <fieldset><legend>Günün saati</legend>
+      <div class="secim" id="acilisIsik">
+        <label><input type="radio" name="isik1" value="gunduz" checked><span>Gündüz</span></label>
+        <label><input type="radio" name="isik1" value="aksam"><span>Akşam</span></label>
+      </div>
+    </fieldset>
+    <button type="button" id="gir" class="dugme" aria-disabled="true">Saraya gir</button>
+    <div id="yukle" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Yükleme"><i></i></div>
+    <p id="yukleYazi" role="status">Yükleniyor</p>
+    <ul class="tarif" id="acilisTarif"></ul>
+  </div>
+</main>
+
+<div id="uyari" class="yuzey" role="alert" hidden><p></p><button type="button" class="dugme" hidden>Sayfayı yenile</button></div>
+<noscript><p class="betiksiz">Bu gezinti JavaScript ile çalışır. Tarayıcınızın ayarlarından açıp sayfayı yenileyin.</p></noscript>
+<script>
+if(location.protocol==='file:'){var u=document.getElementById('uyari');u.hidden=false;u.firstChild.textContent='Bu sayfa dosyaya çift tıklanarak açılmaz. Klasörü bir web sunucusuna yükleyin. Kendi bilgisayarınızda denemek için OKU.md dosyasındaki tek satırlık komut yeterli.'}
+</script>
+<script type="module" src="js/arayuz/index.js"></script>
+</body>
+</html>

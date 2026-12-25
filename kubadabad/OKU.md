@@ -3,6 +3,7 @@
 - `Kubadabad_Sarayi.pdf`: 48 × 24 cm, 20 sayfa.
 - `Kubadabad_Sarayi.glb`: gezilebilir katı model (Blender, Unity, Unreal, Godot, three.js açar).
 - `site/`: three.js sayfası. Yerel açmak için bu klasörde `python3 -m http.server` çalıştırıp `localhost:8000` adresine gidin.
+- `gezinti/`: sarayın içinde yürünen, telefonda da çalışan üç boyutlu site. Kendi sitenize yüklemek için klasörün içindeki `OKU.md` dosyasına bakın. Kitaptaki (Kubad Abad, 2018) düzeltmeler buradadır; PDF ve GLB daha eski sürümdür.
 - `betikler/`: modeli, görüntüleri ve PDF'i üreten Python betikleri.
 
 ## Oyuna çevirirken
