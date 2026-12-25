@@ -2,20 +2,19 @@
   "tarih": "2026-12-25",
   "pencere_gun": 60,
   "kanal_orani": 54.0,
-  "olculen_video": 154,
+  "olculen_video": 150,
   "konular": {
     "Rocket League Moments": 77.3,
     "Football Skills": 61.8,
-    "Fortnite Moments": 61.6,
+    "Fortnite Moments": 61.5,
     "Freestyle Football": 61.0,
     "Wedding": 50.2,
-    "Cow Moments": 47.4,
+    "Cow Moments": 47.5,
     "CS2 Moments": 60.3,
     "Call Of Duty Moments": 49.8,
     "Horse Moments": 55.7,
     "Minecraft Moments": 56.8,
     "GTA Moments": 43.2,
-    "Roblox Moments": 50.0,
     "Raccoon Stealing": 44.5,
     "Cat Jump Moments": 48.3,
     "Lethal Company": 62.5,
@@ -25,6 +24,7 @@
     "Horror Game Reaction": 40.2,
     "Valorant Moments": 47.6,
     "Dog Zoomies": 57.0,
+    "Roblox Moments": 48.0,
     "Football Fail": 36.0
   },
   "videolar": {
@@ -184,12 +184,6 @@
       "saniye": 18.0,
       "izlenme": 7970
     },
-    "ASaWFOHlcXs": {
-      "konu": "Roblox Moments",
-      "oran": 67.5,
-      "saniye": 31.0,
-      "izlenme": 7456
-    },
     "Q-LovDmc_Rs": {
       "konu": "Fortnite Moments",
       "oran": 82.1,
@@ -219,12 +213,6 @@
       "oran": 59.1,
       "saniye": 27.0,
       "izlenme": 6590
-    },
-    "a1jX0Mjjtl4": {
-      "konu": "Fortnite Moments",
-      "oran": 86.7,
-      "saniye": 39.0,
-      "izlenme": 6412
     },
     "7sE6W7SUxDs": {
       "konu": "Raccoon Stealing",
@@ -406,12 +394,6 @@
       "saniye": 19.0,
       "izlenme": 3382
     },
-    "7D0uulqGGXY": {
-      "konu": "Cow Moments",
-      "oran": 27.8,
-      "saniye": 13.0,
-      "izlenme": 3231
-    },
     "CwkIApaBc-8": {
       "konu": "Wedding",
       "oran": 42.5,
@@ -459,12 +441,6 @@
       "oran": 70.2,
       "saniye": 32.0,
       "izlenme": 3012
-    },
-    "ZTRJY26fjBc": {
-      "konu": "Jet Ski Fail",
-      "oran": 41.6,
-      "saniye": 19.0,
-      "izlenme": 2978
     },
     "R0nwiJJRwMA": {
       "konu": "GTA Moments",

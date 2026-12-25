@@ -522,41 +522,13 @@
     "Puppy Moments",
     "Football Skills",
     "Jet Ski Fail",
-    "Dog Zoomies"
+    "Dog Zoomies",
+    "Cow Moments",
+    "Jet Ski Fail",
+    "Goat Screaming",
+    "Cake Fail"
   ],
   "uploads": [
-    {
-      "date": "2026-11-05",
-      "topic": "Cow Moments",
-      "title": "Ranking Most Unreal Cow Moments",
-      "video_id": "watch?v=7D0uulqGGXY",
-      "question": "Did the zoomies clip deserve #1, or is house cow unbeatable? 🐮",
-      "commented": true
-    },
-    {
-      "date": "2026-11-05",
-      "topic": "Fortnite Moments",
-      "title": "Ranking Most Unexpected Fortnite Moments",
-      "video_id": "watch?v=a1jX0Mjjtl4",
-      "question": "Which clip deserved the #1 spot? 👇",
-      "commented": true
-    },
-    {
-      "date": "2026-11-05",
-      "topic": "Jet Ski Fail",
-      "title": "Ranking Craziest Jet Ski Fails",
-      "video_id": "watch?v=ZTRJY26fjBc",
-      "question": "Be honest, was #2 actually the worst fail on the list?",
-      "commented": true
-    },
-    {
-      "date": "2026-11-05",
-      "topic": "Roblox Moments",
-      "title": "Ranking Most Epic Roblox Moments",
-      "video_id": "watch?v=ASaWFOHlcXs",
-      "question": "Did the 4K Evade RTX edit deserve #1, or was clip 1 better?",
-      "commented": true
-    },
     {
       "date": "2026-11-06",
       "topic": "Slip And Slide",
@@ -3873,11 +3845,257 @@
         }
       ],
       "commented": true
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "Cow Moments",
+      "title": "Ranking Craziest Cow Moments",
+      "video_id": "watch?v=Go_KgXJANW0",
+      "question": "Be honest, did #3 or #5 deserve the #1 spot? 🐮",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.95,
+          "mute": false,
+          "tonal": 0.028,
+          "surek": 0.479,
+          "ritim": 0.043,
+          "skor": 0.2,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@wildrootsfarmllc/video/6919137805167873286"
+        },
+        {
+          "ofset": 9.95,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.58,
+          "ritim": 0.122,
+          "skor": 0.264,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@hayleeandhercows/video/7082120646653807918"
+        },
+        {
+          "ofset": 19.95,
+          "sure": 5.92,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.816,
+          "ritim": 0.216,
+          "skor": 0.394,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@backroadlullaby/video/7313200040439205162"
+        },
+        {
+          "ofset": 25.87,
+          "sure": 10,
+          "mute": true,
+          "link": "https://www.tiktok.com/@otisthehighlandcow/video/7722231137979862285"
+        },
+        {
+          "ofset": 35.87,
+          "sure": 8.87,
+          "mute": false,
+          "tonal": 0.006,
+          "surek": 0.523,
+          "ritim": 0.354,
+          "skor": 0.363,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@tiffkey13/video/6900711580720286981"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "Jet Ski Fail",
+      "title": "Ranking Most Epic Jet Ski Fails",
+      "video_id": "watch?v=O1_jY_Yg3W0",
+      "question": "Be honest, did #2 deserve the #1 spot or was #5 way worse? 🤔",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.629,
+          "ritim": 0.344,
+          "skor": 0.392,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@_urgirl4444/video/7395169490129915143"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.555,
+          "ritim": 0.653,
+          "skor": 0.444,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@focus_www/video/7634528261850008850"
+        },
+        {
+          "ofset": 19.97,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.564,
+          "ritim": 0.646,
+          "skor": 0.447,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@sophi.bufrem/video/7611701055356816647"
+        },
+        {
+          "ofset": 29.97,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.634,
+          "ritim": 0.4,
+          "skor": 0.422,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@somtolove/video/7710314180619832590"
+        },
+        {
+          "ofset": 39.93,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.616,
+          "ritim": 0.352,
+          "skor": 0.392,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@srqpapi/video/7674830714629672223"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "Goat Screaming",
+      "title": "Ranking Most Unreal Goat Moments",
+      "video_id": "watch?v=-RA--JBv1KY",
+      "question": "Did #5 deserve the top spot or was #2's attitude better?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 6.46,
+          "mute": false,
+          "tonal": 0.015,
+          "surek": 0.573,
+          "ritim": 0.128,
+          "skor": 0.27,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@rarenecessity/video/7525520821159234829"
+        },
+        {
+          "ofset": 6.46,
+          "sure": 9.84,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.555,
+          "ritim": 0.215,
+          "skor": 0.302,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@judyonthefarm/video/7218571274170256682"
+        },
+        {
+          "ofset": 16.3,
+          "sure": 9.98,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.581,
+          "ritim": 0.126,
+          "skor": 0.267,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@brooke_jordannnn/video/7194256508316568874"
+        },
+        {
+          "ofset": 26.28,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.03,
+          "surek": 0.547,
+          "ritim": 0.355,
+          "skor": 0.381,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@ladbible/video/7465003431816662304"
+        },
+        {
+          "ofset": 36.28,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.007,
+          "surek": 0.52,
+          "ritim": 0.116,
+          "skor": 0.243,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@gracehastoomanygoats/video/6917662727297158405"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "Cake Fail",
+      "title": "Ranking Craziest Cake Fails",
+      "video_id": "watch?v=c5uAHJwFXyc",
+      "question": "Which fail was the biggest disaster, #1 or #3?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.566,
+          "ritim": 0.158,
+          "skor": 0.277,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@bri_d_93/video/7722268332279287054"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 6.17,
+          "mute": false,
+          "tonal": 0.242,
+          "surek": 0.853,
+          "ritim": 0.243,
+          "skor": 0.517,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@a.blended.kitchen/video/7677147186194435336"
+        },
+        {
+          "ofset": 16.17,
+          "sure": 9.97,
+          "mute": true,
+          "link": "https://www.tiktok.com/@ast.yeg/video/7488902791625182519"
+        },
+        {
+          "ofset": 26.13,
+          "sure": 5.7,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.511,
+          "ritim": 0.184,
+          "skor": 0.271,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@rankthatloll/video/7542260743773769016"
+        },
+        {
+          "ofset": 31.83,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.017,
+          "surek": 0.774,
+          "ritim": 0.545,
+          "skor": 0.528,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@margos.kouzina/video/7492436384427347246"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "slots": [
       "18:00",
       "19:00",
@@ -3885,6 +4103,6 @@
       "21:00"
     ]
   },
-  "hook_index": 17,
+  "hook_index": 21,
   "part_two_queue": []
 }
