@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Kubadabad Sarayı 3B</title>
+<meta name="claude:search" content="Beyşehir Gölü kıyısındaki Selçuklu sarayı Kubadabad'ın kazı planlarından kurulmuş üç boyutlu modeli. Ziyaretçi sahneyi döndürür, on bir bakış noktası arasında dolaşır, sabahtan geceye ışığı değiştirir. Göl, yansımalar, çinili odalar. Three.js mimari model, sanal gezi, 3D palace viewer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@400;500&family=Archivo+Narrow:wght@500;600&display=swap">
+<style>
+:root{--kobalt:#1b2a6b;--firuze:#147a86;--sir:#f1f2ec;--koyu:#12131c}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--koyu);color:var(--sir);font:16px/1.45 Besley,Georgia,serif}
+body{display:flex;flex-direction:column}canvas{flex:1 1 0;min-height:0;width:100%;display:block;touch-action:none;outline-offset:-3px}
+header{position:fixed;left:0;top:0;padding:18px 22px;pointer-events:none;max-width:460px}
+h1{font-weight:400;font-size:clamp(26px,4vw,40px);line-height:1.05;margin:0}
+header,#not{text-shadow:0 1px 14px #0009,0 0 3px #0008}
+.alt{position:relative;flex:none;background:var(--kobalt)}
+#not{position:absolute;left:22px;right:22px;bottom:100%;margin:0;padding-bottom:14px;max-width:560px;pointer-events:none}.alt::before{content:'';position:absolute;left:0;right:0;bottom:100%;height:150px;background:linear-gradient(#0000,#0a0d1a99);pointer-events:none}
+.sira{display:flex}
+#yer{flex:1;display:flex;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#6b79bd transparent}
+button{font:600 16px 'Archivo Narrow',Arial,sans-serif;color:var(--sir);background:none;border:0;min-height:52px;padding:0 16px;cursor:pointer;white-space:nowrap;flex:none}
+button:hover{background:#ffffff1f}
+button[aria-pressed=true]{background:var(--sir);color:var(--koyu)}
+button:focus-visible{outline:3px solid #7fd6dc;outline-offset:-3px}
+#vakit{display:flex;background:var(--firuze)}
+#yuk{position:fixed;inset:0;display:grid;place-content:center;gap:16px;background:var(--kobalt);padding:24px;text-align:center;transition:opacity .6s}
+#yuk p{margin:0;font-size:clamp(20px,4vw,30px)}
+#cubuk{height:6px;width:min(420px,80vw);background:#ffffff26}#cubuk i{display:block;height:100%;width:0;background:#4fc0c8}
+#yuk small{font:500 16px 'Archivo Narrow',Arial,sans-serif}
+@media(max-width:760px){.sira{flex-direction:column-reverse}#vakit button{flex:1 1 0;padding:0 6px;min-height:46px}#not{font-size:15px}header{padding:14px 16px}#not{left:16px;right:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<canvas id="c" tabindex="0" aria-label="Kubadabad Sarayı üç boyutlu model. Sürükleyerek döndürün, tekerlek ya da iki parmakla yaklaşın."></canvas>
+<header><h1>Kubadabad Sarayı</h1></header>
+<div class="alt"><p id="not" aria-live="polite"></p><div class="sira"><nav id="yer" aria-label="Bakış noktaları"></nav><div id="vakit" role="group" aria-label="Günün vakti"></div></div>
+<div id="yuk"><p>Saray yükleniyor</p><div id="cubuk"><i></i></div><small id="mb">0 MB</small></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {Water} from 'three/addons/objects/Water.js';
+const $=i=>document.getElementById(i),V3=(a)=>new T.Vector3(...a);
+const hafif=matchMedia('(pointer:coarse)').matches,sakin=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const r=new T.WebGLRenderer({canvas:$('c'),antialias:true,powerPreference:'high-performance'});
+r.setPixelRatio(Math.min(devicePixelRatio,hafif?1.5:2));r.toneMapping=T.AgXToneMapping;r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.shadowMap.autoUpdate=false;
+const s=new T.Scene(),cam=new T.PerspectiveCamera(50,1,.08,30000),k=new OrbitControls(cam,r.domElement);
+k.enableDamping=!sakin;k.maxPolarAngle=1.62;
+
+// gök kubbe: ufuk/tepe rengi + güneş halesi
+const gok=new T.Mesh(new T.SphereGeometry(20000,48,24),new T.ShaderMaterial({side:T.BackSide,depthWrite:false,
+ uniforms:{tepe:{value:new T.Color()},ufuk:{value:new T.Color()},gun:{value:new T.Color()},yon:{value:new T.Vector3()},yildiz:{value:0}},
+ vertexShader:'varying vec3 d;void main(){d=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+ fragmentShader:`varying vec3 d;uniform vec3 tepe,ufuk,gun,yon;uniform float yildiz;
+ float h(vec3 p){return fract(sin(dot(p,vec3(12.9,78.2,37.7)))*43758.5);}
+ void main(){vec3 n=normalize(d);float a=max(n.y,0.),m=max(dot(n,yon),0.);
+ vec3 c=mix(ufuk,tepe,pow(a,.42));c+=gun*(pow(m,900.)*9.+pow(m,28.)*.28+pow(m,5.)*.16*(1.-a));
+ if(yildiz>0.){vec3 g=floor(n*520.);c+=step(0.9975,h(g))*yildiz*smoothstep(.02,.3,a);}
+ gl_FragColor=vec4(c,1.);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}`}));
+s.add(gok);
+const gs=new T.Scene(),gk=gok.clone();gs.add(gk);const pm=new T.PMREMGenerator(r);let ort;
+const G=new T.DirectionalLight(0xffffff,3);G.castShadow=true;G.shadow.mapSize.set(hafif?2048:4096,hafif?2048:4096);G.shadow.bias=-.0004;G.shadow.normalBias=.06;s.add(G,G.target);
+const kandil=new T.PointLight(0xffe2c0,0,26,1.6);s.add(kandil);
+
+// göl: dalga normalleri kodla üretilir
+function dalga(n=256){const q=new Float32Array(n*n);for(let o=0;o<26;o++){const a=(o*2.4)%6.283,f=1+Math.floor(o/2.2),x=Math.round(Math.cos(a)*f),y=Math.round(Math.sin(a)*f),p=o*1.7;for(let j=0;j<n;j++)for(let i=0;i<n;i++)q[j*n+i]+=Math.sin((x*i+y*j)/n*6.2832+p)/(1+f*.8)}
+ const d=new Uint8Array(n*n*4);for(let j=0;j<n;j++)for(let i=0;i<n;i++){const X=q[j*n+(i+1)%n]-q[j*n+i],Y=q[((j+1)%n)*n+i]-q[j*n+i],u=j*n+i;d[u*4]=128+X*430;d[u*4+1]=128+Y*430;d[u*4+2]=255;d[u*4+3]=255}
+ const t=new T.DataTexture(d,n,n);t.wrapS=t.wrapT=T.RepeatWrapping;t.magFilter=T.LinearFilter;t.minFilter=T.LinearMipmapLinearFilter;t.generateMipmaps=true;t.needsUpdate=true;return t}
+let su;function gol(kaynak){ // modelin göl yüzeyi yansımalı suya çevrilir
+ const p=kaynak.geometry.attributes.position,q=new Float32Array(p.count*3),v=new T.Vector3();kaynak.updateWorldMatrix(true,false);
+ for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i).applyMatrix4(kaynak.matrixWorld);q.set([v.x,-v.z,0],i*3)}
+ const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(q,3));g.setIndex(kaynak.geometry.index);
+ su=new Water(g,{textureWidth:hafif?384:1024,textureHeight:hafif?384:1024,waterNormals:dalga(),sunDirection:new T.Vector3(),sunColor:0xffffff,waterColor:0x0a3a40,distortionScale:1.3});
+ su.material.side=T.DoubleSide;su.material.fragmentShader=su.material.fragmentShader.replace('float rf0 = 0.3;','float rf0 = 0.05;').replace('vec3( 0.1 ) + reflectionSample','reflectionSample');
+ su.rotation.x=-Math.PI/2;su.material.uniforms.size.value=2.2;s.add(su)}
+const VAKIT={sabah:{ad:'Sabah',az:28,yk:12,g:'#ffd0a0',i:3.4,tepe:'#5f8fc4',ufuk:'#f3d2b8',o:.75,su:'#1b5a63',poz:1.25},
+ ogle:{ad:'Öğle',az:150,yk:50,g:'#fff1dc',i:5.2,tepe:'#2f6fb8',ufuk:'#c3dbe8',o:.8,su:'#0a5f70',poz:1.4},
+ aksam:{ad:'Akşam',az:182,yk:11,g:'#ff9a55',i:3.8,tepe:'#4a5b98',ufuk:'#f0a47c',o:.7,su:'#1c3550',poz:1.05},
+ gece:{ad:'Gece',az:150,yk:38,g:'#8fb0ff',i:.55,tepe:'#050a1c',ufuk:'#16264a',o:.5,su:'#04101c',poz:1.5}};
+let yer,vakit='aksam',Y=[],goz=null,kirli=true;
+function isik(){const v=VAKIT[vakit],a=v.az*Math.PI/180,e=v.yk*Math.PI/180,d=new T.Vector3(Math.cos(a)*Math.cos(e),Math.sin(e),-Math.sin(a)*Math.cos(e));
+ const u=gok.material.uniforms;u.tepe.value.set(v.tepe);u.ufuk.value.set(v.ufuk);u.gun.value.set(v.g).multiplyScalar(vakit=='gece'?.12:1);u.yon.value.copy(d);u.yildiz.value=vakit=='gece'?.7:0;
+ ort?.dispose();ort=pm.fromScene(gs,0,.1,30000);s.environment=ort.texture;
+ G.color.set(v.g);G.intensity=v.i;const m=V3(yer.gt||yer.t),R=yer.ic?34:yer.id=='golet'?150:120;G.target.position.copy(m);G.position.copy(m).addScaledVector(d,400);Object.assign(G.shadow.camera,{left:-R,right:R,top:R,bottom:-R,near:50,far:900});G.shadow.camera.updateProjectionMatrix();
+ const kapali=yer.ic&&!['avlu','teras'].includes(yer.id);s.environmentIntensity=v.o*(kapali?.26:1);r.toneMappingExposure=v.poz*(kapali&&vakit!='gece'?1.1:1);
+ kandil.intensity=kapali?(vakit=='gece'?30:20):0;kandil.color.set(vakit=='gece'?0xffd0a0:0xffeedd);const p=V3(yer.p),t=V3(yer.t);kandil.position.copy(p).lerp(t,.38);kandil.position.y=yer.p[1]+1.5;
+ su.material.uniforms.sunDirection.value.copy(d);su.material.uniforms.sunColor.value.set(v.g).multiplyScalar(vakit=='gece'?.25:.8);su.material.uniforms.waterColor.value.set(v.su);
+ r.shadowMap.needsUpdate=true;kirli=true;
+ for(const b of $('vakit').children)b.setAttribute('aria-pressed',b.dataset.v==vakit)}
+function git(id,aniden){const y=Y.find(q=>q.id==id)||Y[0],eski=yer;yer=y;$('not').textContent=y.not_;
+ for(const b of $('yer').children){const o=b.dataset.y==y.id;b.setAttribute('aria-pressed',o);if(o)b.parentNode.scrollLeft=b.offsetLeft-(b.parentNode.clientWidth-b.offsetWidth)/2}
+ const p=V3(y.p),t=V3(y.t);if(y.ic)t.sub(p).normalize().multiplyScalar(.05).add(p);
+ k.enablePan=!y.ic;k.enableZoom=!y.ic;k.rotateSpeed=y.ic?-.38:.6;k.minDistance=y.ic?0:12;k.maxDistance=y.ic?1:700;k.maxPolarAngle=y.ic?2.6:1.555;
+ const bit=()=>{cam.fov=dik(y.ic?64:46);cam.position.copy(p);k.target.copy(t);cam.updateProjectionMatrix();k.update();isik();goz=null};
+ if(aniden||sakin||y.ic||eski?.ic){bit();return}
+ goz={a:cam.position.clone(),b:p,c:k.target.clone(),d:t,z:performance.now(),bit}}
+const dik=f=>innerWidth<innerHeight?Math.min(84,f*1.45):f;
+function boy(){const w=innerWidth,h=Math.max(80,innerHeight-document.querySelector('.alt').offsetHeight);$('c').style.flex='none';$('c').style.height=h+'px';r.setSize(w,h,false);cam.aspect=w/h;if(yer)cam.fov=dik(yer.ic?64:46);cam.updateProjectionMatrix();kirli=true}
+addEventListener('resize',boy);k.addEventListener('change',()=>kirli=true);
+r.domElement.addEventListener('wheel',e=>{if(!yer?.ic)return;e.preventDefault();cam.fov=T.MathUtils.clamp(cam.fov+e.deltaY*.03,28,86);cam.updateProjectionMatrix();kirli=true},{passive:false});
+r.domElement.addEventListener('keydown',e=>{const d={ArrowLeft:[1,0],ArrowRight:[-1,0],ArrowUp:[0,1],ArrowDown:[0,-1]}[e.key];if(!d)return;e.preventDefault();const o=cam.position.clone().sub(k.target),f=new T.Spherical().setFromVector3(o),i=yer.ic?1:-1;f.theta+=d[0]*.08*i;f.phi=T.MathUtils.clamp(f.phi+d[1]*.05*i,.15,k.maxPolarAngle);if(yer.ic){k.target.copy(cam.position).sub(o.setFromSpherical(f))}else cam.position.copy(k.target).add(o.setFromSpherical(f));k.update()});
+let son=0;function ciz(z){requestAnimationFrame(ciz);if(document.hidden)return;
+ if(goz){let u=Math.min(1,(z-goz.z)/1700);const e=u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;cam.position.lerpVectors(goz.a,goz.b,e);k.target.lerpVectors(goz.c,goz.d,e);if(u>=1)goz.bit();kirli=true}
+ k.update();if(!sakin&&z-son>(hafif?33:15)){su.material.uniforms.time.value+=Math.min(.05,(z-son)/1000)*.45;kirli=true}
+ if(kirli){son=z;kirli=false;r.render(s,cam)}}
+const hata=m=>{$('yuk').querySelector('p').textContent=m;$('cubuk').remove();$('mb').remove()};
+try{
+ Y=await(await fetch('yerler.json')).json();
+ for(const y of Y){const b=document.createElement('button');b.textContent=y.ad;b.dataset.y=y.id;b.onclick=()=>{history.replaceState(null,'','#'+y.id);git(y.id)};$('yer').append(b)}
+ for(const[v,o]of Object.entries(VAKIT)){const b=document.createElement('button');b.textContent=o.ad;b.dataset.v=v;b.onclick=()=>{vakit=v;isik()};$('vakit').append(b)}
+ const g=await new GLTFLoader().loadAsync('kubadabad.glb',e=>{$('mb').textContent=(e.loaded/1e6).toFixed(1).replace('.',',')+' MB';$('cubuk').firstChild.style.width=Math.min(100,e.loaded/(e.total||17.5e6)*100)+'%'});
+ const at=[],an=r.capabilities.getMaxAnisotropy();
+ g.scene.traverse(o=>{if(o.isLight)at.push(o);if(!o.isMesh)return;const m=o.material;if(m.name.startsWith('su_glb')){if(!su)gol(o);at.push(o);return}
+  const uzak=o.geometry.boundingSphere||(o.geometry.computeBoundingSphere(),o.geometry.boundingSphere);o.castShadow=uzak.radius*o.getWorldScale(new T.Vector3()).x<2500&&!m.transparent;o.receiveShadow=true;
+  for(const t of[m.map,m.normalMap,m.roughnessMap])if(t)t.anisotropy=Math.min(8,an)});
+ at.forEach(o=>o.removeFromParent());s.add(g.scene);
+ boy();git(location.hash.slice(1)||'gol',true);addEventListener('hashchange',()=>git(location.hash.slice(1)));
+ r.compile(s,cam);requestAnimationFrame(ciz);requestAnimationFrame(()=>{$('yuk').style.opacity=0;setTimeout(()=>$('yuk').remove(),700)});
+ window.sahne={git:(i)=>git(i,true),vakit:v=>{vakit=v;isik()},r};
+}catch(e){console.error(e);hata('Model açılamadı. Sayfayı yenileyin; sürerse tarayıcınız WebGL desteklemiyor olabilir.')}
+</script></body></html>

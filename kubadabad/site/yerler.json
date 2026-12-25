@@ -1,0 +1,178 @@
+[
+ {
+  "id": "gol",
+  "ad": "Gölden bakış",
+  "not_": "Solda kayıkhanenin kemeri, surun arkasında Küçük Saray, sağda terasın üstünde Büyük Saray.",
+  "p": [
+   -50.0,
+   9.0,
+   222.0
+  ],
+  "t": [
+   -38.0,
+   10.0,
+   112.0
+  ],
+  "ic": 0
+ },
+ {
+  "id": "hava",
+  "ad": "Kuşbakışı",
+  "not_": "İçkalenin tamamı. Sekili yol iki sarayı ve kayıkhaneyi birbirine bağlar.",
+  "p": [
+   -46.0,
+   78.0,
+   262.0
+  ],
+  "t": [
+   -40.0,
+   4.0,
+   80.0
+  ],
+  "ic": 0
+ },
+ {
+  "id": "avlu",
+  "ad": "Avlu",
+  "not_": "Taş döşeli avlu, güney kenarında hücreler, karşıda taçkapı. Dış duvarlar samanlı sıvayla kaplıydı.",
+  "p": [
+   9.0,
+   9.3,
+   22.0
+  ],
+  "t": [
+   21.0,
+   10.2,
+   10.0
+  ],
+  "ic": 1
+ },
+ {
+  "id": "taht",
+  "ad": "Taht eyvanı",
+  "not_": "Bir basamak yüksekteki eyvan perdahlı çinilerle kaplıydı. Tahttan iz kalmadığı için yeri boş.",
+  "p": [
+   30.5,
+   9.3,
+   12.1
+  ],
+  "t": [
+   44.0,
+   9.7,
+   11.8
+  ],
+  "ic": 1
+ },
+ {
+  "id": "harem",
+  "ad": "Harem",
+  "not_": "Kendi holü ve göle bakan eyvanı olan ayrı bir bölüm.",
+  "p": [
+   39.4,
+   9.3,
+   18.6
+  ],
+  "t": [
+   39.4,
+   9.6,
+   31.0
+  ],
+  "ic": 1
+ },
+ {
+  "id": "hamam",
+  "ad": "Hamam",
+  "not_": "Duvarları tuğla, sıcaklıkta üç kurna. Kubbeler tahmindir.",
+  "p": [
+   12.4,
+   9.3,
+   37.9
+  ],
+  "t": [
+   15.4,
+   9.2,
+   34.6
+  ],
+  "ic": 1
+ },
+ {
+  "id": "teras",
+  "ad": "Teras",
+  "not_": "Gölü doldurarak kazanılan yaklaşık 50 × 55 metrelik düzlük.",
+  "p": [
+   56.0,
+   9.3,
+   20.0
+  ],
+  "t": [
+   66.0,
+   9.4,
+   34.0
+  ],
+  "ic": 1
+ },
+ {
+  "id": "kapi",
+  "ad": "Küçük Saray kapısı",
+  "not_": "İki yanı taş sekili eyvan biçimli kapı. Düzgün kesme taş kaplama bugün dökülmüş durumda.",
+  "p": [
+   -72.61,
+   8.4,
+   130.26
+  ],
+  "t": [
+   -53.57,
+   9.7,
+   126.23
+  ],
+  "ic": 0
+ },
+ {
+  "id": "kucuk",
+  "ad": "Küçük Saray",
+  "not_": "Tonoz yükseklikleri 1965–67 kazı ölçümlerinden. Kesme taşın üstünde tuğla kuşak dolanır.",
+  "p": [
+   -47.23,
+   8.45,
+   126.65
+  ],
+  "t": [
+   -41.71,
+   8.7,
+   139.3
+  ],
+  "ic": 1
+ },
+ {
+  "id": "kayik",
+  "ad": "Kayıkhane",
+  "not_": "Sultanın kayıkları suyun içine giren iki tonozlu göze çekiliyordu.",
+  "p": [
+   -88.56,
+   2.2,
+   148.39
+  ],
+  "t": [
+   -73.02,
+   1.7,
+   162.13
+  ],
+  "ic": 1
+ },
+ {
+  "id": "golet",
+  "ad": "Gürlevi göleti",
+  "not_": "Duvarla çevrili gölet ve göle 163 metre uzanan duvar. Yerleri 1965 arazi haritasından.",
+  "p": [
+   -205.0,
+   38.0,
+   262.0
+  ],
+  "t": [
+   -268.0,
+   0.0,
+   185.0
+  ],
+  "ic": 0
+ }
+]
