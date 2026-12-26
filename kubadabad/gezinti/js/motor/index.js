@@ -110,11 +110,11 @@ export async function baslat({tuval,olay=new EventTarget(),kok='./',baslangic={p
 	const G=girdiKur(tuval,{bak:(x,y,h)=>{dX+=x*h;dY+=y*h;},tus:()=>{},sec:(cx,cy)=>{if(!bilgi||!bilgiAcik)return;const b=tuval.getBoundingClientRect(),s=bilgi.sec(kam,(cx-b.left)/b.width*2-1,1-(cy-b.top)/b.height*2,b.width,b.height);if(s)yay('bilgi',{k:s.k});}});
 	const kararma=async h=>{karH=h;const t=performance.now();while(Math.abs(kar-karH)>.02&&performance.now()-t<500)await bekle(16);kar=karH=h;};
 	const frus=new T.Frustum(),fm=new T.Matrix4(),oncekiP=new T.Vector3();
-	let golZ=-1e9;const gd=new T.Vector3();
+	let ilkCiz=false;let golZ=-1e9;const gd=new T.Vector3();
 	function golAra(simdi){for(let i=0;i<4;i++){gd.set(Math.random()*2-1,0,.5).unproject(kam).sub(kam.position);gd.y=0;gd.normalize();gd.y=-(.004+Math.random()**2*.35);gd.normalize();const uz=kam.position.y/-gd.y;if(uz<4)continue;const h=carp.isin(kam.position,gd,Math.min(uz,3000));if(!h||h.distance>uz-.3){golZ=simdi;return;}}}
 	function golGorunur(simdi){if(!gol||!disG.visible)return false;golAra(simdi);if(simdi-golZ>1800)return false;fm.multiplyMatrices(kam.projectionMatrix,kam.matrixWorldInverse);frus.setFromProjectionMatrix(fm);gol.geometry.boundingSphere??gol.geometry.computeBoundingSphere();return frus.intersectsObject(gol);}
 	function dongu(simdi){
-		requestAnimationFrame(dongu);if(kayip||dur){son=simdi;return;}if(boyIs)boyutla();
+		requestAnimationFrame(dongu);if(kayip||dur||!ilkCiz){son=simdi;return;}// yukleme perdesi acikken bosuna cizmeif(boyIs)boyutla();
 		const ham=Math.max(0,(simdi-son)/1000),dt=Math.min(.1,Math.max(1e-3,ham));son=simdi;const b=G.basili;
 		if(hazir){let gx=joy[0]+(b.has('r')?1:0)-(b.has('l')?1:0),gy=joy[1]+(b.has('i')?1:0)-(b.has('g')?1:0);kisi.gx=T.MathUtils.clamp(gx,-1,1);kisi.gy=T.MathUtils.clamp(gy,-1,1);kisi.kos=jkos||b.has('k');dX+=((b.has('dr')?1:0)-(b.has('dl')?1:0))*dt*520;
 			const y=1-Math.exp(-dt*26),ax=dX*y,ay=dY*y;dX-=ax;dY-=ay;const du=kam.fov/65*.0032;kisi.yaw-=ax*du;kisi.pitch=T.MathUtils.clamp(kisi.pitch-ay*du,-1.35,1.35);kisi.guncelle(Math.min(.25,Math.max(1e-3,ham)));}
@@ -169,7 +169,7 @@ export async function baslat({tuval,olay=new EventTarget(),kok='./',baslangic={p
 	(async()=>{
 		const ilk=gerekli(baslangic.p);if(!ilk.length)ilk.push([...S.dosyalar].sort((a,b)=>uzak(a,kisi.p)-uzak(b,kisi.p))[0]);let bt=0;const dp=disYukle();
 		yay('yukleme',{oran:.2,metin:'Taşlar ve çiniler geliyor'});await Promise.all([...ilk.map(d=>dosyaYukle(d,true).then(()=>yay('yukleme',{oran:.2+.6*(++bt/ilk.length),metin:'Işık içeri giriyor'}))),Promise.race([dp,bekle(15000)])]);
-		await bekle(60);const o=gorus.bul(kam.position,0);if(o){P.iste(o,true);const t=performance.now();while(!o.probHazir&&performance.now()-t<5000)await bekle(30);}
+		ilkCiz=true;await bekle(60);const o=gorus.bul(kam.position,0);if(o){P.iste(o,true);const t=performance.now();while(!o.probHazir&&performance.now()-t<5000)await bekle(30);}
 		yay('yukleme',{oran:1,metin:'Hazır'});hazir=true;yay('hazir',{});await gerisi();P.gecersiz();
 	})();
 	return motor;

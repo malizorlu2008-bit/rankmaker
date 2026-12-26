@@ -147,7 +147,13 @@ void main(){
 	#ifdef TEKRARSIZ
 	if(uKal>.5){vec2 u2=mat2(.8,.6,-.6,.8)*uv*.73+.41;alb=mix(alb,uRenk*textureGrad(uD,u2,s0,s1).rgb,smoothstep(.36,.64,mk));}
 	#endif
+	
+	#ifdef PROB
+	float ton=(mk-.5)*(yatay?.30:.16)+(bk-.5)*(yatay?.18:.12)+(ince-.5)*.10;alb*=1.+sz*ton;alb*=mix(vec3(1.),vec3(1.02,.998,.965),sz*smoothstep(.45,.8,mk)*.5);
+	#else
 	float ton=(mk-.5)*.34+(bk-.5)*.20+(ince-.5)*.10;alb*=1.+sz*ton;alb*=mix(vec3(1.),vec3(1.05,.995,.90),sz*smoothstep(.45,.8,mk)*.5);
+	#endif
+	
 	ruh=clamp(ruh+(bk-.5)*.16*sz,.05,1.);
 	#ifdef DIS
 	{float v=yatay?bk:texture2D(uGur,vec2(w.x*.36,w.y*.065)).b;alb*=1.+uMak*((mk-.5)*.42+(v-.5)*.40);alb*=mix(vec3(1.),vec3(1.06,1.,.90),uMak*smoothstep(.45,.75,bk));}
