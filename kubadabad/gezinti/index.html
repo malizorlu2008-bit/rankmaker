@@ -6,19 +6,17 @@
 <meta name="claude:search" content="Kubadabad Sarayı içinde yürünebilen üç boyutlu gezinti. 13. yüzyıl Selçuklu sarayının salonları, haremi, hamamı, Küçük Sarayı ve kayıkhanesi kazı yayınlarına göre kuruldu. Bilgi kartları neyin kazıda bulunduğunu, neyin tahmin olduğunu kaynak sayfasıyla gösterir.">
 <meta name="description" content="Beyşehir Gölü kıyısındaki Kubadabad Sarayı’nda üç boyutlu gezinti.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0a7c83">
+<meta name="theme-color" content="#35aaa8">
 <link rel="icon" href="css/yildiz.svg" type="image/svg+xml">
-<link rel="preload" href="font/alegreya-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/rosario-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/arayuz.css">
 </head>
 <body>
-<canvas id="tuval" tabindex="0" inert aria-label="Sarayın içi. W A S D ya da ok tuşlarıyla yürüyün, M menüyü açar."></canvas>
+<canvas id="tuval" tabindex="0" inert aria-label="Sarayın içi. W A S D ya da ok tuşlarıyla yürüyün, M haritayı açar."></canvas>
 
 <div id="hud" hidden>
   <p id="oda" role="status" aria-live="polite"></p>
-  <button id="menuAc" type="button" aria-haspopup="dialog" aria-controls="menu" aria-label="Menü ve kat planı">
-    <svg viewBox="0 0 100 100" aria-hidden="true"><path class="y" d="M50 0 64.6 14.6H85.4V35.4L100 50 85.4 64.6V85.4H64.6L50 100 35.4 85.4H14.6V64.6L0 50 14.6 35.4V14.6H35.4Z"/><path class="c" d="M34 38H66M34 50H66M34 62H66"/></svg>
-  </button>
+  <button id="menuAc" type="button" aria-haspopup="dialog" aria-controls="menu">Harita</button>
   <div id="joy" aria-hidden="true">
     <svg viewBox="-50 -50 100 100"><path d="M0-48 14-34H34V-14L48 0 34 14V34H14L0 48-14 34H-34V14L-48 0-34-14V-34H-14Z"/></svg>
     <i id="topuz"></i>
@@ -44,19 +42,21 @@
 <section id="menu" class="yuzey" role="dialog" aria-modal="true" aria-label="Menü" hidden>
   <header>
     <div role="tablist" aria-label="Menü bölümleri" id="sekmeler">
-      <button type="button" role="tab" id="s-gez" aria-controls="p-gez" aria-selected="true">Kat planı</button>
+      <button type="button" role="tab" id="s-gez" aria-controls="p-gez" aria-selected="true">Harita</button>
+      <button type="button" role="tab" id="s-yer" aria-controls="p-yer" aria-selected="false" tabindex="-1">Yerler</button>
       <button type="button" role="tab" id="s-ayar" aria-controls="p-ayar" aria-selected="false" tabindex="-1">Ayarlar</button>
-      <button type="button" role="tab" id="s-kaynak" aria-controls="p-kaynak" aria-selected="false" tabindex="-1">Neye dayanıyor?</button>
+      <button type="button" role="tab" id="s-kaynak" aria-controls="p-kaynak" aria-selected="false" tabindex="-1">Kaynaklar</button>
     </div>
     <button type="button" class="kapat" id="menuKapat" aria-label="Menüyü kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 18 18M18 6 6 18"/></svg></button>
   </header>
 
-  <div class="kay" id="p-gez" role="tabpanel" aria-labelledby="s-gez" tabindex="0">
-    <div class="secim" id="planSec" role="radiogroup" aria-label="Gösterilen plan"></div>
-    <div id="planKutu"></div>
-    <div id="planAlt"><p id="planYazi" role="status"></p><button type="button" id="planGit" class="dugme" hidden>Buraya git</button></div>
-    <div id="yerler"></div>
+  <div id="p-gez" role="tabpanel" aria-labelledby="s-gez">
+    <div id="planKutu" tabindex="0" role="application" aria-label="Sarayın haritası. Bir yere dokununca oraya gidilir. Ok tuşları kaydırır, artı ve eksi yakınlaştırır. Aynı yerler Yerler bölümünde liste olarak da var."></div>
+    <div id="olcek"><button type="button" id="yakin" aria-label="Yakınlaştır">+</button><button type="button" id="uzak" aria-label="Uzaklaştır">−</button></div>
+    <p id="planYazi" role="status"></p>
+    <div class="secim" id="planSec" role="radiogroup" aria-label="Haritada göster"></div>
   </div>
+  <div class="kay" id="p-yer" role="tabpanel" aria-labelledby="s-yer" tabindex="0" hidden><div id="yerler"></div></div>
 
   <div class="kay" id="p-ayar" role="tabpanel" aria-labelledby="s-ayar" tabindex="0" hidden>
     <fieldset><legend>Günün saati</legend>
@@ -81,12 +81,13 @@
       <li>Yürümek için sol alttaki yıldızı sürükleyin. Kenara kadar iterseniz koşarsınız.</li>
       <li>Bakmak için ekranın geri kalanında parmağınızı kaydırın.</li>
       <li>Parlayan işaretlere dokunun, o parçanın bilgisi açılır.</li>
+      <li>Haritada bir yere dokunun, oraya gidersiniz.</li>
     </ul>
     <h3>Bilgisayarda</h3>
     <ul class="tarif" id="tarifBil">
       <li>W, A, S, D tuşlarıyla yürüyün. Ok tuşları da olur, sağ ve sol ok sizi döndürür. Koşmak için Shift’i basılı tutun.</li>
       <li>Bakmak için fareyle sürükleyin.</li>
-      <li>Parlayan işaretlere tıklayın. M menüyü açar, Esc kapatır.</li>
+      <li>Parlayan işaretlere tıklayın. M haritayı açar, haritada tıkladığınız yere gidersiniz.</li>
     </ul>
   </div>
 
@@ -96,17 +97,17 @@
     <h3>Kazıdan bilinenler</h3>
     <ul>
       <li>Büyük Saray’ın, Küçük Saray’ın alt katının, hamamın ve kayıkhanenin planı.</li>
-      <li>Taş ve tuğla zeminler, tuğla tonozlar, ahşap hatıllar, kiremit dam.</li>
+      <li>Taş ve tuğla zeminlerin çoğu, tuğla tonozların başlangıcı, ahşap hatıllar, dam kiremitlerinin kırıkları.</li>
       <li>Çinilerin teknikleri, renkleri, biçimleri ve hangi odalarda duvarda bulundukları.</li>
-      <li>Alçı dolabın yeri ve ölçüsü. Cam, seramik ve metal eşyanın biçimi.</li>
+      <li>Alçı dolabın yeri ve ölçüsü. Bulunan cam, seramik ve metal eşyanın biçimi.</li>
     </ul>
     <h3>Tahmin olanlar</h3>
     <ul>
       <li>Duvarların, tonozların ve kubbelerin tam yüksekliği.</li>
       <li>Küçük Saray’ın üst katındaki odalar, pencerelerin çoğu, balkonların biçimi.</li>
-      <li>Perdeler, halılar ve avizenin metal halkası. Bunlar aynı dönemin başka yerlerdeki örneklerine bakılarak yapıldı.</li>
-      <li>Eşyanın hangi odada durduğu. Buluntuların çoğu odasında değil, dolgu toprağında çıktı.</li>
-      <li>Bitkiler ve kayıklar.</li>
+      <li>Perdeler, halılar, şamdan ve avizenin metal halkası. Bunlar aynı dönemin başka yerlerdeki örneklerine bakılarak yapıldı.</li>
+      <li>Eşyanın hangi odada durduğu. Buluntuların çoğu odasında değil, dolgu toprağında çıktı. Yatağın yorganı bir saray çinisine göre yapıldı, döşeği ve yeri tahmin.</li>
+      <li>Terasın büyük bölümündeki toprak ve ot, öteki bitkiler ve kayıklar. Terasta taş döşeme yalnız iki kapının önünde bulundu.</li>
     </ul>
     <p>Çinilerdeki resimler fotoğraf değil. Özgün parçalara bakılarak bu gezinti için yeniden çizildi.</p>
     <h3>Kaynaklar</h3>
@@ -131,25 +132,27 @@
       <li><a href="https://ankara.ktb.gov.tr/TR-260403/etnografya-muzesi.html">Ankara Etnografya Müzesi</a></li>
     </ul>
     <h3>Yapımında kullanılanlar</h3>
-    <p>Üç boyutlu görüntü three.js ile çiziliyor (MIT lisansı). Yazı karakterleri Alegreya ve Alegreya Sans (SIL Open Font License). Taş, tuğla ve ahşap dokuları Poly Haven’dan (CC0).</p>
+    <p>Üç boyutlu görüntü three.js ile çiziliyor (MIT lisansı). Yazı karakterleri El Messiri ve Rosario (SIL Open Font License). Taş, tuğla ve ahşap dokuları Poly Haven’dan (CC0).</p>
     <p>Bu gezinti yayımlanmış kaynaklara dayanır, kazı ekibinin onayını taşımaz.</p>
   </div>
 </section>
 
 <main id="acilis">
   <div id="duvar"><canvas id="duvarTuval" aria-hidden="true"></canvas></div>
+  <h1>Kubadabad Sarayı</h1>
   <div id="acilisYazi">
-    <h1>Kubadabad Sarayı</h1>
-    <p class="giris">Alâeddin Keykubad’ın 13. yüzyılda Beyşehir Gölü kıyısında yaptırdığı saray. Duvarları kazı planına, çinileri ve eşyası buluntulara göre kuruldu. İçinde istediğiniz gibi yürüyebilirsiniz.</p>
-    <fieldset><legend>Günün saati</legend>
-      <div class="secim" id="acilisIsik">
-        <label><input type="radio" name="isik1" value="gunduz" checked><span>Gündüz</span></label>
-        <label><input type="radio" name="isik1" value="aksam"><span>Akşam</span></label>
-      </div>
-    </fieldset>
-    <button type="button" id="gir" class="dugme" aria-disabled="true">Saraya gir</button>
-    <div id="yukle" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Yükleme"><i></i></div>
-    <p id="yukleYazi" role="status">Yükleniyor</p>
+    <p class="giris">Alâeddin Keykubad’ın 13. yüzyılda Beyşehir Gölü kıyısında yaptırdığı saray. Duvarları kazı planına, çinileri ve eşyasının bir bölümü buluntulara göre kuruldu.</p>
+    <div id="acilisGir">
+      <fieldset><legend>Günün saati</legend>
+        <div class="secim" id="acilisIsik">
+          <label><input type="radio" name="isik1" value="gunduz" checked><span>Gündüz</span></label>
+          <label><input type="radio" name="isik1" value="aksam"><span>Akşam</span></label>
+        </div>
+      </fieldset>
+      <button type="button" id="gir" class="dugme" aria-disabled="true">Saraya gir</button>
+      <div id="yukle" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Yükleme"><i></i></div>
+      <p id="yukleYazi" role="status">Yükleniyor</p>
+    </div>
     <ul class="tarif" id="acilisTarif"></ul>
   </div>
 </main>

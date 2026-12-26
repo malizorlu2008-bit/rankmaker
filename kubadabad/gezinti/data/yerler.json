@@ -1,1 +1,315 @@
-{"yerler":[{"ad":"Ön avlu","p":[12.0,7.6,9.75],"yon":90.2,"grup":"Büyük Saray"},{"ad":"Avlu odası","p":[2.5,8.4,30.25],"yon":80,"grup":"Büyük Saray"},{"ad":"Giriş","p":[25.0,7.6,9.75],"yon":100,"grup":"Büyük Saray"},{"ad":"Taht salonu","p":[29.0,7.6,14.5],"yon":80.4,"grup":"Büyük Saray"},{"ad":"Taht eyvanı","p":[42.0,7.95,13.0],"yon":73.2,"grup":"Büyük Saray"},{"ad":"Divan","p":[44.75,7.71,5.25],"yon":90,"grup":"Büyük Saray"},{"ad":"Salona açılan yan oda","p":[31.75,7.6,2.25],"yon":120,"grup":"Büyük Saray"},{"ad":"Harem sofası","p":[40.25,7.6,23.75],"yon":200,"grup":"Büyük Saray"},{"ad":"Harem eyvanı","p":[39.5,7.6,26.0],"yon":180,"grup":"Büyük Saray"},{"ad":"Dolaplı oda","p":[46.5,7.6,18.25],"yon":280,"grup":"Büyük Saray"},{"ad":"Sekili oda","p":[34.25,7.71,26.25],"yon":200,"grup":"Büyük Saray"},{"ad":"Hamam","p":[15.5,7.85,37.25],"yon":300,"grup":"Büyük Saray"},{"ad":"Göl terası","p":[56.0,7.6,20.0],"yon":117.8,"grup":"Büyük Saray"},{"ad":"Kapı önü","p":[-62.25,6.32,129.25],"yon":65.8,"grup":"Küçük Saray"},{"ad":"Giriş","p":[-51.25,6.7,124.75],"yon":260,"grup":"Küçük Saray"},{"ad":"Salon","p":[-45.25,6.8,126.25],"yon":200,"grup":"Küçük Saray"},{"ad":"Taht eyvanı","p":[-44.0,6.8,132.75],"yon":320,"grup":"Küçük Saray"},{"ad":"Güney odası","p":[-49.25,6.8,136.5],"yon":325,"grup":"Küçük Saray"},{"ad":"Kuzey odası","p":[-40.0,6.8,127.75],"yon":120,"grup":"Küçük Saray"},{"ad":"Sofa","p":[-47.5,14.6,127.75],"yon":340,"grup":"Küçük Saray, üst kat"},{"ad":"Balkonlu oda","p":[-52.5,14.6,127.25],"yon":280,"grup":"Küçük Saray, üst kat"},{"ad":"Kuzey odası","p":[-38.0,14.6,129.5],"yon":60,"grup":"Küçük Saray, üst kat"},{"ad":"Loca","p":[-38.0,14.6,135.5],"yon":120,"grup":"Küçük Saray, üst kat"},{"ad":"Göl balkonu","p":[-40.5,14.58,141.75],"yon":155.1,"grup":"Küçük Saray, üst kat"},{"ad":"Kayıkhane","p":[-82.0,0.95,155.25],"yon":120,"grup":"Göl kıyısı"}],"odaadi":{"giris":"Giriş (Büyük Saray)","nobet":"Girişin solundaki oda (Büyük Saray)","cinili_oda":"Salona açılan yan oda (Büyük Saray)","yan_oda":"Divan (Büyük Saray)","kuzey1":"Tuvalet (Büyük Saray)","kuzey2":"Kuzey hücresi (Büyük Saray)","salon":"Taht salonu (Büyük Saray)","taht":"Taht eyvanı (Büyük Saray)","gecit":"Harem geçidi (Büyük Saray)","islak1":"Girişin sağındaki oda (Büyük Saray)","islak2":"Salonun yan odası (Büyük Saray)","harem1":"Haremde küçük oda (Büyük Saray)","harem2":"Haremde sekili oda (Büyük Saray)","sofa":"Harem sofası (Büyük Saray)","harem_eyvani":"Harem eyvanı (Büyük Saray)","R":"Dolaplı oda (Büyük Saray)","S":"Haremde uç oda (Büyük Saray)","avluD1":"Avlu odası (Büyük Saray)","avluD2":"Avlu odası (Büyük Saray)","halvet":"Hamamın sıcaklığı (Büyük Saray)","sicak":"Hamamın ılıklığı (Büyük Saray)","ilik":"Hamamın su deposu (Büyük Saray)","avlu":"Ön avlu (Büyük Saray)","teras":"Göl terası (Büyük Saray)","ks_giris":"Taçkapı (Küçük Saray)","ks_hol":"Giriş (Küçük Saray)","ks_oda1":"Köşe odası (Küçük Saray)","ks_orta":"Salon (Küçük Saray)","ks_oda2":"Güney odası (Küçük Saray)","ks_oda3":"Kuzey odası (Küçük Saray)","ks_loca_g":"Yan eyvan (Küçük Saray)","ks_loca_k":"Yan eyvan (Küçük Saray)","u_sofa":"Üst kat sofası (Küçük Saray)","u_oda1":"Üst katta balkonlu oda (Küçük Saray)","u_oda2":"Üst kat odası (Küçük Saray)","u_oda3":"Üst kat odası (Küçük Saray)","u_oda4":"Üst kat kuzey odası (Küçük Saray)","u_loca1":"Loca (Küçük Saray)","u_loca2":"Loca (Küçük Saray)","kayikhane":"Kayıkhane","dis":"Saray çevresi","hucre1":"Avlu odası (Büyük Saray)","hucre2":"Avlu odası (Büyük Saray)","hucre3":"Avlu odası (Büyük Saray)","hucre4":"Avlu odası (Büyük Saray)","hucre5":"Avlu odası (Büyük Saray)","hucre6":"Avlu odası (Büyük Saray)","hucre7":"Avlu odası (Büyük Saray)"}}
+{
+ "yerler": [
+  {
+   "ad": "Ön avlu",
+   "p": [
+    12.0,
+    7.6,
+    9.75
+   ],
+   "yon": 90.2,
+   "grup": "Büyük Saray"
+  },
+  {
+   "ad": "Avlu odası",
+   "p": [
+    2.5,
+    8.4,
+    30.25
+   ],
+   "yon": 80,
+   "grup": "Büyük Saray"
+  },
+  {
+   "ad": "Giriş",
+   "p": [
+    25.0,
+    7.6,
+    9.75
+   ],
+   "yon": 100,
+   "grup": "Büyük Saray"
+  },
+  {
+   "ad": "Taht salonu",
+   "p": [
+    29.0,
+    7.6,
+    14.5
+   ],
+   "yon": 80.4,
+   "grup": "Büyük Saray"
+  },
+  {
+   "ad": "Taht eyvanı",
+   "p": [
+    42.0,
+    7.95,
+    13.0
+   ],
+   "yon": 73.2,
+   "grup": "Büyük Saray"
+  },
+  {
+   "ad": "Divan",
+   "p": [
+    44.75,
+    7.71,
+    5.25
+   ],
+   "yon": 90,
+   "grup": "Büyük Saray"
+  },
+  {
+   "ad": "Salona açılan yan oda",
+   "p": [
+    31.75,
+    7.6,
+    2.25
+   ],
+   "yon": 120,
+   "grup": "Büyük Saray"
+  },
+  {
+   "ad": "Harem sofası",
+   "p": [
+    40.25,
+    7.6,
+    23.75
+   ],
+   "yon": 200,
+   "grup": "Büyük Saray"
+  },
+  {
+   "ad": "Harem eyvanı",
+   "p": [
+    39.5,
+    7.6,
+    26.0
+   ],
+   "yon": 180,
+   "grup": "Büyük Saray"
+  },
+  {
+   "ad": "Dolaplı oda",
+   "p": [
+    46.5,
+    7.6,
+    18.25
+   ],
+   "yon": 280,
+   "grup": "Büyük Saray"
+  },
+  {
+   "ad": "Olası yatak odası",
+   "p": [
+    44.8,
+    7.61,
+    25.3
+   ],
+   "yon": 145,
+   "grup": "Büyük Saray"
+  },
+  {
+   "ad": "Sekili oda",
+   "p": [
+    34.25,
+    7.71,
+    26.25
+   ],
+   "yon": 200,
+   "grup": "Büyük Saray"
+  },
+  {
+   "ad": "Hamam",
+   "p": [
+    15.5,
+    7.85,
+    37.25
+   ],
+   "yon": 300,
+   "grup": "Büyük Saray"
+  },
+  {
+   "ad": "Göl terası",
+   "p": [
+    56.0,
+    7.6,
+    20.0
+   ],
+   "yon": 117.8,
+   "grup": "Büyük Saray"
+  },
+  {
+   "ad": "Kapı önü",
+   "p": [
+    -62.25,
+    6.32,
+    129.25
+   ],
+   "yon": 65.8,
+   "grup": "Küçük Saray"
+  },
+  {
+   "ad": "Giriş",
+   "p": [
+    -51.25,
+    6.7,
+    124.75
+   ],
+   "yon": 260,
+   "grup": "Küçük Saray"
+  },
+  {
+   "ad": "Salon",
+   "p": [
+    -45.25,
+    6.8,
+    126.25
+   ],
+   "yon": 200,
+   "grup": "Küçük Saray"
+  },
+  {
+   "ad": "Taht eyvanı",
+   "p": [
+    -44.0,
+    6.8,
+    132.75
+   ],
+   "yon": 320,
+   "grup": "Küçük Saray"
+  },
+  {
+   "ad": "Güney odası",
+   "p": [
+    -49.25,
+    6.8,
+    136.5
+   ],
+   "yon": 325,
+   "grup": "Küçük Saray"
+  },
+  {
+   "ad": "Kuzey odası",
+   "p": [
+    -40.0,
+    6.8,
+    127.75
+   ],
+   "yon": 120,
+   "grup": "Küçük Saray"
+  },
+  {
+   "ad": "Sofa",
+   "p": [
+    -47.5,
+    14.6,
+    127.75
+   ],
+   "yon": 340,
+   "grup": "Küçük Saray, üst kat"
+  },
+  {
+   "ad": "Balkonlu oda",
+   "p": [
+    -52.5,
+    14.6,
+    127.25
+   ],
+   "yon": 280,
+   "grup": "Küçük Saray, üst kat"
+  },
+  {
+   "ad": "Kuzey odası",
+   "p": [
+    -38.0,
+    14.6,
+    129.5
+   ],
+   "yon": 60,
+   "grup": "Küçük Saray, üst kat"
+  },
+  {
+   "ad": "Loca",
+   "p": [
+    -38.0,
+    14.6,
+    135.5
+   ],
+   "yon": 120,
+   "grup": "Küçük Saray, üst kat"
+  },
+  {
+   "ad": "Göl balkonu",
+   "p": [
+    -40.5,
+    14.58,
+    141.75
+   ],
+   "yon": 155.1,
+   "grup": "Küçük Saray, üst kat"
+  },
+  {
+   "ad": "Kayıkhane",
+   "p": [
+    -82.0,
+    0.95,
+    155.25
+   ],
+   "yon": 120,
+   "grup": "Göl kıyısı"
+  }
+ ],
+ "odaadi": {
+  "giris": "Giriş (Büyük Saray)",
+  "nobet": "Girişin solundaki oda (Büyük Saray)",
+  "cinili_oda": "Salona açılan yan oda (Büyük Saray)",
+  "yan_oda": "Divan (Büyük Saray)",
+  "kuzey1": "Tuvalet (Büyük Saray)",
+  "kuzey2": "Kuzey hücresi (Büyük Saray)",
+  "salon": "Taht salonu (Büyük Saray)",
+  "taht": "Taht eyvanı (Büyük Saray)",
+  "gecit": "Harem geçidi (Büyük Saray)",
+  "islak1": "Girişin sağındaki oda (Büyük Saray)",
+  "islak2": "Salonun yan odası (Büyük Saray)",
+  "harem1": "Haremde küçük oda (Büyük Saray)",
+  "harem2": "Haremde sekili oda (Büyük Saray)",
+  "sofa": "Harem sofası (Büyük Saray)",
+  "harem_eyvani": "Harem eyvanı (Büyük Saray)",
+  "R": "Dolaplı oda (Büyük Saray)",
+  "S": "Olası yatak odası (Büyük Saray)",
+  "avluD1": "Avlu odası (Büyük Saray)",
+  "avluD2": "Avlu odası (Büyük Saray)",
+  "halvet": "Hamamın sıcaklığı (Büyük Saray)",
+  "sicak": "Hamamın ılıklığı (Büyük Saray)",
+  "ilik": "Hamamın su deposu (Büyük Saray)",
+  "avlu": "Ön avlu (Büyük Saray)",
+  "teras": "Göl terası (Büyük Saray)",
+  "ks_giris": "Taçkapı (Küçük Saray)",
+  "ks_hol": "Giriş (Küçük Saray)",
+  "ks_oda1": "Köşe odası (Küçük Saray)",
+  "ks_orta": "Salon (Küçük Saray)",
+  "ks_oda2": "Güney odası (Küçük Saray)",
+  "ks_oda3": "Kuzey odası (Küçük Saray)",
+  "ks_loca_g": "Yan eyvan (Küçük Saray)",
+  "ks_loca_k": "Yan eyvan (Küçük Saray)",
+  "u_sofa": "Üst kat sofası (Küçük Saray)",
+  "u_oda1": "Üst katta balkonlu oda (Küçük Saray)",
+  "u_oda2": "Üst kat odası (Küçük Saray)",
+  "u_oda3": "Üst kat odası (Küçük Saray)",
+  "u_oda4": "Üst kat kuzey odası (Küçük Saray)",
+  "u_loca1": "Loca (Küçük Saray)",
+  "u_loca2": "Loca (Küçük Saray)",
+  "kayikhane": "Kayıkhane",
+  "dis": "Saray çevresi",
+  "hucre1": "Avlu odası (Büyük Saray)",
+  "hucre2": "Avlu odası (Büyük Saray)",
+  "hucre3": "Avlu odası (Büyük Saray)",
+  "hucre4": "Avlu odası (Büyük Saray)",
+  "hucre5": "Avlu odası (Büyük Saray)",
+  "hucre6": "Avlu odası (Büyük Saray)",
+  "hucre7": "Avlu odası (Büyük Saray)",
+  "ks_taht": "Taht eyvanı (Küçük Saray)"
+ }
+}

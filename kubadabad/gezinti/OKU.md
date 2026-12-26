@@ -58,4 +58,4 @@ WebGL2 destekleyen güncel Chrome, Edge, Safari ya da Firefox. iPhone ve iPad’
 - Renkler: `css/arayuz.css` dosyasının başındaki `--` ile başlayan satırlar.
 
 ## Lisanslar
-three.js (MIT) ve three-mesh-bvh (MIT) lisansları `vendor/` içinde. Alegreya ve Alegreya Sans yazı karakterleri SIL Open Font License ile; lisans metinleri `font/` içinde, onları da yükleyin.
+three.js (MIT) ve three-mesh-bvh (MIT) lisansları `vendor/` içinde. El Messiri ve Rosario yazı karakterleri SIL Open Font License ile; lisans metinleri `font/` içinde, onları da yükleyin.

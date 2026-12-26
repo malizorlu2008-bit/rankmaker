@@ -8,7 +8,7 @@
   ],
   "baslik": "Taht",
   "duzey": "cini",
-  "metin": "Taht bulunmadı, ama sarayın kendi çinilerinde resmi var. Dört ayrı yıldız çinide arkalığı kıvrık dallı, oturma yeri yeşil kafesli, omuz hizasında kanat gibi yastıkları olan bir taht görülüyor. 2012’de bulunan parçalarda arkalığın iki yanında alemli ince sütunlar da seçiliyor. Buradaki taht bu çinilere bakılarak kuruldu. Ölçüsü ve ağaç işçiliği tahmin.",
+  "metin": "Taht bulunmadı, ama sarayın dört kırık yıldız çinisinde resmi var. İlkinde arkalık kıvrık dallı, oturma yeri yeşil kafesli; 2012’de çıkan üçünde arkalığın iki yanında alemli ince sütunlar görülüyor. Hepsinde omuz hizasında kanada benzer yastıklar var. Buradaki taht bu resimlere göre kuruldu; ölçüsü ve ağaç işçiliği tahmin.",
   "muze": "Tahtın kendisi yok. Selçuklu döneminden kalan başka bir ahşap taht Ankara Etnografya Müzesi’nde.",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 269-270; TDV İslâm Ansiklopedisi, “Taht”"
  },
@@ -21,7 +21,7 @@
   ],
   "baslik": "Koyu mavi sürahi",
   "duzey": "cini",
-  "metin": "2012’de bulunan taht resimli çinilerden birinde, tahtın hemen yanında gövdesi şişkin, kaidesi yüksek, boynu uzun, koyu mavi bir sürahi duruyor. Taht eyvanındaki sürahi o resimden alındı ve resimdeki gibi tahtın yanına kondu. Çini rengi gösteriyor, malzemeyi söylemiyor: cam mı, sırlı seramik mi olduğunu bilmiyoruz.",
+  "metin": "2012’de bulunan taht resimli çinilerden birinde, tahtın yanındaki boşlukta gövdesi şişkin, kaidesi yüksek, boynu uzun, koyu mavi bir sürahi var. Buradaki sürahinin biçimi o resimden alındı. Resimde sürahi bir yere basmıyor, yere konması bizim seçimimiz. Cam mı, sırlı seramik mi olduğu bilinmiyor.",
   "muze": "Bu sürahi bulunmadı, yalnız çinideki resmi biliniyor.",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 270"
  },
@@ -34,7 +34,7 @@
   ],
   "baslik": "Eyvan perdesi",
   "duzey": "donem",
-  "metin": "Saraydan kalan bir perde yok. Kazıda dokumaya ait tek iz, 2007’de çıkan küçük bir kumaş parçası. Selçuklu saray kumaşlarını ise başka yerlerdeki örneklerden tanıyoruz: birinde altın sırmayla dokunmuş, sırt sırta iki aslan ve Alâeddin Keykubad’ın adı var. Eyvanın ağzındaki perde bu kumaşlara bakılarak yapıldı. Burada perde asılı olduğu bir varsayım.",
+  "metin": "Saraydan kalan bir perde yok; kazıda bulunan tek kumaş, 2007’de çıkan küçük bir parça. Selçuklu saray kumaşlarını başka yerlerdeki örneklerden tanıyoruz. Birinde altın sırmayla dokunmuş, sırt sırta iki aslan var ve Alâeddin Keykubad’a ait olduğu kabul ediliyor. Perde bu kumaşlara bakılarak yapıldı, burada perde asılı olduğu tahmin.",
   "muze": "Aslanlı kumaş Lyon’da, çift başlı kartallı bir başkası Almanya’da.",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 422-423"
  },
@@ -47,7 +47,7 @@
   ],
   "baslik": "Yaldızlı cam tabak",
   "duzey": "kazi",
-  "metin": "Kubadabad’ın en tanınmış buluntularından biri. Çapı 30,5 santimetre olan cam tabak, mine ve altın yaldızla bezenmiş. Kenarındaki yazıda Sultan II. Gıyaseddin Keyhüsrev’in adı geçiyor; yani saray Alâeddin Keykubad’dan sonra, oğlunun zamanında da kullanılmış. Tabak 1960’lardaki kazılarda çıktı. Sehpanın üstüne konması bizim seçimimiz, hangi odada kullanıldığını bilmiyoruz.",
+  "metin": "Kubadabad’ın en tanınmış buluntularından biri: 30,5 santimetre çapında, mine ve altın yaldızla bezenmiş bir cam tabak. Kenarındaki yazıda Sultan II. Gıyaseddin Keyhüsrev’in adı geçiyor; bu da sarayın Alâeddin Keykubad’ın oğlu zamanında da kullanıldığını gösteriyor. Hangi odada kullanıldığı bilinmiyor, sehpanın üstüne konması bizim seçimimiz.",
   "muze": "Konya Karatay Müzesi",
   "kaynak": "Ö. Bakırer ve S. Redford, “The Kubadabad Plate”; Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 349"
  },
@@ -60,9 +60,9 @@
   ],
   "baslik": "Cam kadehler",
   "duzey": "kazi",
-  "metin": "Kazılarda pek çok kadeh parçası çıktı. Kimi silindir biçimli, kimi yukarı doğru genişliyor; bazılarının ağız kenarına ince, firuze renkli bir cam ipliği çekilmiş. Altı kadehte mine bezeme var. Tam boyu, Samsat’ta bulunan 15 santimetrelik benzerinden kestirdik. Çinilerde bağdaş kurmuş figürlerin elinde de hep böyle kadehler görülür.",
+  "metin": "Kazılarda çok sayıda kadeh parçası çıktı; kimi silindir biçimli, kimi yukarı doğru genişliyor. Bazılarının ağzında ince, firuze bir cam ipliği var, birkaçı da mineyle bezenmiş. Tam boyu, Samsat’ta bulunan 15 santimetrelik benzerinden kestirdik. Çinilerdeki bazı figürlerin elinde de aynı biçimde kadehler görülüyor.",
   "muze": "",
-  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 335-349"
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 335-338, 349"
  },
  {
   "k": "luster",
@@ -73,9 +73,9 @@
   ],
   "baslik": "Taht eyvanının lüster çinileri",
   "duzey": "kazi",
-  "metin": "Bu çiniler taht eyvanında duvarda, yerinde bulundu. Yıldızlar opak beyaz sır üstüne sarı kahverengi lüsterle, haçlar patlıcan moru üstüne sarı lüsterle boyanmış. Lüster, ikinci bir pişirimle sırın üstüne işlenen madeni parıltıdır; ışık değiştikçe rengi değişir. Kaplamanın yukarıda nerede bittiği hiçbir duvarda kalmadığı için buradaki yükseklik tahmindir. Resimleri bu gezinti için yeniden çizdik.",
+  "metin": "Taht eyvanında, duvar dibinde ve yükseltinin ön yüzünde lüster çiniler bulundu; birkaçı yerindeydi. Yıldızlar opak beyaz sır üstüne sarı kahverengi, haçlar patlıcan moru üstüne sarı lüsterle boyanmış. Lüster, ikinci bir pişirimle sıra işlenen madeni parıltıdır. Kaplamanın nerede bittiğini gösteren iz kalmadı, buradaki yükseklik tahmin.",
   "muze": "Konya Karatay Müzesi",
-  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 214-216, 241"
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 13, 215-216, 241"
  },
  {
   "k": "hali",
@@ -86,9 +86,9 @@
   ],
   "baslik": "Halılar",
   "duzey": "donem",
-  "metin": "Saraydan bir halı günümüze ulaşmadı. Zemine serdiğimiz halılar, 13. yüzyıldan kalan Konya halılarına dayanıyor. Bunların sekizi Konya Alâeddin Camii’nde, üçü Beyşehir Eşrefoğlu Camii’nde bulunmuştu. İri yazıyı andıran bordürler ve küçük, sık tekrar eden motifler o halıların özelliği. Hangi odada halı serili olduğunu gösteren bir iz yok, yerleri tahmin.",
+  "metin": "Saraydan bir halı günümüze ulaşmadı. Buradakiler, çoğu 13. yüzyıla tarihlenen Konya ve Beyşehir halılarına bakılarak yapıldı. Yazıyı andıran iri bordürler ve sık tekrar eden küçük motifler o halılardan geliyor. Hangi odada halı serili olduğunu gösteren bir iz yok, yerleri tahmin.",
   "muze": "Konya halıları İstanbul Türk ve İslam Eserleri Müzesi ile Konya Mevlâna Müzesi’nde.",
-  "kaynak": "Konya ve Beyşehir Selçuklu halıları"
+  "kaynak": "Konya Alâeddin Camii ve Beyşehir Eşrefoğlu Camii halıları. Kubad Abad kitabında halı buluntusu yok."
  },
  {
   "k": "avize",
@@ -99,7 +99,7 @@
   ],
   "baslik": "Halka avize",
   "duzey": "donem",
-  "metin": "Küçük, omuzlu ve kulpsuz cam kandiller yalnız Kubadabad’da biliniyor. Altı örneği çıktı; boyları 10 ile 13 santimetre arasında. Kulpları olmadığı için tek başına asılamazlar, dipleri dar olduğu için sehpada da duramazlar. Kitap, bunların ya metal bir avizeye ya da metal zarflara oturduğunu söylüyor. Kandiller buluntu, onları taşıyan metal halka ise tahmin.",
+  "metin": "Küçük, omuzlu ve kulpsuz cam kandiller şimdiye kadar yalnız Kubadabad’da saptandı. Altı örneği var; tamamlanan ikisi 10,3 ve 12,8 santimetre boyunda. Kulpları olmadığı için asılamıyor, dipleri dar olduğu için sehpada duramıyorlar; kitap bunların metal bir avizeye ya da zarfa oturduğunu söylüyor. Kandiller buluntuya dayanıyor, metal halka tahmin.",
   "muze": "Avize bulunmadı.",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 340-341"
  },
@@ -112,9 +112,9 @@
   ],
   "baslik": "Tuğla tonoz",
   "duzey": "kazi",
-  "metin": "Sarayın üst örtüsü tümüyle yıkılmış. Ama duvarların tepesinde tonozun başladığı yer okunuyor: oda örtüleri tuğladan, araları moloz taşla doldurulmuş. Dam da kiremit kaplı olmalı, çünkü kazıda çok sayıda kiremit kırığı çıktı. Taht salonunun üstü kapalı mıydı, yoksa bir iç avlu muydu, bu hâlâ kesin değil. Biz kapalı kurduk. Tonozun tam yüksekliği tahmin.",
+  "metin": "Sarayın üst örtüsü tümüyle yıkılmış, ama duvarlarda tonozun başladığı yerler tuğla kullanıldığını gösteriyor. Çok sayıda kiremit kırığı çıktığı için damın kiremitle kaplı olduğu düşünülüyor. Taht salonunun kapalı mı, üstü açık bir avlu mu olduğu kesin değil. Biz kapalı kurduk; tonozun yüksekliği tahmin.",
   "muze": "Duvarlar yerinde, Beyşehir Gölü kıyısındaki ören yerinde.",
-  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 143-145"
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 13, 143, 145"
  },
  {
   "k": "pano",
@@ -125,9 +125,9 @@
   ],
   "baslik": "Yıldız ve haç çiniler",
   "duzey": "kazi",
-  "metin": "Sarayın duvarları sekiz köşeli yıldızlarla, aralarını dolduran haç biçimli çinilerle kaplıydı. Yıldızlarda çift başlı kartal, tavus, balık, geyik, insan başlı kuş ve bağdaş kurmuş saraylılar var. Büyük Saray’daki kartalların göğsünde “es-sultan” yazıyor. Divan, taht eyvanı ve harem bölümünde çiniler yerinde bulundu. Bu salondaki sıralama, o odalara bakılarak yapıldı. Resimleri özgün çinilere bakarak yeniden çizdik.",
+  "metin": "Sarayın duvarlarında sekiz köşeli yıldızlar ve aralarını dolduran haç biçimli çiniler vardı. Yıldızlarda çift başlı kartal, tavus, balık, geyik, insan başlı kuş ve bağdaş kurmuş saraylılar görülüyor. Çiniler divanda ve taht eyvanında yerinde bulundu, bu salondaki sıralama onlara bakılarak yapıldı. Resimler özgün çinilere göre yeniden çizildi.",
   "muze": "Konya Karatay Müzesi",
-  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 214-216, 229-240"
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 13, 143, 214-216, 229-241"
  },
  {
   "k": "cini",
@@ -138,9 +138,9 @@
   ],
   "baslik": "Divan odasının çinileri",
   "duzey": "kazi",
-  "metin": "Kazıyı 1960’larda yürüten Katharina Otto-Dorn bu odaya “divan” adını verdi. Çinilerin bir bölümü duvarda, yerindeydi. Otto-Dorn kaplamayı alttan üç sıra sıraltı, bir sıra lüster ve en üstte madalyonlu kare çinilerle, 142 santimetre yüksekliğinde çizdi. Burada da o öneri uygulandı. Kaplamanın üst sınırı hiçbir duvarda sağlam kalmadığı için bu yükseklik bir öneri olarak kalıyor.",
+  "metin": "Kazıyı 1965’te yürüten Katharina Otto-Dorn bu odaya “divan” adını verdi; çinilerin bir bölümü duvarda, yerindeydi. Kaplama için önerisi şöyle: altta üç sıra sıraltı, üstünde bir sıra lüster, en üstte madalyonlu kareler, toplam 142 santimetre. Bu öneri bulunan çini miktarına ve tahmine dayanıyor. Kaplamanın üst sınırı hiçbir duvarda bulunmadı.",
   "muze": "Konya Karatay Müzesi",
-  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 143, 214-216"
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 13, 143, 215-216"
  },
  {
   "k": "lustabak",
@@ -151,7 +151,7 @@
   ],
   "baslik": "Lüster tabak",
   "duzey": "kazi",
-  "metin": "2012’de Büyük Saray’ın batısında bulundu. 31,6 santimetre çapında, halka kaideli, kenarı dışa dönük büyük bir tabak. Beyaz sırın üstüne lüsterle boyanmış; ortasında kıvrık dallı bir madalyon, çevresinde iki sıra bordür var. Lüster seramikler Kubadabad’da çoğunlukla küçük kırıklar halinde çıktı, biçimi baştan sona bilinen yalnız iki parça var. Bu onlardan biri. Divana konması bizim seçimimiz.",
+  "metin": "2012 kazısında bulundu. 31,6 santimetre çapında, halka kaideli, kenarı dışa çekik büyük bir tabak. Beyaz sırın üstü lüsterle, yer yer maviyle boyanmış; ortasında kıvrık dallı bir madalyon, çevresinde iki sıra bordür var. Divana konması bizim seçimimiz.",
   "muze": "",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 286"
  },
@@ -164,7 +164,7 @@
   ],
   "baslik": "Balıklı tabak",
   "duzey": "kazi",
-  "metin": "Saydam firuze sırın altında siyahla çizilmiş dört balık, ağızları tabağın ortasına dönük. Aralarında haşhaşa ya da nara benzeyen dallar, kenarda iki sıra yapraklı bir dal dolanıyor. 1990’da Küçük Saray’ın kuzeybatısında çıktı. Kaidesi eksik, yine de biçimi anlaşılıyor. Desen kitaptaki çizime göre kuruldu. Haremdeki sehpaya konması bizim seçimimiz.",
+  "metin": "Saydam firuze sırın altında siyahla çizilmiş dört balık var, ağızları tabağın ortasına dönük. Aralarında haşhaş ya da nar dalları, kenarda iki sıra yapraklı bir dal dolanıyor. Kaidesi eksik ama biçimi anlaşılıyor. Hareme konması bizim seçimimiz.",
   "muze": "",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 284"
  },
@@ -177,9 +177,9 @@
   ],
   "baslik": "Kemik ağırşak ve terazi",
   "duzey": "kazi",
-  "metin": "Ağırşak, yün eğirirken iğin ucuna takılan küçük, delikli ağırlıktır. Kubadabad’da kemikten yapılmış on beş tanesi bulundu; en çoğu Küçük Saray’ın avlusunda. Aynı çalışmada üç küçük hassas terazi, üç bıçak sapı ve iki tıpa da var. Sarayda çalışanların gündelik işini bunlar anlatıyor. Saray terk edildikten sonra da burada yaşandığı için hepsinin Selçuklu dönemine ait olduğu kesin değil.",
+  "metin": "Ağırşak, yün eğirirken iğin ucuna takılan küçük, delikli ağırlıktır. Kazılarda kemikten yapılmış on beş ağırşakla üç küçük hassas terazi bulundu. Çıktıkları tabakalar bunları kesin tarihlemeye yetmiyor. Hareme konmaları tahmin.",
   "muze": "",
-  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 421-422"
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 421-423"
  },
  {
   "k": "kilit",
@@ -190,7 +190,7 @@
   ],
   "baslik": "Aslan biçimli asma kilit",
   "duzey": "kazi",
-  "metin": "Beş santimetre boyunda, bronzdan dökülmüş bir aslan; içindeki mekanizma demir. 2012’de Büyük Saray’ın batı cephesinin kuzey köşesinde bulundu. Bu kadar küçük bir kilit kapıya değil sandığa, kutuya ya da dolaba yakışır. Mekanizmasıyla birlikte çıktığı için kitap onu eşsiz sayıyor. Sandık ve sandığın bu odada durması tahmin.",
+  "metin": "Aslan biçiminde, 5 santimetre yüksek, 6,7 santimetre geniş bir bronz kilit; içindeki mekanizma demir. 2012’de Büyük Saray’ın batı cephesinin kuzey köşesinde bulundu. Kitap bunun kutu, sandık ya da dolap kilidi olduğunu, mekanizmasıyla birlikte bulunduğu için de tek örnek sayıldığını yazıyor. Sandık ve bu odadaki yeri tahmin.",
   "muze": "Benzer bir kilit İstanbul Sadberk Hanım Müzesi’nde.",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 397-399"
  },
@@ -203,7 +203,7 @@
   ],
   "baslik": "Sırlı yağ kandili",
   "duzey": "kazi",
-  "metin": "Pişmiş toprak kandillerin hepsi aynı biçimde: düz dip, basık yuvarlak gövde, kısa ağız, fitil için oluklu bir uç ve içe kıvrılan spiral bir kulp. Yeşil ya da hardal sarısı sırlı; altlarında krem renkli bir astar var. İçine yağ konur, fitil oluğa yatırılırdı. Ön avludaki küçük odalardan birine koymamız tahmin.",
+  "metin": "Kubadabad’ın sırlı kandilleri tek biçimde: düz dip, basık yuvarlak gövde, kısa ağız, fitil için oluklu bir uç ve içe kıvrılan bir kulp. Sırları yeşil ya da hardal sarısı. İçine yağ konur, fitil oluğa yatırılırdı. Ön avludaki bu odaya konması tahmin.",
   "muze": "",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 304"
  },
@@ -216,9 +216,9 @@
   ],
   "baslik": "Asma cam kandil",
   "duzey": "kazi",
-  "metin": "Geniş ağızlı, dar boyunlu, yuvarlak gövdeli bu kandiller gövdedeki küçük kulplardan geçen zincirlerle asılırdı. Kubadabad’da ağız ve boyun parçalarıyla dört kulp bulundu, hepsi kırık. Bütün biçimi Beçin’de bulunan benzerine göre tamamlandı. Asıldıklarını bir çini de gösteriyor: yatak odası sahnesinde kemerin tepesinden zincirle inen bir kandil var.",
+  "metin": "Geniş ağızlı, yuvarlak gövdeli bu kandiller, gövdedeki küçük kulplardan geçen zincirlerle asılırdı. Kubadabad’da ağız ve boyun parçalarıyla dört kulp bulundu; bütün biçim Beçin’deki benzerine göre tamamlandı. Yatak odası sahneli bir çinide de kemerin tepesinden sarkan bir kandil var. Buraya asılması tahmin.",
   "muze": "",
-  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 261, 340-343"
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 261, 341-343"
  },
  {
   "k": "nakis",
@@ -229,7 +229,7 @@
   ],
   "baslik": "Boyalı sıva",
   "duzey": "kazi",
-  "metin": "Küçük Saray’ın alt katında hiç çini bulunmadı. Yapının kuzeydoğu cephesinin dibinde ise üstü boyalı sıva parçaları çıktı. Kitap, alt kat duvarlarının böyle nakışlarla bezenmiş olabileceğini söylüyor. Duvardaki desen parçalardan birebir alınmadı, çünkü bütün bir kompozisyon kalmamış. Tekniği buluntudan, düzeni tahminden geliyor.",
+  "metin": "Otto-Dorn’un kazılarında Küçük Saray’ın alt katında çiniye rastlanmadı. Yapının kuzeydoğu cephesinin dibinde ise boyalı sıva parçaları çıktı. Kitap, alt kat duvarlarının böyle bezenmiş olabileceğini söylüyor. Teknik buluntuya dayanıyor, desenin düzeni tahmin.",
   "muze": "",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 139"
  },
@@ -242,9 +242,9 @@
   ],
   "baslik": "Cam sürahi",
   "duzey": "kazi",
-  "metin": "Küçük Saray kazılarında iki kandille birlikte bir sürahi de bulunduğu yazılıyor. Kitapta ayrıca, sürahi türü kaplara ait olması gereken iki cam emzik var. Hiçbirinden bütün bir biçim çıkmıyor. Bu yüzden boynun ve gövdenin çizgisi için çinilerdeki sürahi resimlerine bakıldı. Rengi ve taht eyvanındaki yeri tahmin.",
+  "metin": "Kazılarda sürahi türü kaplara ait olması gereken iki cam emzik bulundu, ama bütün bir biçim çıkmadı. Bu yüzden boyun ve gövde için çinilerdeki sürahi resimlerine bakıldı. Rengi ve eyvandaki yeri tahmin.",
   "muze": "",
-  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 346-347; Anadolu Selçuklu Mimarisi, “Cam Sanatı”"
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 246, 270, 347; Anadolu Selçuklu Mimarisi, “Cam Sanatı”"
  },
  {
   "k": "sise",
@@ -255,7 +255,7 @@
   ],
   "baslik": "Uzun boyunlu cam şişe",
   "duzey": "kazi",
-  "metin": "Yuvarlak gövdeli bir şişenin gövdesi parçalarından birleştirilebildi: çapı 21, kaidesi 11,6 santimetre. Aynı kazıda üstü bilezikli, uzun boyun parçaları da çıktı ama hiçbiri bu gövdeye oturmuyor. Burada gövde ile boyun birlikte gösteriliyor; bu birleştirme bir öneri. Şişenin üst katta, göle bakan locada durması da bizim seçimimiz.",
+  "metin": "Yuvarlak gövdeli bir şişenin gövdesi parçalarından birleştirildi: çapı 21, kaidesi 11,6 santimetre. Bilezikli, uzun boyun parçaları da çıktı, ama bunları gövdeye bağlayan parça bulunmadı. Buradaki birleşim bir öneri. Şişenin üst kattaki yeri de tahmin.",
   "muze": "",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 339"
  },
@@ -268,9 +268,9 @@
   ],
   "baslik": "Küçük Saray’ın çinileri",
   "duzey": "kazi",
-  "metin": "Küçük Saray’ın çinileri cephelerin dibinde, yukarıdan düşmüş halde bulundu. Bu yüzden üst kata ait oldukları düşünülüyor. Buradaki haçlar Büyük Saray’dakilerden farklı: saydam firuze sırın altında siyah kuşlar, balıklar ve çift başlı kartallar var. Yıldızlardaki kartalların göğsünde “el-muazzam” ya da “es-saadet” gibi yazılar okunuyor. Hangi odada durdukları bilinmiyor.",
+  "metin": "Küçük Saray’ın çinileri cephelerin dibinde, yukarıdan düşmüş halde bulundu; bu yüzden üst kata ait oldukları düşünülüyor. Haçların bir bölümünde saydam firuze sırın altında siyah kuşlar, balıklar ve çift başlı kartallar var. Bir yıldızdaki kartalın göğsünde “el-muazzam” yazıyor. Hangi odada durdukları bilinmiyor.",
   "muze": "Konya Karatay Müzesi",
-  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 139, 229-231"
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 139, 230-236"
  },
  {
   "k": "dolap",
@@ -281,9 +281,9 @@
   ],
   "baslik": "Alçı dolap",
   "duzey": "kazi",
-  "metin": "1966’da haremdeki bu odanın güneybatı duvarında, batı köşede bulundu. Yan yana iki nişi var; bütünü 215 santimetre yüksek, 32 santimetre derindi. Kemerlerin köşesinde tavuslar, çevresinde yıldız geçmeli bordürler, üstte at sırtında bir avcı görülüyor. Parçalar kalıpla dökülmüş. Nişlerin yeri kesin, yukarıdaki panoların sırası parçalardan çıkarılan bir öneri.",
-  "muze": "Konya Karatay Müzesi",
-  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 277-281"
+  "metin": "1966’da haremdeki bu odanın güneybatı duvarında, batı köşede bulundu. Yan yana iki nişi var; bütünü 215 santimetre yüksek, 32 santimetre derindi. Kemer köşelerinde tavuslar, çevresinde yıldız geçmeli bordürler, üst bölüme ait bir parçada atlı bir avcı görülüyor. Nişlerin yeri kesin, yukarıdaki panoların sırası öneri.",
+  "muze": "Konya Karatay Müzesi’nde, parçalarından yeniden kurulmuş halde.",
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 13-14, 144, 278-281"
  },
  {
   "k": "y_salon",
@@ -294,7 +294,7 @@
   ],
   "baslik": "Taht salonu",
   "duzey": "kazi",
-  "metin": "Büyük Saray’ın kalbi. Avludan taçkapıyla girişe, oradan bu salona geçiliyordu. Uçtaki taht eyvanı salondan 35 santimetre kadar yüksek. Salonun zemini kesme taş, eyvanınki tuğla döşeli. Aynı düzen, bir salon ve ucunda yüksek bir eyvan, Gazneli saraylarından beri Orta Asya ve İran’da görülüyor. Sultanın elçileri böyle bir yerde karşılaması beklenir.",
+  "metin": "Ön avludan taçkapıyla girişe, oradan bu salona geçiliyordu. Uçtaki taht eyvanı salondan 35 santimetre kadar yüksek. Salonun zemini kesme taş, eyvanınki tuğla döşeli. Salon ile ucundaki eyvan düzeni, Gazneli saraylarından beri Orta Asya ve İran’da görülüyor.",
   "muze": "",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 142-145"
  },
@@ -307,9 +307,9 @@
   ],
   "baslik": "Ön avlu",
   "duzey": "kazi",
-  "metin": "Büyük Saray’a gelen önce bu avluya girerdi. Güneybatı kenarında, 80 santimetre yüksek bir sekinin arkasında yan yana yedi küçük oda dizili. Odalarda kimin kaldığı bilinmiyor. Kuzey köşede bir çeşme vardı: surun altından gelen su önce buraya doluyor, oradan sarayın öteki bölümlerine dağılıyordu. Avlunun duvar yükseklikleri ve damları tahmin.",
+  "metin": "Büyük Saray’a gelen önce bu avluya girerdi. Güneybatı kenarında, 80 santimetre yüksek bir sekinin arkasında yan yana yedi küçük oda var; ne işe yaradıkları bilinmiyor. Kuzey köşedeki çeşmeye gelen su buradan sarayın öteki bölümlerine dağılıyordu. Duvar yükseklikleri ve damlar tahmin.",
   "muze": "",
-  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 141-142, 146"
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 12, 141-142, 146"
  },
  {
   "k": "y_hamam",
@@ -320,7 +320,7 @@
   ],
   "baslik": "Hamamın sıcaklığı",
   "duzey": "kazi",
-  "metin": "Büyük Saray’ın kendi küçük hamamı 2001’de bulundu. Bu oda sıcaklık: 4,45 metreye 4,50 metre, üç duvarının ortasında birer kurna izi var. Süpürgelikte firuze sırlı düz çiniler yerinde duruyordu. Sıcak hava döşemenin altından ve duvarların içinden geçiyordu. Soyunma yerinin zemin dolgusundan Halife Zâhir adına 1225’te basılmış bir sikke çıktı. Kubbe tahmin, ama kare odaya en uygun örtü.",
+  "metin": "Büyük Saray’ın küçük hamamı 2001’de bulundu. Sıcaklık 4,45’e 4,50 metre; üç duvarında kurna izi, süpürgelikte yerinde duran firuze çiniler var. Soyunma yerinin dolgusundan Halife Zâhir adına 1225’te basılmış bir sikke çıktı. Kubbe tahmin, ama kitap kare odaya en uygun örtünün bu olduğunu yazıyor.",
   "muze": "Süpürgelik çinileri kazı evi deposunda.",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 147-149, 362"
  },
@@ -333,9 +333,9 @@
   ],
   "baslik": "Göl terası",
   "duzey": "kazi",
-  "metin": "Taht eyvanının arka kapısı doğrudan bu terasa açılıyor. Terası taşıyan duvarın temelinden alınan ahşapların 1231’de kesildiği hesaplandı; demek ki o yıl sarayda inşaat sürüyordu. Üstünün bahçe mi, taş döşeli bir avlu mu olduğu anlaşılamadı. Ortasında bir havuz arandı, bulunamadı. Buradan göl ve karşı kıyıdaki dağlar görünüyor.",
+  "metin": "Taht eyvanının arka kapısı bu terasa açılıyor. Terası kuzeyden sınırlayan surun temelindeki ahşapların 1231’de kesildiği hesaplandı; hesap doğruysa o yıl sarayda inşaat sürüyordu. Buranın bahçe mi, döşeli bir avlu mu olduğu anlaşılamadı. Ortasında bir havuz arandı, bulunamadı.",
   "muze": "",
-  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 14, 90"
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 14, 90, 143"
  },
  {
   "k": "y_kayikhane",
@@ -346,7 +346,7 @@
   ],
   "baslik": "Kayıkhane",
   "duzey": "kazi",
-  "metin": "Sur dışında, göl kıyısında iki geniş gözlü bir yapı. Alanya Tersanesi gibi gözleri suya açılıyor ve Alanya’dakinden daha geniş. Bölümlerden birinin ortasında bir seki, arkasında dışarı açılan geniş bir kapı izi var. İki göz de tonozla örtülü olmalı. Duvarlarda iri ahşap hatıllar kullanılmış. İçerideki kayıklar tahmin.",
+  "metin": "Surların dışında, göl kıyısında iki gözlü bir yapı. Gözleri Alanya Tersanesi’ndekiler gibi suya açılıyor ve onlardan daha geniş. Bir bölümün ortasında seki, arkasında dışarı açılan geniş bir kapı izi var. İki gözün de tonozlu olduğu düşünülüyor; içerideki kayıklar tahmin.",
   "muze": "",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 150-151"
  },
@@ -359,7 +359,7 @@
   ],
   "baslik": "Küçük Saray’ın salonu",
   "duzey": "kazi",
-  "metin": "Küçük Saray, Büyük Saray’ın planını daha derli toplu tekrarlar: taçkapı, giriş, salon ve ucunda yüksek bir eyvan. Alt katın duvarları ve kapı kemerleri bugüne ulaştı, salonun zemini de tuğla döşeli bulundu. Kitap burayı taht salonu olarak tanımlıyor. Eyvanın üç yanındaki geniş açıklıklar kapıydı; yandakilerin ahşap balkonlara çıktığı düşünülüyor.",
+  "metin": "Küçük Saray’ın planı ana çizgileriyle Büyük Saray’a benziyor: taçkapı, giriş, salon ve ucunda yüksek bir eyvan. Alt katın duvarları ayakta kaldı, salonun zemini tuğla döşeli. Kitap burayı taht salonu olarak tanımlıyor. Eyvanın üç yanındaki geniş açıklıklar kapıydı; yandakilerin ahşap balkonlara çıktığı sanılıyor.",
   "muze": "",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 136-139"
  },
@@ -372,9 +372,9 @@
   ],
   "baslik": "Küçük Saray’ın üst katı",
   "duzey": "tahmin",
-  "metin": "Bu kat ayakta değil. Var olduğunu cephelerin dibine düşmüş çini, çini mozaik, tuğla mozaik ve alçı parçaları gösteriyor. Alt kattaki merdivenler de yukarı çıkıyor. Oda bölüntüsü bilinmediği için duvarlar alt katınkileri izleyecek biçimde kuruldu. Tavan, pencereler ve balkonların biçimi tahmin. Çiniler ve pencere camları ise buluntulara dayanıyor.",
+  "metin": "Bu kat yıkılmış. Var olduğunu cephelerin dibine düşmüş çini, çini mozaik ve alçı parçaları ile duvar içinde yukarı çıkan merdiven gösteriyor. Oda düzeni bilinmediği için duvarlar alt kata göre kuruldu. Tavan, pencereler ve balkonlar tahmin; çiniler ve renkli camlar buluntulara dayanıyor.",
   "muze": "",
-  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 135, 138-139"
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 135-139"
  },
  {
   "k": "y_revzen",
@@ -385,8 +385,112 @@
   ],
   "baslik": "Renkli pencere camları",
   "duzey": "kazi",
-  "metin": "Kubadabad’ın pencereleri renkliydi. Yuvarlak camlar alçı bir kafesin içine yerleştirilmişti; hem camlar hem kafes parçaları bulundu. Çapları çoğunlukla 20 ile 22 santimetre arasında. Çimen yeşili, kobalt, bal rengi ve en çok gül kurusu örnekler var. Gül kurusunun cama altın katılarak elde edildiği kabul ediliyor. Hangi camın hangi pencerede olduğu bilinmiyor.",
+  "metin": "Pencerelerde alçı kafese yerleştirilmiş yuvarlak, renkli camlar vardı; hem camlardan hem kafesten parçalar bulundu. Çapları çoğunlukla 20 ile 22 santimetre arasında. En çok gül kurusu örnek var; çimen yeşili, kobalt ve bal rengi de çıktı. Hangi camın hangi pencerede olduğu bilinmiyor.",
   "muze": "",
   "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 343-348"
+ },
+ {
+  "k": "yatak",
+  "p": [
+   46.5,
+   8.36,
+   27.4
+  ],
+  "baslik": "Yatak",
+  "duzey": "cini",
+  "metin": "Sarayın kırık bir yıldız çinisinde, beyaz benekli lacivert yorgan altında yatan bir kadınla bir erkek var; yorgan o resme göre yapıldı. Yatağın kendisi bulunmadı. Döşek, yastıklar, ölçüler ve yatağın yerde oluşu tahmin. Kitap, sultanın yatak odasında çini kaplı bir tuvalet olduğunu yazıyor; o odanın burası olduğu bizim tahminimiz.",
+  "muze": "Çininin fotoğrafı kitapta yayımlandı.",
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 1, 144, 260-261"
+ },
+ {
+  "k": "sandik2",
+  "p": [
+   46.5,
+   8.33,
+   24.3
+  ],
+  "baslik": "Kilitli sandık",
+  "duzey": "tahmin",
+  "metin": "Sandık bulunmadı. Sarayda çıkan aslan biçimli küçük bronz kilidin bir kutu, sandık ya da dolap kilidi olduğu düşünülüyor. Kilit o buluntuya göre yapıldı; ceviz sandık, demir çemberleri ve odadaki yeri tahmin.",
+  "muze": "",
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 397-399"
+ },
+ {
+  "k": "yuk",
+  "p": [
+   44.7,
+   8.61,
+   28.2
+  ],
+  "baslik": "Dürülü döşekler",
+  "duzey": "tahmin",
+  "metin": "Kazıda 9-10 santimetre uzunluğunda iki demir yorgan iğnesi bulundu; biri işlik çevresinde, öteki ikinci avluda çıktı. Yedek döşek ve yorganların böyle katlanıp duvar dibine konduğu tahmin.",
+  "muze": "Kumaş ve döşek kalıntısı yok.",
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 407"
+ },
+ {
+  "k": "samdan",
+  "p": [
+   47.5,
+   8.16,
+   26.22
+  ],
+  "baslik": "Tunç şamdan",
+  "duzey": "donem",
+  "metin": "Kubadabad’da şamdan bulunmadı. Geniş çan gövdeli, gümüş kakmalı şamdanlar dönemin müzelerdeki örneklerinden biliniyor. Buradaki onlara göre yapıldı, odadaki yeri tahmin.",
+  "muze": "Benzerleri Londra’da, Victoria and Albert Museum ile Courtauld Gallery’de.",
+  "kaynak": "Victoria and Albert Museum, M.711-1910; Courtauld Gallery, O.1966.GP.208"
+ },
+ {
+  "k": "legen",
+  "p": [
+   44.75,
+   8.11,
+   30.4
+  ],
+  "baslik": "Leğen ve ibrik",
+  "duzey": "tahmin",
+  "metin": "Bu odanın kenarında tuğla duvarla ayrılmış bir tuvalet var; bölme ve altındaki çukur kazıda ortaya çıktı. Önündeki leğenle ibrik bu işlevden yola çıkan bir tahmin, böyle bir takım bulunmadı.",
+  "muze": "Bu takımın kendisi yok.",
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 144, 179"
+ },
+ {
+  "k": "kup",
+  "p": [
+   29.1,
+   8.65,
+   6.7
+  ],
+  "baslik": "Küpler ve testiler",
+  "duzey": "tahmin",
+  "metin": "Bu odanın duvarında atık su künkü bulundu; kitap burayı su kullanılan bir servis odası sayıyor. Küp ve testiler bu yüzden buraya kondu. Sayıları, biçimleri ve yerleri tahmin.",
+  "muze": "Buradaki kaplar belirli bir buluntunun kopyası değil.",
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 142"
+ },
+ {
+  "k": "avluzemin",
+  "p": [
+   13.5,
+   8.2,
+   12.5
+  ],
+  "baslik": "Ön avlunun zemini",
+  "duzey": "kazi",
+  "metin": "Son mimari inceleme bu avluda kesme taş döşeme olduğunu yazıyor. 1965 kazısının anlatısında ise tabanın tuğla döşeli olduğunu gösteren kalıntılardan söz ediliyor. İki bilgi birbirini tutmuyor; burada yeni olan inceleme esas alındı. Taşların boyu ve dizilişi tahmin.",
+  "muze": "",
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 12, 145"
+ },
+ {
+  "k": "teraszemin",
+  "p": [
+   57.5,
+   8.2,
+   17
+  ],
+  "baslik": "Terasın zemini",
+  "duzey": "tahmin",
+  "metin": "Düzgün taş döşeme yalnız sekili yoldan gelen kapının önünde ve hamam kapısının önünde bulundu. Terasın geri kalanının nasıl olduğu bilinmiyor; kazıda bahçe mi, döşeli avlu mu olduğu anlaşılamadı. Buradaki toprak ve ot tahmin.",
+  "muze": "",
+  "kaynak": "Kubad Abad kitabı (Konya Büyükşehir Belediyesi, 2018), s. 14, 140, 147"
  }
 ]

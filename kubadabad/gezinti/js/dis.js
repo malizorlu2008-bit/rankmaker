@@ -21,7 +21,9 @@ vec3 gokRenk(vec3 d, float disk){
   vec3 c=textureLod(tGok,vec2(u,clamp((.5-el/3.14159265)/.52,.002,.994)),0.).rgb; c=c*c*uGokS;
   if(disk>0.){ float s=dot(d,uGunesYon); c+=uDiskE*smoothstep(.99994,.99998,s); }
   float v=(11.-degrees(el))/12.;
-  if(v>0.02){ v=min(v,.985); float h=u<.5?0.:.5; vec4 m=textureLod(tDag,vec2(clamp(fract(u*2.),.0002,.9998),h+v*.5),0.); m.a=clamp((m.a-.02)/.96,0.,1.); vec3 pu=textureLod(tGok,vec2(u,.4915),0.).rgb; c=mix(c,mix(m.rgb*m.rgb*uDagS*.80,pu*pu*uGokS,.24),m.a); }
+  if(v>0.02){ v=min(v,.985); float h=u<.5?0.:.5; vec4 m=textureLod(tDag,vec2(clamp(fract(u*2.),.0002,.9998),h+v*.5),0.); m.a=clamp((m.a-.02)/.96,0.,1.); vec3 pu=textureLod(tGok,vec2(u,.4915),0.).rgb; vec3 dg=m.rgb*m.rgb*uDagS*.80, ps=pu*pu*uGokS; float lg=dot(dg,vec3(.2126,.7152,.0722)), lp=dot(ps,vec3(.2126,.7152,.0722)), ks=smoothstep(.10,.75,lg/max(lp,1e-4));
+    float yk=smoothstep(0.,5.5,degrees(el)); vec3 tn=mix(vec3(.82,1.05,.66),vec3(1.16,1.,.74),ks); vec3 dt=mix(dg,lg*tn,.85)*mix(.50,.88,ks);
+    c=mix(c,mix(dt,mix(ps,vec3(lp)*vec3(.94,1.,1.07),.5),mix(.34,.16,yk)),m.a); }
   return c; }
 float gurultu(vec2 p){ return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715)))); }
 `;
@@ -83,6 +85,7 @@ export async function disKur({ THREE: T, kalite: K0 = 'orta', durum: D0 = 'gundu
     float gt=clamp(t+(m2-.5)*.55*step(.03,t)+(z.g-z.r)*.9*step(.03,t),0.,1.); gt=smoothstep(.32,.68,gt);
     float gr=mix(z.r,z.g,gt)/.42; gr=mix(gr,1.,-.15); 
     c*=mix(vec3(.225,.262,.205),vec3(.30,.262,.215),gt); // Cycles'taki çim dokusunun ortalaması
+    { float yk=1.-smoothstep(2.5,13.,d); if(yk>0.){ vec3 e1=texture2D(tZemin,p/.71+.13).rgb, e2=texture2D(tZemin,q/.23).rgb; float in1=mix(e1.r,e1.g,gt)/.42, in2=mix(e2.r,e2.g,gt)/.42; gr*=mix(1.,clamp(mix(in1,in1*in2,.45),.35,1.9),yk*.62); } }
     c*=gr*(.72+.56*m1)*(.80+.40*m2); c=mix(c,c*vec3(1.14,.98,.80),(1.-gt)*smoothstep(.42,.75,m1)*.7);
     vec3 E=ortamE(n)+uGunesE*max(dot(n,uGunes),0.);
     if(uLm>0.){ vec3 l=texture2D(tLm,uc).rgb; E=mix(E,l*l*uLm,ic); }
@@ -140,6 +143,23 @@ export async function disKur({ THREE: T, kalite: K0 = 'orta', durum: D0 = 'gundu
     const u = Math.min(ZN - 1.001, Math.max(0, (X - J.ak[0]) / J.ak[2] * ZN - .5)), v = Math.min(ZN - 1.001, Math.max(0, (J.ak[1] + J.ak[2] - Z) / J.ak[2] * ZN - .5)), i = u | 0, j = v | 0, f = u - i, g = v - j, k = j * ZN + i; return (a[k] * (1 - f) + a[k + 1] * f) * (1 - g) + (a[k + ZN] * (1 - f) + a[k + ZN + 1] * f) * g; };
   const OT = ['Ot_0', 'Ot_1', 'Ot_2', 'Ot_3'].map((k) => ({ u: at[k], b: boy[k] }));
   { const q = J.yer.saz, p = dizi(q.p), b = dizi(q.b), s = otKur(q.n, true); s.m.name = 'Saz'; for (let i = 0; i < q.n; i++) { const k = 'Saz_' + b[i * 3]; s.P.array.set([p[i * 3] * q.m, p[i * 3 + 1] * q.m, p[i * 3 + 2] * q.m, b[i * 3 + 2] / 255 * q.s], i * 4); s.U.array.set(at[k], i * 4); s.B.array.set([...boy[k], b[i * 3 + 1] / 255 * 6.283, karma(i)], i * 4); } s.g.instanceCount = q.n; grup.userData.saz = s; s.n = q.n; }
+  // ---------------- taş döşemede derz ve duvar dibi otları, terasta kır otu (work/disot.py; ışık değeri zeminin ışık haritasından)
+  const derzOt = [], uDurum = { value: D0 === 'aksam' ? 1 : 0 };
+  try {
+    const y = await fetch(KOK + 'data/dis_ot.bin'); if (!y.ok) throw new Error(y.status); const tb = await y.arrayBuffer(), say = JSON.parse(new TextDecoder().decode(new Uint8Array(tb, 0, 64))), V = new Float32Array(tb, 64); let bas = 0;
+    const M = mal({ side: T.DoubleSide, uniforms: { uDurum }, vertexShader: ORTAK + RUZ + /* glsl */`
+      attribute vec4 iP; attribute vec4 iU; attribute vec4 iB; attribute vec3 iG; attribute vec3 iA; uniform vec3 uGoz; uniform float uDurum; varying vec2 vU; varying vec3 vC,vE,vW; varying float vY;
+      void main(){ float c=cos(iB.z),s=sin(iB.z); float kr=step(.70,iB.w); vec3 q=position*vec3(iB.x,iB.y*mix(1.,.58,kr),iB.x)*iP.w; q=vec3(c*q.x+s*q.z,q.y,-s*q.x+c*q.z); float k=1.-smoothstep(22.,38.,distance(uGoz.xz,iP.xz)); q*=k; vec3 p=iP.xyz+q; p+=ruzgar(q*3.,position.y*position.y*.022*k,iP.xyz);
+        float t=fract(iB.w*7.3); vC=mix(vec3(.098,.112,.040),vec3(.215,.165,.082),kr)*(.75+.5*t); vE=mix(iG,iA,uDurum); vU=iU.xy+vec2(uv.x,1.-uv.y)*iU.zw; vY=position.y; vW=p-cameraPosition; gl_Position=projectionMatrix*viewMatrix*vec4(p,1.); }`,
+      fragmentShader: ORTAK + KIRP + /* glsl */`varying vec2 vU; varying vec3 vC,vE,vW; varying float vY; void main(){ vec4 c=yaprak(vU); if(c.a<.42+.50*smoothstep(.40,1.,vY)) discard; float l=dot(c.rgb,vec3(.3,.6,.1)); vec3 b=vC*clamp(l/.17,.5,1.45)*mix(.24,1.12,smoothstep(0.,.60,vY));
+        float ar=pow(max(dot(normalize(vW),uGunes),0.),3.); gl_FragColor=vec4(b*vE*(1.+vec3(.9,1.,.4)*ar*1.1*vY),1.); ${SON} }` });
+    for (const n of say) {
+      const g = inst(capraz(2), n), P = dyn(n, 4), Uu = dyn(n, 4), B = dyn(n, 4), G = dyn(n, 3), A2 = dyn(n, 3), kut = new T.Box3(), v = new T.Vector3();
+      for (let i = 0; i < n; i++) { const o = (bas + i) * 10, h = karma(bas + i), h2 = karma(bas + i + 9173), t = OT[h < .5 ? 0 : h < .78 ? 3 : 2]; P.array.set(V.subarray(o, o + 4), i * 4); Uu.array.set(t.u, i * 4); B.array.set([t.b[0] * (.75 + .4 * h2), t.b[1] * (.7 + .8 * h2), h * 39.6, h2], i * 4); G.array.set(V.subarray(o + 4, o + 7), i * 3); A2.array.set(V.subarray(o + 7, o + 10), i * 3); kut.expandByPoint(v.set(V[o], V[o + 1], V[o + 2])); }
+      for (const [k, a] of Object.entries({ iP: P, iU: Uu, iB: B, iG: G, iA: A2 })) { a.setUsage(T.StaticDrawUsage); g.setAttribute(k, a); }
+      bas += n; g.boundingSphere = kut.getBoundingSphere(new T.Sphere()); const m = new T.Mesh(g, M); m.name = 'DerzOt'; grup.add(m); derzOt.push({ m, n });
+    }
+  } catch (e) { console.warn('derz otu yok:', e.message); }
   // ---------------- kıyı taşları
   const kaM2 = mal({ vertexShader: ORTAK + LMG + /* glsl */`attribute vec4 iP; attribute vec3 iR; varying vec3 vP,vN; varying float vG; void main(){ float c=cos(iR.x),s=sin(iR.x); mat3 M=mat3(c,0.,-s,0.,1.,0.,s,0.,c); vec3 p=M*position*iP.w+iP.xyz; vP=p; vN=M*normal; vG=iR.y; gl_Position=projectionMatrix*viewMatrix*vec4(p,1.); }`,
     fragmentShader: ORTAK + LMG + /* glsl */`uniform sampler2D tZemin; varying vec3 vP,vN; varying float vG; void main(){ vec3 n=normalize(vN); vec3 w=abs(n); w/=w.x+w.y+w.z; float d=texture2D(tZemin,vP.zy/1.9).g*w.x+texture2D(tZemin,vP.xz/1.9).g*w.y+texture2D(tZemin,vP.xy/1.9).g*w.z; float b=texture2D(tZemin,vP.xz/5.+vP.y*.2).b;
@@ -174,9 +194,9 @@ export async function disKur({ THREE: T, kalite: K0 = 'orta', durum: D0 = 'gundu
   async function isik(d) {
     const g = J.gok[d]; onbellek[d] ||= Promise.all([doku(`tex/dis_gok_${d}.webp`), doku(`tex/dis_dag_${d}.webp`), J.lm && J.lm[d] ? doku(`tex/dis_lm_${d}.webp`) : null]);
     const [a, b, l] = await onbellek[d]; a.wrapS = T.RepeatWrapping; U.tGok.value = a; U.tDag.value = b; U.tLm.value = l || bos; U.uLm.value = l ? J.lm[d] : 0; U.uGokS.value = g.olcek; U.uDagS.value = g.dagOlcek;
-    U.uGunes.value.fromArray(g.gunes); U.uGunesE.value.fromArray(g.gunesE); g.sh.forEach((v, i) => U.uSh.value[i].fromArray(v)); U.uDiskE.value.fromArray(g.gunesE).multiplyScalar(d === 'gunduz' ? 60 : 0); grup.userData.durum = d;
+    U.uGunes.value.fromArray(g.gunes); U.uGunesE.value.fromArray(g.gunesE); g.sh.forEach((v, i) => U.uSh.value[i].fromArray(v)); U.uDiskE.value.fromArray(g.gunesE).multiplyScalar(d === 'gunduz' ? 60 : 0); uDurum.value = d === 'aksam' ? 1 : 0; grup.userData.durum = d;
   }
-  function kalite(k) { A = AYAR[k] || AYAR.orta; U.uAgacR.value = A.agac; U.uCimR.value = A.cimR; for (const m of grup.userData.orman) m.geometry.instanceCount = Math.floor(m.userData.n * A.orman); const s = grup.userData.saz; s.g.instanceCount = Math.floor(s.n * A.saz); kalan = true; }
+  function kalite(k) { A = AYAR[k] || AYAR.orta; U.uAgacR.value = A.agac; U.uCimR.value = A.cimR; for (const m of grup.userData.orman) m.geometry.instanceCount = Math.floor(m.userData.n * A.orman); const s = grup.userData.saz; s.g.instanceCount = Math.floor(s.n * A.saz); for (const o of derzOt) o.m.geometry.instanceCount = Math.floor(o.n * (k === 'dusuk' ? .4 : k === 'yuksek' ? 1 : .75)); kalan = true; }
   function guncelle(kamera, t) { const e = kamera.matrixWorld.elements, x = e[12], z = e[14]; U.uT.value = t % 3600; U.uGoz.value.set(x, e[13], z); if (kalan || Math.hypot(x - sx, z - sz) > 2) { kalan = false; sx = x; sz = z; dagit(x, z); } }
   kalite(K0); await isik(D0); ilerleme(1);
   return { grup, gol, arazi, isik, guncelle, kalite, sabit: J.gok, ortak: U, gokGLSL: GOK_GLSL, ortamGLSL: ORTAK };
