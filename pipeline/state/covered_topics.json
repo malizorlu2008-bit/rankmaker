@@ -526,41 +526,13 @@
     "Cow Moments",
     "Jet Ski Fail",
     "Goat Screaming",
-    "Cake Fail"
+    "Cake Fail",
+    "GTA Moments",
+    "Football Skills",
+    "Call Of Duty Moments",
+    "Jet Ski Fail"
   ],
   "uploads": [
-    {
-      "date": "2026-11-06",
-      "topic": "Slip And Slide",
-      "title": "Ranking Most Epic Slip And Slide Fails",
-      "video_id": "watch?v=2H3kYB061JU",
-      "question": "Did #2 deserve #1, or was the ice fail clearly the winner? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-11-06",
-      "topic": "Lethal Company",
-      "title": "Ranking Most Awkward Lethal Company Moments",
-      "video_id": "watch?v=rYaUQxNloMk",
-      "question": "Did clip #3 deserve the #1 spot for most awkward, or was #5 worse? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-11-06",
-      "topic": "Wedding",
-      "title": "Ranking Wildest Wedding Fails",
-      "video_id": "watch?v=ygEuiVin0hU",
-      "question": "Did #1 deserve the top spot or was the golf crash worse? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-11-06",
-      "topic": "Valorant Moments",
-      "title": "Ranking Most Awkward Valorant Moments",
-      "video_id": "watch?v=u0Ab3HSocow",
-      "question": "Which clip was the most awkward: #1 or #4? 💀",
-      "commented": true
-    },
     {
       "date": "2026-11-07",
       "topic": "Wedding",
@@ -4095,11 +4067,252 @@
         }
       ],
       "commented": true
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "GTA Moments",
+      "title": "Ranking Weirdest GTA Moments",
+      "video_id": "watch?v=wvxPhLBlTHI",
+      "question": "Which clip deserved #1: the double kill or the insane fall survival? 🤔",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.98,
+          "mute": true,
+          "link": "https://www.tiktok.com/@matt_nosnomis/video/6826104541507800326"
+        },
+        {
+          "ofset": 9.98,
+          "sure": 9.6,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.559,
+          "ritim": 0.227,
+          "skor": 0.309,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@morozik.gaming/video/7685794338487520519"
+        },
+        {
+          "ofset": 19.58,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.592,
+          "ritim": 0.298,
+          "skor": 0.356,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@itssmro/video/7696364225417055502"
+        },
+        {
+          "ofset": 29.58,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.081,
+          "surek": 0.496,
+          "ritim": 0.215,
+          "skor": 0.313,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@nolifemusti/video/7653568105075051809"
+        },
+        {
+          "ofset": 39.58,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.568,
+          "ritim": 0.183,
+          "skor": 0.29,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@grandtheftdee/video/7614927448186178838"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Football Skills",
+      "title": "Ranking Funniest Football Skills",
+      "video_id": "watch?v=NOiFjDkYVGY",
+      "question": "Which clip deserved #1: the Neymar attempt or freestyle overkill? 🤔",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 7.07,
+          "mute": false,
+          "tonal": 0.003,
+          "surek": 0.69,
+          "ritim": 0.261,
+          "skor": 0.373,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@asim.poor.ballerrr/video/7653517359956626710"
+        },
+        {
+          "ofset": 7.07,
+          "sure": 8.53,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.88,
+          "ritim": 0.457,
+          "skor": 0.536,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@the.footyboy/video/7688725883426802977"
+        },
+        {
+          "ofset": 15.6,
+          "sure": 9.96,
+          "mute": true,
+          "link": "https://www.tiktok.com/@imanalam._/video/7710638524537523489"
+        },
+        {
+          "ofset": 25.56,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.416,
+          "ritim": 0.112,
+          "skor": 0.202,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@jackdentonsoccer/video/7678751510645230870"
+        },
+        {
+          "ofset": 35.56,
+          "sure": 8.57,
+          "mute": true,
+          "link": "https://www.tiktok.com/@viavci/video/7684324981148241173"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Call Of Duty Moments",
+      "title": "Ranking Most Epic Call Of Duty Moments",
+      "video_id": "watch?v=QxpuCGYxGPc",
+      "question": "Did Kino Zombies deserve #1 or was that pure nostalgia?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10.0,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.62,
+          "ritim": 0.097,
+          "skor": 0.266,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@nostalgia_ops/video/7596585572315958549"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 9.2,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.614,
+          "ritim": 0.473,
+          "skor": 0.451,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@dirt.diverr/video/7718757888100928781"
+        },
+        {
+          "ofset": 19.2,
+          "sure": 6.6,
+          "mute": false,
+          "tonal": 0.103,
+          "surek": 0.79,
+          "ritim": 0.093,
+          "skor": 0.364,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@alaaxwz/video/7505782530398833975"
+        },
+        {
+          "ofset": 25.8,
+          "sure": 9.0,
+          "mute": false,
+          "tonal": 0.013,
+          "surek": 0.814,
+          "ritim": 0.027,
+          "skor": 0.303,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@sweet_owl_kate/video/7703926543654997279"
+        },
+        {
+          "ofset": 34.8,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.784,
+          "ritim": 0.67,
+          "skor": 0.524,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@.smowaangell_/video/7710782992070855958"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Jet Ski Fail",
+      "title": "Ranking Craziest Jet Ski Fails",
+      "video_id": "watch?v=swq2Pfs5XfI",
+      "question": "Be honest, was clip #5 worse than #1? 💀",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.756,
+          "ritim": 0.521,
+          "skor": 0.515,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@katykatsancheski/video/7660195090601643282"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.002,
+          "surek": 0.675,
+          "ritim": 0.354,
+          "skor": 0.414,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@wateradrenalinere/video/7720827555833597198"
+        },
+        {
+          "ofset": 20.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.776,
+          "ritim": 0.455,
+          "skor": 0.499,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@antonioo_961/video/7675846750267133192"
+        },
+        {
+          "ofset": 30.0,
+          "sure": 7.93,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.653,
+          "ritim": 0.18,
+          "skor": 0.318,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@abbygoddardd/video/7682901444449602846"
+        },
+        {
+          "ofset": 37.93,
+          "sure": 7.2,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.768,
+          "ritim": 0.436,
+          "skor": 0.487,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@vyzek4/video/7649776283831799061"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "slots": [
       "18:00",
       "19:00",
@@ -4107,6 +4320,6 @@
       "21:00"
     ]
   },
-  "hook_index": 21,
+  "hook_index": 25,
   "part_two_queue": []
 }
