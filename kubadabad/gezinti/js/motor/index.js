@@ -8,7 +8,7 @@ import {suKur} from './su.js';
 import {islemeKur} from './isleme.js';
 import {bilgiKur} from './bilgi.js';
 import {girdiKur} from './girdi.js';
-const KADEME={dusuk:{po:1.0,prob:64,probN:5,ayna:0,doku:.5,lm:.5,aniso:2,isi:false},orta:{po:1.6,prob:128,probN:8,ayna:384,doku:.5,lm:1,aniso:4,isi:false},yuksek:{po:2,prob:256,probN:12,ayna:1024,doku:1,lm:1,aniso:8,isi:true}};
+const KADEME={dusuk:{po:1.0,prob:64,probN:5,ayna:0,doku:.5,lm:.5,aniso:2,isi:false},orta:{po:1.6,prob:128,probN:8,ayna:384,doku:.5,lm:1,aniso:4,isi:true},yuksek:{po:2,prob:256,probN:12,ayna:1024,doku:1,lm:1,aniso:8,isi:true}};
 const GOK={gunduz:{r:[.42,.58,.86],g:[-112,36],gr:[42,36,29],cam:[1.0,1.06,1.12]},aksam:{r:[.055,.060,.085],g:[-112,-4],gr:[0,0,0],cam:[.055,.065,.10]}};
 const bekle=ms=>new Promise(z=>setTimeout(z,ms));
 
@@ -156,6 +156,8 @@ export async function baslat({tuval,olay=new EventTarget(),kok='./',baslangic={p
 	function acikYol(q){for(const h of[1.55,.75]){e3.copy(kisi.p);e3.y+=h;d3.set(q[0],q[1]+h,q[2]).sub(e3);const u=d3.length();if(u<.05)continue;d3.divideScalar(u);const y=new T.Vector3(-d3.z,0,d3.x).multiplyScalar(.22);for(const s of[-1,1]){const o=e3.clone().addScaledVector(y,s);if(carp.isin(o,d3,u))return false;}}return true;}
 	const motor={
 		inebilir,odaBul,
+		// ekrandaki noktanin altindaki yer; duvara dokunulursa duvarin onu
+		nokta(cx,cy){const q=tuval.getBoundingClientRect();d3.set((cx-q.left)/q.width*2-1,1-(cy-q.top)/q.height*2,.5).unproject(kam).sub(kam.position).normalize();const h=carp.isin(kam.position,d3,40);if(!h)return null;const n=h.face.normal,o=h.point.clone();if(Math.abs(n.y)<.7){const y=n.x*d3.x+n.z*d3.z>0?-1:1;o.x+=n.x*y*.6;o.z+=n.z*y*.6;}return o.toArray();},
 		gez(x,y){joy=[T.MathUtils.clamp(x,-1,1),T.MathUtils.clamp(y,-1,1)];},bak(x,y){dX+=x;dY+=y;},kos(b){jkos=!!b;},
 		async git({p,yon,akis}){const sira=++gitS;await Promise.all(gerekli(p).map(d=>dosyaYukle(d,true)));if(sira!==gitS)return;if(akis&&hazir){const u=Math.hypot(p[0]-kisi.p.x,p[2]-kisi.p.z);if(u<16&&Math.abs(p[1]-kisi.p.y)<1.6&&acikYol(p)){dX=dY=0;const sz=kisi.suzul(p,yon,T.MathUtils.clamp(.45+u*.11,.5,1.9)),bu=kisi.suz;await Promise.race([sz,bekle(4000)]);if(bu&&kisi.suz===bu)kisi.isinla(p,yon);return;}}await kararma(1);kisi.isinla(p,yon);dX=dY=0;const o=gorus.bul(v3.set(p[0],p[1]+1.65,p[2]),0);if(o){P.iste(o,true);const t=performance.now();while(!o.probHazir&&performance.now()-t<160)await bekle(30);}poz=(o?o.poz:od.d_bs?.poz??{})[ISIK]??poz;beyazaGit(o,1);await kararma(0);},
 		async isik(d){if(d===ISIK||!GOK[d])return;const yn=await Promise.all(atlas.map(async(a,i)=>a.yuk?lmAl(i,d).catch(()=>null):null));await kararma(1);ISIK=d;yn.forEach((t,i)=>{if(!t)return;const e=atlas[i].u.value;atlas[i].u.value=gonder(t);if(e!==siyah2)e.dispose();});isikUygula();await Promise.race([dis?.isik?.(d),bekle(200)]);gokKup.hazir=false;P.gecersiz();poz=oda?oda.poz[d]:od.d_bs?.poz[d]??poz;beyazaGit(oda,1);if(oda){const t=performance.now();while(!oda.probHazir&&performance.now()-t<160)await bekle(30);}await kararma(0);},
