@@ -65,6 +65,7 @@ export async function baslat({tuval,olay=new EventTarget(),kok='./',baslangic={p
 	const [cb,gorV,bl]=await Promise.all([Y.ikili(S.carp.url),Y.json('data/gor.json').catch(e=>{console.warn('gor.json yok, her sey cizilecek',e.message);return null;}),Y.json('data/bilgi.json').catch(()=>[])]);yay('yukleme',{oran:.14,metin:'Duvarlar örülüyor'});await bekle(0);
 	const carp=carpismaKur(cb,S.carp),gorus=gorusKur(odalar,carp,gorV);const kisi=gezginKur(carp,baslangic.p,baslangic.yon??0);kisi.isinla(baslangic.p,baslangic.yon??0);
 	const alev=alevKur(S.alev,ortak);if(alev){for(const c of alev.children)c.onBeforeRender=()=>{r.toneMappingExposure=poz;};sahne.add(alev);}
+	if(S.pencere?.length){try{const M=await import('./huzme.js');const hz=M.huzmeKur(T,S.pencere,ortak);hz.traverse(o=>{o.frustumCulled=false;});sahne.add(hz);}catch(e){console.warn('ışık huzmesi yok:',e.message);}}
 	const bilgi=bilgiKur(Array.isArray(bl)?bl.filter(b=>b.p):[],carp);if(bilgi)sahne.add(bilgi.nesne);let bilgiAcik=true;
 	const su=suKur(r,sahne,ortak),isl=islemeKur(r);let gol=null;
 	// ---- dis cevre
