@@ -8,7 +8,7 @@ import {suKur} from './su.js';
 import {islemeKur} from './isleme.js';
 import {bilgiKur} from './bilgi.js';
 import {girdiKur} from './girdi.js';
-const KADEME={dusuk:{po:1.0,prob:64,probN:5,ayna:0,doku:.5,lm:.5,aniso:2,isi:false},orta:{po:1.6,prob:128,probN:8,ayna:384,doku:.5,lm:1,aniso:4,isi:true},yuksek:{po:2,prob:256,probN:12,ayna:1024,doku:1,lm:1,aniso:8,isi:true}};
+const KADEME={dusuk:{po:1.0,prob:64,probN:5,ayna:0,doku:.5,lm:.5,aniso:2,isi:false},orta:{po:2,prob:128,probN:8,ayna:384,doku:.5,lm:1,aniso:4,isi:true},yuksek:{po:2,prob:256,probN:12,ayna:1024,doku:1,lm:1,aniso:8,isi:true}};
 const GOK={gunduz:{r:[.42,.58,.86],g:[-112,36],gr:[42,36,29],cam:[1.0,1.06,1.12]},aksam:{r:[.055,.060,.085],g:[-112,-4],gr:[0,0,0],cam:[.055,.065,.10]}};
 const bekle=ms=>new Promise(z=>setTimeout(z,ms));
 
@@ -114,7 +114,8 @@ export async function baslat({tuval,olay=new EventTarget(),kok='./',baslangic={p
 	function golAra(simdi){for(let i=0;i<4;i++){gd.set(Math.random()*2-1,0,.5).unproject(kam).sub(kam.position);gd.y=0;gd.normalize();gd.y=-(.004+Math.random()**2*.35);gd.normalize();const uz=kam.position.y/-gd.y;if(uz<4)continue;const h=carp.isin(kam.position,gd,Math.min(uz,3000));if(!h||h.distance>uz-.3){golZ=simdi;return;}}}
 	function golGorunur(simdi){if(!gol||!disG.visible)return false;golAra(simdi);if(simdi-golZ>1800)return false;fm.multiplyMatrices(kam.projectionMatrix,kam.matrixWorldInverse);frus.setFromProjectionMatrix(fm);gol.geometry.boundingSphere??gol.geometry.computeBoundingSphere();return frus.intersectsObject(gol);}
 	function dongu(simdi){
-		requestAnimationFrame(dongu);if(kayip||dur||!ilkCiz){son=simdi;return;}// yukleme perdesi acikken bosuna cizmeif(boyIs)boyutla();
+		requestAnimationFrame(dongu);if(kayip||dur||!ilkCiz){son=simdi;return;}// yukleme perdesi acikken bosuna cizme
+		if(boyIs)boyutla();
 		const ham=Math.max(0,(simdi-son)/1000),dt=Math.min(.1,Math.max(1e-3,ham));son=simdi;const b=G.basili;
 		if(hazir){let gx=joy[0]+(b.has('r')?1:0)-(b.has('l')?1:0),gy=joy[1]+(b.has('i')?1:0)-(b.has('g')?1:0);kisi.gx=T.MathUtils.clamp(gx,-1,1);kisi.gy=T.MathUtils.clamp(gy,-1,1);kisi.kos=jkos||b.has('k');dX+=((b.has('dr')?1:0)-(b.has('dl')?1:0))*dt*520;
 			const y=1-Math.exp(-dt*26),ax=dX*y,ay=dY*y;dX-=ax;dY-=ay;const du=kam.fov/65*.0032;kisi.yaw-=ax*du;kisi.pitch=T.MathUtils.clamp(kisi.pitch-ay*du,-1.35,1.35);kisi.guncelle(Math.min(.25,Math.max(1e-3,ham)));}
