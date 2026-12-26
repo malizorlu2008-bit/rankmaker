@@ -4,7 +4,8 @@ export function gorusKur(odalar,carp,G){
 	const ic=odalar.filter(o=>o.tur!=='dis'),v=new T.Vector3(),a=new T.Vector3(),b=new T.Vector3(),d=new T.Vector3(),ad={};for(const o of odalar)ad[o.ad]=o;
 	const icinde=(o,p,pay=0)=>o.kutular.some(k=>{v.copy(p).applyMatrix4(k.ters);return v.x>k.a.x-pay&&v.x<k.b.x+pay&&v.y>k.a.y-pay&&v.y<k.b.y+pay&&v.z>k.a.z-pay&&v.z<k.b.z+pay;});
 	const bul=(p,pay)=>{for(const o of ic)if(icinde(o,p,pay))return o;return null;};
-	const kume=L=>new Set(L.map(i=>ad[G.adlar[i]]).filter(Boolean)),disVar=s=>{for(const o of s)if(o.tur==='dis')return true;return false;};
+	// 'd_bs-3': d_bs'nin baska isik haritasindaki parcasi, onunla birlikte gorunur
+	const kume=L=>{const s=new Set(L.map(i=>ad[G.adlar[i]]).filter(Boolean));for(const o of odalar){const i=o.ad.indexOf('-');if(i>0&&s.has(ad[o.ad.slice(0,i)]))s.add(o);}return s;},disVar=s=>{for(const o of s)if(o.tur==='dis')return true;return false;};
 	for(const o of ic){const L=G?.oda?.[o.ad];o.gor=L?kume(L):new Set(odalar);o.gor.add(o);o.disGor=disVar(o.gor);}
 	const H=G?.hucre||8,hc=new Map(),hk=[];for(const k in G?.dis||{}){hc.set(k,kume(G.dis[k]));hk.push(k.split(',').map(Number));}
 	const hepsi=new Set(odalar),yakin=new Map();
