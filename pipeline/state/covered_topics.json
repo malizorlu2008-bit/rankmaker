@@ -530,41 +530,13 @@
     "GTA Moments",
     "Football Skills",
     "Call Of Duty Moments",
-    "Jet Ski Fail"
+    "Jet Ski Fail",
+    "Fall Guys",
+    "Toddler And Dog",
+    "Call Of Duty Moments",
+    "Horror Game Reaction"
   ],
   "uploads": [
-    {
-      "date": "2026-11-07",
-      "topic": "Wedding",
-      "title": "Ranking Best Wedding Fails",
-      "video_id": "watch?v=-73Yj6q8wb0",
-      "question": "Was #3 the worst fail or just pure bad luck? 😅",
-      "commented": true
-    },
-    {
-      "date": "2026-11-07",
-      "topic": "Roblox Moments",
-      "title": "Ranking Most Awkward Roblox Moments",
-      "video_id": "watch?v=ULU07HSz8Ew",
-      "question": "Be honest, was #3 really more awkward than #5? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-11-07",
-      "topic": "Freestyle Football",
-      "title": "Ranking Most Epic Freestyle Football Moments",
-      "video_id": "watch?v=Lh3M7ky6Fv4",
-      "question": "Be honest, was #4's footwork really better than #1's tackle? ⚽",
-      "commented": true
-    },
-    {
-      "date": "2026-11-07",
-      "topic": "Minecraft Moments",
-      "title": "Ranking Most Unexpected Minecraft Moments",
-      "video_id": "watch?v=5v_QxffscxM",
-      "question": "Be honest, was clip #1 or #3 the most unexpected moment? 🤔",
-      "commented": true
-    },
     {
       "date": "2026-11-08",
       "topic": "Puppy Moments",
@@ -4312,11 +4284,262 @@
         }
       ],
       "commented": true
+    },
+    {
+      "date": "2026-12-27",
+      "topic": "Fall Guys",
+      "title": "Ranking Most Epic Fall Guys Moments",
+      "video_id": "watch?v=t3IZ6advySE",
+      "question": "Be honest, was #1 actually the most epic moment?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.01,
+          "surek": 0.507,
+          "ritim": 0.347,
+          "skor": 0.355,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@mrkeroro10/video/7119473122910227717"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 6.5,
+          "mute": true,
+          "link": "https://www.tiktok.com/@jgcruz3d/video/6876471400085884162"
+        },
+        {
+          "ofset": 16.5,
+          "sure": 9.95,
+          "mute": false,
+          "tonal": 0.007,
+          "surek": 0.746,
+          "ritim": 0.445,
+          "skor": 0.487,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@nanacool8/video/7113215356772142382"
+        },
+        {
+          "ofset": 26.45,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.005,
+          "surek": 0.483,
+          "ritim": 0.329,
+          "skor": 0.335,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@one_shot_gurl/video/6880582521143168261"
+        },
+        {
+          "ofset": 36.45,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.002,
+          "surek": 0.49,
+          "ritim": 0.26,
+          "skor": 0.303,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@mrkeroro10/video/7091720159311695110"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "topic": "Toddler And Dog",
+      "title": "Ranking Most Epic Toddler And Dog Moments",
+      "video_id": "watch?v=JxnLTrMXp0c",
+      "question": "Was #3 actually the most epic moment or was it robbed?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.6,
+          "ritim": 0.165,
+          "skor": 0.293,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@adorablekidsworld/video/7569354942142598431"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 9.11,
+          "mute": false,
+          "tonal": 0.346,
+          "surek": 0.769,
+          "ritim": 0.759,
+          "skor": 0.657,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@maximusandmorpheusbb/video/7346579459429993759"
+        },
+        {
+          "ofset": 19.11,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.765,
+          "ritim": 0.384,
+          "skor": 0.46,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@theguiltygolden/video/7416529946341920043"
+        },
+        {
+          "ofset": 29.11,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.195,
+          "surek": 0.452,
+          "ritim": 0.11,
+          "skor": 0.291,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@prodogaus/video/7150869269478247681"
+        },
+        {
+          "ofset": 39.11,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.362,
+          "ritim": 0.154,
+          "skor": 0.204,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@alyssa.rigby/video/7244380046343851307"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "topic": "Call Of Duty Moments",
+      "title": "Ranking Wildest Call Of Duty Moments",
+      "video_id": "watch?v=fSJa7kwxlQk",
+      "question": "Be honest, was #1 actually the wildest moment?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.673,
+          "ritim": 0.511,
+          "skor": 0.485,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@eavscc/video/7466925569406536962"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.002,
+          "surek": 0.818,
+          "ritim": 0.611,
+          "skor": 0.537,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@azice.ae/video/7698037560580246806"
+        },
+        {
+          "ofset": 20.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.698,
+          "ritim": 0.464,
+          "skor": 0.476,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@sv.alyonaaaaa/video/7631587663207828768"
+        },
+        {
+          "ofset": 30.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.715,
+          "ritim": 0.78,
+          "skor": 0.5,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@swg_i/video/7569600540405959944"
+        },
+        {
+          "ofset": 40.0,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.737,
+          "ritim": 0.567,
+          "skor": 0.508,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@adlerqvr/video/7226369748404063515"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "topic": "Horror Game Reaction",
+      "title": "Ranking Most Unexpected Horror Game Moments",
+      "video_id": "watch?v=LeqYttTmdJI",
+      "question": "Did #1 deserve the top spot or did #4 take it? 🤔",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 7.4,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.494,
+          "ritim": 0.477,
+          "skor": 0.411,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@justcee_breezly/video/7416763119160102175"
+        },
+        {
+          "ofset": 7.4,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.725,
+          "ritim": 0.057,
+          "skor": 0.282,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@dread_tt/video/7722642602100624653"
+        },
+        {
+          "ofset": 17.4,
+          "sure": 7.67,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.444,
+          "ritim": 0.236,
+          "skor": 0.274,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@thatonesudo_/video/7509614594139213112"
+        },
+        {
+          "ofset": 25.07,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.338,
+          "ritim": 0.137,
+          "skor": 0.187,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@iarise/video/7723024771344125197"
+        },
+        {
+          "ofset": 35.07,
+          "sure": 6.67,
+          "mute": false,
+          "tonal": 0.011,
+          "surek": 0.689,
+          "ritim": 0.255,
+          "skor": 0.373,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@roblox_kid_10/video/7378817836979916065"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "slots": [
       "18:00",
       "19:00",
@@ -4324,6 +4547,6 @@
       "21:00"
     ]
   },
-  "hook_index": 25,
+  "hook_index": 1,
   "part_two_queue": []
 }
