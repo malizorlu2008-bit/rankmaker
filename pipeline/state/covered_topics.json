@@ -534,41 +534,13 @@
     "Fall Guys",
     "Toddler And Dog",
     "Call Of Duty Moments",
-    "Horror Game Reaction"
+    "Horror Game Reaction",
+    "GTA Moments",
+    "Wedding",
+    "Football Skills",
+    "Toddler And Dog"
   ],
   "uploads": [
-    {
-      "date": "2026-11-08",
-      "topic": "Puppy Moments",
-      "title": "Ranking Funniest Puppy Moments",
-      "video_id": "watch?v=Ak5n_bo8vvk",
-      "question": "Did clip #1 really deserve the top spot, or was the tiny howling pup robbed? 🐶",
-      "commented": true
-    },
-    {
-      "date": "2026-11-08",
-      "topic": "Fortnite Moments",
-      "title": "Ranking Most Epic Fortnite Moments",
-      "video_id": "watch?v=rHzZk0xwvF0",
-      "question": "Which clip actually deserved the #1 spot? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-11-08",
-      "topic": "Scared Cat",
-      "title": "Ranking Funniest Scared Cat Moments",
-      "video_id": "watch?v=rbNk-GB76Uw",
-      "question": "Which cat deserved #1: the screamer or the broken one? 😂",
-      "commented": true
-    },
-    {
-      "date": "2026-11-08",
-      "topic": "Wedding",
-      "title": "Ranking Most Epic Wedding Fails",
-      "video_id": "watch?v=xRGYgLwiNf4",
-      "question": "Did the confetti disaster deserve #1 or was the veil fail worse?",
-      "commented": true
-    },
     {
       "date": "2026-11-09",
       "topic": "Scared Cat",
@@ -4539,11 +4511,237 @@
         }
       ],
       "commented": true
+    },
+    {
+      "date": "2026-12-28",
+      "topic": "GTA Moments",
+      "title": "Ranking Wildest GTA Moments",
+      "video_id": "watch?v=S1vJo82BvoQ",
+      "question": "Be honest, did #1 or #3 deserve the top spot?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.93,
+          "ritim": 0.79,
+          "skor": 0.575,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@lemonxjamal/video/7721353742724959501"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.042,
+          "surek": 0.941,
+          "ritim": 0.316,
+          "skor": 0.505,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@ryan.sm08/video/7709890039773252867"
+        },
+        {
+          "ofset": 20.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.417,
+          "ritim": 0.348,
+          "skor": 0.32,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@humblyace/video/7698187188382518542"
+        },
+        {
+          "ofset": 30.0,
+          "sure": 5.6,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.443,
+          "ritim": 0.236,
+          "skor": 0.273,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@gmantonzyt/video/7007866144782617862"
+        },
+        {
+          "ofset": 35.6,
+          "sure": 6.0,
+          "mute": true,
+          "link": "https://www.tiktok.com/@pacoy1357/video/7719232741929192726"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "topic": "Wedding",
+      "title": "Ranking Most Savage Wedding Fails",
+      "video_id": "watch?v=N3HHguV1bLk",
+      "question": "Be honest, was the tesla crash #1 or did the cake thief deserve it?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.67,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.902,
+          "ritim": 0.53,
+          "skor": 0.566,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@millanovabridal/video/7721097806877969671"
+        },
+        {
+          "ofset": 9.67,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.845,
+          "ritim": 0.181,
+          "skor": 0.386,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@zzzsharon/video/7509544229421567274"
+        },
+        {
+          "ofset": 19.67,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.638,
+          "ritim": 0.412,
+          "skor": 0.43,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@nutregi/video/7722326402275724552"
+        },
+        {
+          "ofset": 29.67,
+          "sure": 5.67,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.636,
+          "ritim": 0.416,
+          "skor": 0.431,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@daveandlace/video/7718064470525791540"
+        },
+        {
+          "ofset": 35.33,
+          "sure": 9.07,
+          "mute": true,
+          "link": "https://www.tiktok.com/@magicalmadiz/video/7611695851873815822"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "topic": "Football Skills",
+      "title": "Ranking Weirdest Football Skills",
+      "video_id": "watch?v=btqKJt2jUUA",
+      "question": "Be honest, was #1 actually useful or pure cap? 🤔",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 6.23,
+          "mute": false,
+          "tonal": 0.011,
+          "surek": 0.811,
+          "ritim": 0.245,
+          "skor": 0.411,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@the.footyboy/video/7694341647437499680"
+        },
+        {
+          "ofset": 6.23,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.501,
+          "ritim": 0.151,
+          "skor": 0.251,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@dribblecoach/video/7626389394005560609"
+        },
+        {
+          "ofset": 16.23,
+          "sure": 5.7,
+          "mute": false,
+          "tonal": 0.017,
+          "surek": 0.624,
+          "ritim": 0.363,
+          "skor": 0.407,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@freestyleralex/video/7525778031277919510"
+        },
+        {
+          "ofset": 21.93,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.014,
+          "surek": 0.939,
+          "ritim": 0.07,
+          "skor": 0.369,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@imanalam._/video/7694303640974150944"
+        },
+        {
+          "ofset": 31.93,
+          "sure": 7.87,
+          "mute": false,
+          "tonal": 0.025,
+          "surek": 0.668,
+          "ritim": 0.031,
+          "skor": 0.259,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@iwii003/video/7286805551407729953"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "topic": "Toddler And Dog",
+      "title": "Ranking Most Epic Toddler And Dog Moments",
+      "video_id": "watch?v=ysudJxbkc0U",
+      "question": "Be honest, did #2 deserve the #1 spot, or was #4 sweeter? 👇",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 5.1,
+          "mute": true,
+          "link": "https://www.tiktok.com/@kayy_sanders/video/7160688965950000430"
+        },
+        {
+          "ofset": 5.1,
+          "sure": 10,
+          "mute": true,
+          "link": "https://www.tiktok.com/@thearellanofamily_/video/7194952787195694378"
+        },
+        {
+          "ofset": 15.1,
+          "sure": 9.96,
+          "mute": true,
+          "link": "https://www.tiktok.com/@grandtetonbullies/video/6972558528993168646"
+        },
+        {
+          "ofset": 25.06,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.756,
+          "ritim": 0.119,
+          "skor": 0.324,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@bluethebullyandherbabies/video/7191483977218182405"
+        },
+        {
+          "ofset": 35.06,
+          "sure": 9.51,
+          "mute": true,
+          "link": "https://www.tiktok.com/@grandtetonbullies/video/7104104645689380142"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "slots": [
       "18:00",
       "19:00",
@@ -4551,6 +4749,6 @@
       "21:00"
     ]
   },
-  "hook_index": 1,
+  "hook_index": 5,
   "part_two_queue": []
 }

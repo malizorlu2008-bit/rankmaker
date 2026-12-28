@@ -1,13 +1,13 @@
 {
   "tarih": "2026-12-28",
   "pencere_gun": 60,
-  "kanal_orani": 52.7,
-  "olculen_video": 150,
+  "kanal_orani": 52.2,
+  "olculen_video": 146,
   "konular": {
     "Rocket League Moments": 77.3,
     "Football Skills": 61.8,
-    "Fortnite Moments": 61.6,
-    "Wedding": 50.2,
+    "Fortnite Moments": 62.6,
+    "Wedding": 54.6,
     "Cow Moments": 47.5,
     "CS2 Moments": 60.3,
     "Call Of Duty Moments": 50.0,
@@ -19,10 +19,10 @@
     "Cat Jump Moments": 48.4,
     "Lethal Company": 62.5,
     "Capybara": 36.6,
-    "Puppy Moments": 56.9,
     "Animals Being Derps": 37.8,
     "Horror Game Reaction": 40.2,
-    "Scared Cat": 56.0,
+    "Scared Cat": 54.5,
+    "Puppy Moments": 55.9,
     "Dog Zoomies": 57.0,
     "Valorant Moments": 48.1,
     "Roblox Moments": 44.8,
@@ -239,12 +239,6 @@
       "saniye": 18.0,
       "izlenme": 5712
     },
-    "Ak5n_bo8vvk": {
-      "konu": "Puppy Moments",
-      "oran": 63.3,
-      "saniye": 27.0,
-      "izlenme": 5698
-    },
     "WXAUBII-KIQ": {
       "konu": "Raccoon Stealing",
       "oran": 49.5,
@@ -268,12 +262,6 @@
       "oran": 74.5,
       "saniye": 35.0,
       "izlenme": 5268
-    },
-    "rbNk-GB76Uw": {
-      "konu": "Scared Cat",
-      "oran": 65.0,
-      "saniye": 24.0,
-      "izlenme": 5016
     },
     "qfP68DIMsc4": {
       "konu": "Scared Cat",
@@ -605,12 +593,6 @@
       "saniye": 26.0,
       "izlenme": 1775
     },
-    "xRGYgLwiNf4": {
-      "konu": "Wedding",
-      "oran": 43.9,
-      "saniye": 18.0,
-      "izlenme": 1698
-    },
     "mn2nCmcS9Ok": {
       "konu": "Wedding",
       "oran": 45.9,
@@ -712,12 +694,6 @@
       "oran": 74.4,
       "saniye": 37.0,
       "izlenme": 1348
-    },
-    "rHzZk0xwvF0": {
-      "konu": "Fortnite Moments",
-      "oran": 57.7,
-      "saniye": 23.0,
-      "izlenme": 1296
     },
     "yvViy9SKfHk": {
       "konu": "Football Skills",
