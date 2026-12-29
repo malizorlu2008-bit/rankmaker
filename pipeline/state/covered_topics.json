@@ -538,41 +538,13 @@
     "GTA Moments",
     "Wedding",
     "Football Skills",
-    "Toddler And Dog"
+    "Toddler And Dog",
+    "Rocket League Moments",
+    "Freestyle Football",
+    "Jet Ski Fail",
+    "Capybara"
   ],
   "uploads": [
-    {
-      "date": "2026-11-09",
-      "topic": "Scared Cat",
-      "title": "Ranking Craziest Scared Cat Moments",
-      "video_id": "watch?v=qfP68DIMsc4",
-      "question": "Be honest, which clip was actually the craziest? 😳",
-      "commented": true
-    },
-    {
-      "date": "2026-11-09",
-      "topic": "Rocket League Moments",
-      "title": "Ranking Most Unreal Rocket League Moments",
-      "video_id": "watch?v=-yUNvPPSn_w",
-      "question": "Which clip was the most unreal, #4 or #5? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-11-09",
-      "topic": "Cat Jump Moments",
-      "title": "Ranking Funniest Cat Jump Moments",
-      "video_id": "watch?v=WyKzj2OZ7fw",
-      "question": "Be honest, did #4 or #1 have the funniest jump fail? 😼",
-      "commented": true
-    },
-    {
-      "date": "2026-11-09",
-      "topic": "Valorant Moments",
-      "title": "Ranking Craziest Valorant Moments",
-      "video_id": "watch?v=RTiwpHXhwO4",
-      "question": "Be honest, was #3 or #5 the craziest Valorant moment? 💀",
-      "commented": true
-    },
     {
       "date": "2026-11-10",
       "topic": "Puppy Moments",
@@ -4741,11 +4713,242 @@
         }
       ],
       "commented": true
+    },
+    {
+      "date": "2026-12-29",
+      "topic": "Rocket League Moments",
+      "title": "Ranking Most Savage Rocket League Moments",
+      "video_id": "watch?v=55ZXiHcOGHE",
+      "question": "Was #1 actually the most savage moment here? 💀",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.016,
+          "surek": 0.631,
+          "ritim": 0.389,
+          "skor": 0.422,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@xwasdfunk/video/7664705179719109901"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 9.0,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.683,
+          "ritim": 0.415,
+          "skor": 0.447,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@chozen.c/video/7664223504383937824"
+        },
+        {
+          "ofset": 19.0,
+          "sure": 6.2,
+          "mute": false,
+          "tonal": 0.015,
+          "surek": 0.656,
+          "ritim": 0.155,
+          "skor": 0.313,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@rocketleaguegamelancer/video/7210866932000492805"
+        },
+        {
+          "ofset": 25.2,
+          "sure": 6.3,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.586,
+          "ritim": 0.04,
+          "skor": 0.225,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@_eastmond_/video/7269945442480196870"
+        },
+        {
+          "ofset": 31.5,
+          "sure": 6.87,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.868,
+          "ritim": 0.467,
+          "skor": 0.538,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@7scarrr/video/7575557546300149010"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "topic": "Freestyle Football",
+      "title": "Ranking Most Awkward Freestyle Football Moments",
+      "video_id": "watch?v=1Na39Rjdono",
+      "question": "Was #5 faking an injury or is #4 praying worse? 💀",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.97,
+          "mute": true,
+          "link": "https://www.tiktok.com/@studio.ai.malaya/video/7608918051647507732"
+        },
+        {
+          "ofset": 9.97,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.555,
+          "ritim": 0.296,
+          "skor": 0.342,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@streetballers_official/video/7548030646921202966"
+        },
+        {
+          "ofset": 19.93,
+          "sure": 9.2,
+          "mute": false,
+          "tonal": 0.027,
+          "surek": 0.662,
+          "ritim": 0.281,
+          "skor": 0.383,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@asistanaliz/video/7145829510502419714"
+        },
+        {
+          "ofset": 29.13,
+          "sure": 9.13,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.428,
+          "ritim": 0.183,
+          "skor": 0.241,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@br.coaching.prive/video/7711433844066438433"
+        },
+        {
+          "ofset": 38.27,
+          "sure": 8.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.732,
+          "ritim": 0.362,
+          "skor": 0.438,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@majkafreestyle/video/7645730941956017430"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "topic": "Jet Ski Fail",
+      "title": "Ranking Wildest Jet Ski Fails",
+      "video_id": "watch?v=qfO16oJ1fbQ",
+      "question": "Which fail actually deserved the number one spot?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.97,
+          "mute": true,
+          "link": "https://www.tiktok.com/@adriiigarcia11/video/7652073914603949326"
+        },
+        {
+          "ofset": 9.97,
+          "sure": 9.67,
+          "mute": false,
+          "tonal": 0.238,
+          "surek": 0.796,
+          "ritim": 0.516,
+          "skor": 0.624,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@jeanne_rousseau/video/7721036746326101281"
+        },
+        {
+          "ofset": 19.63,
+          "sure": 10,
+          "mute": true,
+          "link": "https://www.tiktok.com/@username7342836/video/7659729272738696456"
+        },
+        {
+          "ofset": 29.63,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.623,
+          "ritim": 0.309,
+          "skor": 0.373,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@benjamin.gregson/video/7719115338549447943"
+        },
+        {
+          "ofset": 39.63,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.727,
+          "ritim": 0.37,
+          "skor": 0.439,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@username7342836/video/7648963763340578066"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "topic": "Capybara",
+      "title": "Ranking Wildest Capybara Moments",
+      "video_id": "watch?v=642doEVZKnE",
+      "question": "Which capybara moment actually deserved the #1 spot?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.97,
+          "mute": true,
+          "link": "https://www.tiktok.com/@frankiecapybara/video/7451959414518598929"
+        },
+        {
+          "ofset": 9.97,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.065,
+          "surek": 0.86,
+          "ritim": 0.411,
+          "skor": 0.533,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@capypark/video/7703466585641504032"
+        },
+        {
+          "ofset": 19.97,
+          "sure": 9.27,
+          "mute": true,
+          "link": "https://www.tiktok.com/@kern671/video/7709165003655367949"
+        },
+        {
+          "ofset": 29.23,
+          "sure": 9.27,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.456,
+          "ritim": 0.231,
+          "skor": 0.275,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@tippi_blossom/video/7688111225556733206"
+        },
+        {
+          "ofset": 38.5,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.592,
+          "ritim": 0.508,
+          "skor": 0.457,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@dancing_capybaras/video/7494021169264348446"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "slots": [
       "18:00",
       "19:00",
@@ -4753,6 +4956,6 @@
       "21:00"
     ]
   },
-  "hook_index": 5,
+  "hook_index": 9,
   "part_two_queue": []
 }
