@@ -542,41 +542,13 @@
     "Rocket League Moments",
     "Freestyle Football",
     "Jet Ski Fail",
-    "Capybara"
+    "Capybara",
+    "Horror Game Reaction",
+    "Capybara",
+    "Minecraft Moments",
+    "Valorant Moments"
   ],
   "uploads": [
-    {
-      "date": "2026-11-10",
-      "topic": "Puppy Moments",
-      "title": "Ranking Most Unexpected Puppy Moments",
-      "video_id": "watch?v=Cpyp9BHIS1Q",
-      "question": "Be honest, was #2 or #5 the most relatable moment? 🐶",
-      "commented": true
-    },
-    {
-      "date": "2026-11-10",
-      "topic": "Fortnite Moments",
-      "title": "Ranking Weirdest Fortnite Moments",
-      "video_id": "watch?v=XJgVeu-Olvs",
-      "question": "Which moment deserved #1: the roadkill or the random slingshot death? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-11-10",
-      "topic": "Horse Moments",
-      "title": "Ranking Most Epic Horse Moments",
-      "video_id": "watch?v=1utTltVwIsQ",
-      "question": "Be honest, did #3 or #4 deserve the #1 spot? 🐴",
-      "commented": true
-    },
-    {
-      "date": "2026-11-10",
-      "topic": "Wedding",
-      "title": "Ranking Most Painful Wedding Fails",
-      "video_id": "watch?v=MnL7aXao2lE",
-      "question": "Did the cash carpet really deserve #1 or was the dog clip better? 💍",
-      "commented": true
-    },
     {
       "date": "2026-11-11",
       "topic": "Wedding",
@@ -4948,11 +4920,267 @@
         }
       ],
       "commented": true
+    },
+    {
+      "date": "2026-12-30",
+      "topic": "Horror Game Reaction",
+      "title": "Ranking Wildest Horror Game Moments",
+      "video_id": "watch?v=ktr7EgKxaNc",
+      "question": "Be honest, did #2 or #3 deserve the #1 spot? 💀",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.838,
+          "ritim": 0.403,
+          "skor": 0.495,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@byduck.studiogames/video/7724070502330912033"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.981,
+          "ritim": 0.71,
+          "skor": 0.593,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@juliliketogetoit/video/7724806736544075039"
+        },
+        {
+          "ofset": 19.97,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.983,
+          "ritim": 0.695,
+          "skor": 0.594,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@brochahoe/video/7724556473841290510"
+        },
+        {
+          "ofset": 29.97,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.689,
+          "ritim": 0.497,
+          "skor": 0.489,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@itschicken1_/video/7724795878833163550"
+        },
+        {
+          "ofset": 39.97,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.01,
+          "surek": 0.557,
+          "ritim": 0.148,
+          "skor": 0.273,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@3kkst4cii/video/7720716529158901025"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "topic": "Capybara",
+      "title": "Ranking Most Awkward Capybara Moments",
+      "video_id": "watch?v=exyDjvwdknM",
+      "question": "Which awkward moment deserved the #1 spot?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.105,
+          "surek": 0.904,
+          "ritim": 0.241,
+          "skor": 0.479,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@olliethecapybara/video/7640141689700551967"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.023,
+          "surek": 0.577,
+          "ritim": 0.635,
+          "skor": 0.461,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@drtralala/video/7493221347452112171"
+        },
+        {
+          "ofset": 19.97,
+          "sure": 7.45,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.529,
+          "ritim": 0.595,
+          "skor": 0.435,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@merzopakostno/video/7213041131968285954"
+        },
+        {
+          "ofset": 27.42,
+          "sure": 9.96,
+          "mute": false,
+          "tonal": 0.005,
+          "surek": 0.877,
+          "ritim": 0.427,
+          "skor": 0.522,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@kern671/video/7722200276517653774"
+        },
+        {
+          "ofset": 37.38,
+          "sure": 5.3,
+          "mute": false,
+          "tonal": 0.106,
+          "surek": 0.591,
+          "ritim": 0.416,
+          "skor": 0.457,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@joe_smith2002/video/7227998255110442266"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "topic": "Minecraft Moments",
+      "title": "Ranking Craziest Minecraft Moments",
+      "video_id": "watch?v=AEDgt4etJJQ",
+      "question": "Be honest, did clip #3 deserve to be #1?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.014,
+          "surek": 0.38,
+          "ritim": 0.111,
+          "skor": 0.194,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@ihainu/video/7722764610578746631"
+        },
+        {
+          "ofset": 10.0,
+          "sure": 6.0,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.823,
+          "ritim": 0.208,
+          "skor": 0.392,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@zkartt._/video/7721391475543674114"
+        },
+        {
+          "ofset": 16.0,
+          "sure": 5.87,
+          "mute": false,
+          "tonal": 0.038,
+          "surek": 0.783,
+          "ritim": 0.194,
+          "skor": 0.386,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@chedits__/video/7698074162400677150"
+        },
+        {
+          "ofset": 21.87,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.778,
+          "ritim": 0.331,
+          "skor": 0.438,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@zainigaming_minecarft/video/7599637743269956886"
+        },
+        {
+          "ofset": 31.87,
+          "sure": 9.77,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.585,
+          "ritim": 0.438,
+          "skor": 0.424,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@noyt/video/7721165457373302024"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "topic": "Valorant Moments",
+      "title": "Ranking Wildest Valorant Moments",
+      "video_id": "watch?v=fPSsU_IMxcc",
+      "question": "Be honest, did #1 deserve the top spot or was #4 wilder?",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.93,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.655,
+          "ritim": 0.556,
+          "skor": 0.479,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@griffinfp/video/7272793572779248938"
+        },
+        {
+          "ofset": 9.93,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.358,
+          "ritim": 0.111,
+          "skor": 0.181,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@griffinfp/video/7278839709013527839"
+        },
+        {
+          "ofset": 19.93,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.002,
+          "surek": 0.612,
+          "ritim": 0.03,
+          "skor": 0.23,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@lishyylishy/video/7645298745717886229"
+        },
+        {
+          "ofset": 29.9,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.757,
+          "ritim": 0.267,
+          "skor": 0.398,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@ttv.sfxgigi/video/7683483876567551262"
+        },
+        {
+          "ofset": 39.87,
+          "sure": 6.13,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.696,
+          "ritim": 0.233,
+          "skor": 0.36,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@b1itzd/video/7640397443112258834"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "slots": [
       "18:00",
       "19:00",
@@ -4960,6 +5188,6 @@
       "21:00"
     ]
   },
-  "hook_index": 9,
+  "hook_index": 13,
   "part_two_queue": []
 }
