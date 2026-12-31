@@ -546,41 +546,13 @@
     "Horror Game Reaction",
     "Capybara",
     "Minecraft Moments",
-    "Valorant Moments"
+    "Valorant Moments",
+    "Rocket League Moments",
+    "Capybara",
+    "Horror Game Reaction",
+    "Wedding"
   ],
   "uploads": [
-    {
-      "date": "2026-11-11",
-      "topic": "Wedding",
-      "title": "Ranking Weirdest Wedding Fails",
-      "video_id": "watch?v=fHLfqGthyzA",
-      "question": "Be honest, did the kid in #3 ruin the wedding or make it better? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-11-11",
-      "topic": "GTA Moments",
-      "title": "Ranking Most Savage GTA Moments",
-      "video_id": "watch?v=rokKI8CCpJg",
-      "question": "Be honest, did #2 deserve the #1 spot or was #5 better? 💀",
-      "commented": true
-    },
-    {
-      "date": "2026-11-11",
-      "topic": "Cow Moments",
-      "title": "Ranking Most Savage Cow Moments",
-      "video_id": "watch?v=fpjwcGVnYbw",
-      "question": "Which clip deserved #1: the purring cow or the haircut? 🤔",
-      "commented": true
-    },
-    {
-      "date": "2026-11-11",
-      "topic": "Golf Fail",
-      "title": "Ranking Most Awkward Golf Fails",
-      "video_id": "watch?v=-2QyVkjRHks",
-      "question": "Be honest, was #3 or #5 the worse fail? ⛳",
-      "commented": true
-    },
     {
       "date": "2026-11-12",
       "topic": "Horse Moments",
@@ -5180,11 +5152,237 @@
         }
       ],
       "commented": true
+    },
+    {
+      "date": "2026-12-31",
+      "topic": "Rocket League Moments",
+      "title": "Ranking Most Awkward Rocket League Moments",
+      "video_id": "watch?v=mESfB3A5t9s",
+      "question": "Was #3's lag replay or #5's wall bonk more painful? 💀",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 7.73,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.622,
+          "ritim": 0.364,
+          "skor": 0.399,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@dove_rl_/video/7645040496070380813"
+        },
+        {
+          "ofset": 7.73,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.598,
+          "ritim": 0.159,
+          "skor": 0.289,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@indefachados/video/7710472832320392480"
+        },
+        {
+          "ofset": 17.7,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.598,
+          "ritim": 0.647,
+          "skor": 0.459,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@rl_blik/video/7626408573496462614"
+        },
+        {
+          "ofset": 27.7,
+          "sure": 9.4,
+          "mute": false,
+          "tonal": 0.707,
+          "surek": 0.899,
+          "ritim": 0.477,
+          "skor": 0.836,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@missmachotv/video/7712292540887715085"
+        },
+        {
+          "ofset": 37.1,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.021,
+          "surek": 0.652,
+          "ritim": 0.161,
+          "skor": 0.317,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@karboblider/video/7648416569013439758"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "topic": "Capybara",
+      "title": "Ranking Most Awkward Capybara Moments",
+      "video_id": "watch?v=hGjidIwCP-Y",
+      "question": "Be honest, was #1 really the most awkward capybara moment? 🤔",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 7.33,
+          "mute": false,
+          "tonal": 0.058,
+          "surek": 0.78,
+          "ritim": 0.405,
+          "skor": 0.499,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@eveoart/video/7508443371711499562"
+        },
+        {
+          "ofset": 7.33,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.674,
+          "ritim": 0.68,
+          "skor": 0.486,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@p4wless.._660/video/7678185858679180575"
+        },
+        {
+          "ofset": 17.33,
+          "sure": 9.98,
+          "mute": false,
+          "tonal": 0.024,
+          "surek": 0.582,
+          "ritim": 0.186,
+          "skor": 0.306,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@capisean_capisara/video/7697817558421916942"
+        },
+        {
+          "ofset": 27.32,
+          "sure": 10,
+          "mute": true,
+          "link": "https://www.tiktok.com/@mummy_rubi/video/7690124680123976978"
+        },
+        {
+          "ofset": 37.32,
+          "sure": 5.4,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.552,
+          "ritim": 0.579,
+          "skor": 0.443,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@themushypeas/video/7591669372523941122"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "topic": "Horror Game Reaction",
+      "title": "Ranking Most Awkward Horror Game Moments",
+      "video_id": "watch?v=BICEYWndKGY",
+      "question": "Was #1 really the most awkward or did #4 get robbed? 💀",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.56,
+          "ritim": 0.497,
+          "skor": 0.445,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@budd9.mp3/video/7724376235211541790"
+        },
+        {
+          "ofset": 9.97,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.836,
+          "ritim": 0.393,
+          "skor": 0.489,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@itsaaron.tm8/video/7724531665711779085"
+        },
+        {
+          "ofset": 19.97,
+          "sure": 10,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.738,
+          "ritim": 0.212,
+          "skor": 0.364,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@cutiest_cataki2012/video/7722350889465416981"
+        },
+        {
+          "ofset": 29.97,
+          "sure": 9.97,
+          "mute": false,
+          "tonal": 0.0,
+          "surek": 0.827,
+          "ritim": 0.344,
+          "skor": 0.461,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@traced2nel/video/7724943618653293855"
+        },
+        {
+          "ofset": 39.93,
+          "sure": 8.1,
+          "mute": true,
+          "link": "https://www.tiktok.com/@laverne.spams/video/7721061187764391189"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "topic": "Wedding",
+      "title": "Ranking Craziest Wedding Fails",
+      "video_id": "watch?v=krPkxa0MS4Y",
+      "question": "Which clip was the biggest red flag, #2 or #5? 🚩",
+      "klip_muzik": [
+        {
+          "ofset": 0.0,
+          "sure": 9.97,
+          "mute": true,
+          "link": "https://www.tiktok.com/@plasticamie/video/7398605804447747360"
+        },
+        {
+          "ofset": 9.97,
+          "sure": 10,
+          "mute": true,
+          "link": "https://www.tiktok.com/@nicoleisaacsofficial/video/7500721090474347806"
+        },
+        {
+          "ofset": 19.97,
+          "sure": 6.53,
+          "mute": false,
+          "tonal": 0.17,
+          "surek": 0.96,
+          "ritim": 0.276,
+          "skor": 0.542,
+          "sessiz": false,
+          "link": "https://www.tiktok.com/@ariellljansen/video/7633010489500454165"
+        },
+        {
+          "ofset": 26.5,
+          "sure": 9.4,
+          "mute": true,
+          "link": "https://www.tiktok.com/@millanovabridal/video/7707669145529142534"
+        },
+        {
+          "ofset": 35.9,
+          "sure": 10,
+          "mute": true,
+          "link": "https://www.tiktok.com/@desindetail/video/6836363427586247941"
+        }
+      ]
     }
   ],
   "satisfying_index": 10,
   "filled_slots": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "slots": [
       "18:00",
       "19:00",
@@ -5192,6 +5390,6 @@
       "21:00"
     ]
   },
-  "hook_index": 13,
+  "hook_index": 17,
   "part_two_queue": []
 }

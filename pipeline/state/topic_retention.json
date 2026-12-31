@@ -2,18 +2,18 @@
   "tarih": "2026-12-31",
   "pencere_gun": 60,
   "kanal_orani": 50.8,
-  "olculen_video": 144,
+  "olculen_video": 140,
   "konular": {
     "Rocket League Moments": 77.4,
     "Football Skills": 61.8,
     "Fortnite Moments": 63.6,
-    "Wedding": 45.9,
-    "Cow Moments": 47.5,
+    "Wedding": 44.2,
+    "Cow Moments": 50.8,
     "CS2 Moments": 60.3,
     "Call Of Duty Moments": 49.9,
     "Freestyle Football": 61.0,
     "Minecraft Moments": 54.3,
-    "GTA Moments": 43.6,
+    "GTA Moments": 46.5,
     "Horse Moments": 53.1,
     "Raccoon Stealing": 44.5,
     "Lethal Company": 62.5,
@@ -147,12 +147,6 @@
       "oran": 57.6,
       "saniye": 28.0,
       "izlenme": 8129
-    },
-    "fpjwcGVnYbw": {
-      "konu": "Cow Moments",
-      "oran": 47.0,
-      "saniye": 18.0,
-      "izlenme": 7970
     },
     "hBpmfUEaaMw": {
       "konu": "Fortnite Moments",
@@ -358,12 +352,6 @@
       "saniye": 25.0,
       "izlenme": 3044
     },
-    "-2QyVkjRHks": {
-      "konu": "Golf Fail",
-      "oran": 58.5,
-      "saniye": 21.0,
-      "izlenme": 3038
-    },
     "EndlWMFznyQ": {
       "konu": "GTA Moments",
       "oran": 37.5,
@@ -405,12 +393,6 @@
       "oran": 72.7,
       "saniye": 30.0,
       "izlenme": 2615
-    },
-    "fHLfqGthyzA": {
-      "konu": "Wedding",
-      "oran": 54.6,
-      "saniye": 24.0,
-      "izlenme": 2574
     },
     "i_5OFgQjdnI": {
       "konu": "Freestyle Football",
@@ -471,12 +453,6 @@
       "oran": 54.8,
       "saniye": 25.0,
       "izlenme": 2133
-    },
-    "rokKI8CCpJg": {
-      "konu": "GTA Moments",
-      "oran": 40.9,
-      "saniye": 18.0,
-      "izlenme": 2132
     },
     "NOAVZhB0iL4": {
       "konu": "Fortnite Moments",
