@@ -1,56 +1,50 @@
 {
-  "tarih": "2026-12-31",
+  "tarih": "2027-01-01",
   "pencere_gun": 60,
-  "kanal_orani": 50.8,
-  "olculen_video": 140,
+  "kanal_orani": 50.5,
+  "olculen_video": 137,
   "konular": {
-    "Rocket League Moments": 77.4,
+    "Rocket League Moments": 79.3,
     "Football Skills": 61.8,
     "Fortnite Moments": 63.6,
-    "Wedding": 44.2,
     "Cow Moments": 50.8,
     "CS2 Moments": 60.3,
     "Call Of Duty Moments": 49.9,
     "Freestyle Football": 61.0,
     "Minecraft Moments": 54.3,
-    "GTA Moments": 46.5,
-    "Horse Moments": 53.1,
+    "GTA Moments": 50.5,
     "Raccoon Stealing": 44.5,
     "Lethal Company": 62.5,
     "Capybara": 36.6,
     "Animals Being Derps": 37.8,
-    "Horror Game Reaction": 56.5,
+    "Horror Game Reaction": 57.1,
+    "Wedding": 42.5,
     "Puppy Moments": 42.5,
     "Dog Zoomies": 57.0,
     "Valorant Moments": 47.6,
     "Roblox Moments": 44.8,
-    "Fall Guys": 60.0,
+    "Fall Guys": 61.0,
+    "Horse Moments": 49.7,
     "Football Fail": 36.0
   },
   "videolar": {
     "o-xqmg2UIzs": {
       "konu": "Rocket League Moments",
-      "oran": 76.8,
+      "oran": 76.6,
       "saniye": 34.0,
-      "izlenme": 572741
+      "izlenme": 581417
     },
     "6sA3DgsR8q0": {
       "konu": "Rocket League Moments",
       "oran": 79.3,
       "saniye": 33.0,
-      "izlenme": 416210
-    },
-    "fMdgD7_kYsY": {
-      "konu": "Rocket League Moments",
-      "oran": 77.4,
-      "saniye": 37.0,
-      "izlenme": 374822
+      "izlenme": 416232
     },
     "FdvCFHT4zCA": {
       "konu": "Rocket League Moments",
-      "oran": 84.6,
+      "oran": 85.0,
       "saniye": 38.0,
-      "izlenme": 143913
+      "izlenme": 151012
     },
     "UmZhitPkiXE": {
       "konu": "Football Skills",
@@ -62,13 +56,13 @@
       "konu": "Fortnite Moments",
       "oran": 89.0,
       "saniye": 40.0,
-      "izlenme": 29746
+      "izlenme": 29776
     },
-    "dDMGd3HCHdg": {
-      "konu": "Wedding",
-      "oran": 73.0,
+    "55ZXiHcOGHE": {
+      "konu": "Rocket League Moments",
+      "oran": 89.9,
       "saniye": 35.0,
-      "izlenme": 18977
+      "izlenme": 25603
     },
     "bGJ_e_pSrSg": {
       "konu": "Cow Moments",
@@ -80,13 +74,13 @@
       "konu": "CS2 Moments",
       "oran": 64.8,
       "saniye": 28.0,
-      "izlenme": 14408
+      "izlenme": 14409
     },
     "-dYHVUCw-2s": {
       "konu": "Call Of Duty Moments",
       "oran": 78.6,
       "saniye": 36.0,
-      "izlenme": 13498
+      "izlenme": 13502
     },
     "o0rdGQtmP9c": {
       "konu": "Fortnite Moments",
@@ -98,13 +92,13 @@
       "konu": "Cow Moments",
       "oran": 54.0,
       "saniye": 23.0,
-      "izlenme": 10930
+      "izlenme": 10933
     },
     "sXh_5DORA_w": {
       "konu": "Rocket League Moments",
       "oran": 76.1,
       "saniye": 28.0,
-      "izlenme": 10635
+      "izlenme": 10636
     },
     "6fM7TDV8mI0": {
       "konu": "Freestyle Football",
@@ -152,7 +146,7 @@
       "konu": "Fortnite Moments",
       "oran": 65.4,
       "saniye": 28.0,
-      "izlenme": 7431
+      "izlenme": 7432
     },
     "Q-LovDmc_Rs": {
       "konu": "Fortnite Moments",
@@ -177,12 +171,6 @@
       "oran": 61.7,
       "saniye": 25.0,
       "izlenme": 7201
-    },
-    "Nvn5DtyBnWM": {
-      "konu": "Horse Moments",
-      "oran": 59.1,
-      "saniye": 27.0,
-      "izlenme": 6591
     },
     "7sE6W7SUxDs": {
       "konu": "Raccoon Stealing",
@@ -212,7 +200,7 @@
       "konu": "Capybara",
       "oran": 43.8,
       "saniye": 18.0,
-      "izlenme": 5713
+      "izlenme": 5714
     },
     "WXAUBII-KIQ": {
       "konu": "Raccoon Stealing",
@@ -224,7 +212,7 @@
       "konu": "Capybara",
       "oran": 47.8,
       "saniye": 22.0,
-      "izlenme": 5526
+      "izlenme": 5528
     },
     "7ZL9xi368UM": {
       "konu": "Animals Being Derps",
@@ -234,9 +222,9 @@
     },
     "NaDOy4wJi8A": {
       "konu": "Horror Game Reaction",
-      "oran": 74.4,
+      "oran": 74.5,
       "saniye": 35.0,
-      "izlenme": 5269
+      "izlenme": 5281
     },
     "nu177brbRvw": {
       "konu": "Fortnite Moments",
@@ -288,9 +276,9 @@
     },
     "E8CLeDi2stU": {
       "konu": "Fortnite Moments",
-      "oran": 66.4,
+      "oran": 66.3,
       "saniye": 29.0,
-      "izlenme": 4015
+      "izlenme": 4024
     },
     "AvlbX0_kHKU": {
       "konu": "Cow Moments",
@@ -340,6 +328,12 @@
       "saniye": 20.0,
       "izlenme": 3112
     },
+    "LeqYttTmdJI": {
+      "konu": "Horror Game Reaction",
+      "oran": 74.1,
+      "saniye": 31.0,
+      "izlenme": 3111
+    },
     "G7wy2chYheQ": {
       "konu": "Minecraft Moments",
       "oran": 54.3,
@@ -388,12 +382,6 @@
       "saniye": 28.0,
       "izlenme": 2687
     },
-    "LeqYttTmdJI": {
-      "konu": "Horror Game Reaction",
-      "oran": 72.7,
-      "saniye": 30.0,
-      "izlenme": 2615
-    },
     "i_5OFgQjdnI": {
       "konu": "Freestyle Football",
       "oran": 71.0,
@@ -404,13 +392,13 @@
       "konu": "Fortnite Moments",
       "oran": 47.9,
       "saniye": 23.0,
-      "izlenme": 2380
+      "izlenme": 2381
     },
     "ZoT9uJFuOIQ": {
       "konu": "Rage Quit",
       "oran": 53.7,
       "saniye": 24.0,
-      "izlenme": 2306
+      "izlenme": 2309
     },
     "tb_mI6cmFKU": {
       "konu": "Rage Quit",
@@ -484,12 +472,6 @@
       "saniye": 13.0,
       "izlenme": 2022
     },
-    "2QqE74fojro": {
-      "konu": "GTA Moments",
-      "oran": 41.0,
-      "saniye": 19.0,
-      "izlenme": 1980
-    },
     "f3Go_Dopb70": {
       "konu": "Fall Guys",
       "oran": 73.7,
@@ -525,6 +507,12 @@
       "oran": 58.2,
       "saniye": 26.0,
       "izlenme": 1775
+    },
+    "wvxPhLBlTHI": {
+      "konu": "GTA Moments",
+      "oran": 50.5,
+      "saniye": 25.0,
+      "izlenme": 1695
     },
     "mn2nCmcS9Ok": {
       "konu": "Wedding",
@@ -579,12 +567,6 @@
       "oran": 30.3,
       "saniye": 14.0,
       "izlenme": 1527
-    },
-    "wvxPhLBlTHI": {
-      "konu": "GTA Moments",
-      "oran": 49.3,
-      "saniye": 24.0,
-      "izlenme": 1515
     },
     "08tWC4yzlZQ": {
       "konu": "Lethal Company",
@@ -864,9 +846,9 @@
     },
     "t3IZ6advySE": {
       "konu": "Fall Guys",
-      "oran": 60.0,
+      "oran": 61.0,
       "saniye": 28.0,
-      "izlenme": 285
+      "izlenme": 302
     }
   }
 }
