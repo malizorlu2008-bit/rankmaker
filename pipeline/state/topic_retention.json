@@ -1,16 +1,16 @@
 {
   "tarih": "2027-01-02",
   "pencere_gun": 60,
-  "kanal_orani": 50.7,
-  "olculen_video": 139,
+  "kanal_orani": 49.5,
+  "olculen_video": 135,
   "konular": {
-    "Rocket League Moments": 79.3,
+    "Rocket League Moments": 80.7,
     "Football Skills": 61.8,
     "Fortnite Moments": 63.6,
-    "Cow Moments": 50.8,
     "CS2 Moments": 60.3,
     "Call Of Duty Moments": 49.9,
-    "Freestyle Football": 61.0,
+    "Cow Moments": 47.5,
+    "Freestyle Football": 64.5,
     "Minecraft Moments": 58.7,
     "GTA Moments": 50.7,
     "Raccoon Stealing": 44.5,
@@ -18,7 +18,7 @@
     "Capybara": 36.6,
     "Animals Being Derps": 37.8,
     "Horror Game Reaction": 45.1,
-    "Wedding": 42.5,
+    "Wedding": 43.4,
     "Puppy Moments": 42.5,
     "Dog Zoomies": 57.0,
     "Valorant Moments": 47.6,
@@ -33,12 +33,6 @@
       "oran": 76.5,
       "saniye": 34.0,
       "izlenme": 594200
-    },
-    "6sA3DgsR8q0": {
-      "konu": "Rocket League Moments",
-      "oran": 79.3,
-      "saniye": 33.0,
-      "izlenme": 416246
     },
     "FdvCFHT4zCA": {
       "konu": "Rocket League Moments",
@@ -63,12 +57,6 @@
       "oran": 88.9,
       "saniye": 40.0,
       "izlenme": 29842
-    },
-    "bGJ_e_pSrSg": {
-      "konu": "Cow Moments",
-      "oran": 60.7,
-      "saniye": 30.0,
-      "izlenme": 16110
     },
     "qcOxiTptNj0": {
       "konu": "CS2 Moments",
@@ -238,12 +226,6 @@
       "saniye": 17.0,
       "izlenme": 4794
     },
-    "lrtsnFXEWRA": {
-      "konu": "Freestyle Football",
-      "oran": 59.2,
-      "saniye": 23.0,
-      "izlenme": 4714
-    },
     "HG4wOSBywQk": {
       "konu": "Call Of Duty Moments",
       "oran": 54.9,
@@ -321,12 +303,6 @@
       "oran": 49.0,
       "saniye": 19.0,
       "izlenme": 3382
-    },
-    "CwkIApaBc-8": {
-      "konu": "Wedding",
-      "oran": 42.5,
-      "saniye": 18.0,
-      "izlenme": 3212
     },
     "KKGBHbtk9Lw": {
       "konu": "Football Skills",
